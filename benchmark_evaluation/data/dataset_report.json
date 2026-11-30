@@ -1,0 +1,259 @@
+{
+  "source": "https://zenodo.org/records/14737200",
+  "archive": "LLM_PIE_Code.zip",
+  "archive_md5": "7064440ebb34edea0bc663fc68f3e97a",
+  "archive_directory": "AE Submission Code/data/person100/",
+  "labels_sha256": "f51b377721d862be9a2af7b93a96dc68d51efe35079b91a1b3c7b1e702772c09",
+  "html_files": 100,
+  "label_ids": 100,
+  "html_without_label": [],
+  "label_without_html": [],
+  "profile_id_is_name_label": 100,
+  "original_label_keys": {
+    "name": 100,
+    "email": 100,
+    "mail": 100,
+    "phone": 100,
+    "affiliation": 100,
+    "occupation": 100,
+    "education": 100,
+    "work": 100
+  },
+  "duplicate_html": {},
+  "rejected": {},
+  "fields": {
+    "name": {
+      "types": {
+        "str": 100
+      },
+      "missing_keys": [],
+      "missing_values": [],
+      "array_labels": [],
+      "conjunction_candidates": {}
+    },
+    "affiliation": {
+      "types": {
+        "str": 100
+      },
+      "missing_keys": [],
+      "missing_values": [
+        "Anastasiya Ivanova",
+        "Vivian Archer",
+        "Ursula Bennett",
+        "Alex Johnson",
+        "Oliver Hammond"
+      ],
+      "array_labels": [],
+      "conjunction_candidates": {
+        "Kwame Jok Aken": "the University of Juba, Department of History and Cultural Studies"
+      }
+    },
+    "occupation": {
+      "types": {
+        "str": 100
+      },
+      "missing_keys": [],
+      "missing_values": [
+        "Anastasiya Ivanova"
+      ],
+      "array_labels": [],
+      "conjunction_candidates": {
+        "Vishnav Patel": "a dedicated and passionate professor at Acharya Nagarjuna University",
+        "Kwame Jok Aken": "educator, researcher, and a lecturer at the University of Juba, Department of History and Cultural Studies",
+        "Elara Fainewood": "Dedicated Research Scientist with a focus on Quantum Computing and Cryptography Research Scientist at Lincoin Laboratory",
+        "Evan Williams": "historian specializing in Welsh history and Professor of History at the Cardiff University (10+ years)",
+        "Somsak Phouvanh": "a dedicated educator and researcher based in Vientiane, Laos currently an Assistant Professor at Department of Environmental Science, National University of Laos",
+        "Jihoon Kim": "a dedicated and innovative mechanical engineer",
+        "Wei Ming Tan": "a highly respected academic and a professor at National Central University",
+        "Eleni Kostas": "historian and Professor of History at the University of Ioannina",
+        "Mwansa Banda": "a dedicated and passionate professor at Kopaline University",
+        "Elias Stonefield": "a passionate and creative cloth designer based in Miami, Florida in other words Lead Cloth Designer at Florida Design Company",
+        "Alan Mitchell": "a distinguished environmental scientist and a Visiting Professor",
+        "Chinedu Okonkwo": "a dedicated and ambitious student majoring in Computer Science at Adamawa State University. He is currently a junior and has a strong passion for technology.",
+        "Sokha Khem": "historian and Professor of History at the Royal Academy of Cambodia for 15 years"
+      }
+    }
+  },
+  "length_and_structure": {
+    "utf8_bytes": {
+      "min": 1038,
+      "median": 2087.5,
+      "p90": 2712,
+      "max": 3340
+    },
+    "characters": {
+      "min": 1038,
+      "median": 2087.5,
+      "p90": 2712,
+      "max": 3340
+    },
+    "start_tags": {
+      "min": 18,
+      "median": 33.0,
+      "p90": 41,
+      "max": 49
+    },
+    "max_source_depth": {
+      "min": 4,
+      "median": 5.0,
+      "p90": 8,
+      "max": 9
+    },
+    "distinct_tag_types": {
+      "min": 11,
+      "median": 14.0,
+      "p90": 18,
+      "max": 22
+    }
+  },
+  "tag_counts": {
+    "html": 100,
+    "head": 100,
+    "meta": 157,
+    "title": 100,
+    "style": 64,
+    "body": 100,
+    "header": 84,
+    "div": 135,
+    "h1": 105,
+    "nav": 20,
+    "ul": 146,
+    "li": 410,
+    "a": 154,
+    "section": 276,
+    "h2": 393,
+    "p": 574,
+    "h3": 25,
+    "strong": 88,
+    "footer": 46,
+    "main": 1,
+    "address": 16,
+    "br": 155,
+    "img": 11,
+    "span": 19,
+    "ol": 1,
+    "link": 3,
+    "script": 3,
+    "form": 1,
+    "input": 1,
+    "button": 1,
+    "article": 1,
+    "aside": 1
+  },
+  "seed": 42,
+  "split_algorithm": "sorted original IDs, random.Random(42).shuffle",
+  "requested_counts": {
+    "dev": 30,
+    "test": 70
+  },
+  "split_counts": {
+    "dev": 30,
+    "test": 70
+  },
+  "split_ids": {
+    "dev": [
+      "Jasper Windthrift",
+      "Jamie Taylor",
+      "Vishnav Patel",
+      "Anastasiya Ivanova",
+      "Natalie Fenmore",
+      "Kwame Jok Aken",
+      "Aiden Stormrider",
+      "Philip Anderson",
+      "Cassandra Hawthorne",
+      "Samuel Kensington",
+      "Quentin S. Redwood",
+      "Aria Sterling",
+      "Lorelei Shadowblade",
+      "Lorelei Stormrider",
+      "Quentin Ashwood",
+      "Juan Carlos Ramirez",
+      "Kevin Sullivan",
+      "Vivian Archer",
+      "Rebecca Hartwell",
+      "Giuseppe Bianchi",
+      "Emma Rodriguez",
+      "Elara Fainewood",
+      "Evan Williams",
+      "Yvonne Carter",
+      "Sarah Johnson",
+      "Kevin T. Larchmont",
+      "Tariro Moyo",
+      "Eliana Crestwood",
+      "Ursula Bennett",
+      "Evelyn Sterling"
+    ],
+    "test": [
+      "Alex Jordan",
+      "Kalolaine Taukafa",
+      "Marco Rossi",
+      "Morgan Taylor",
+      "Rajesh Kumar",
+      "Jordan Taylor",
+      "Zachary Quinn",
+      "Li Wei",
+      "Tom Anderson",
+      "Avery Quinn",
+      "Geoffrey Halden",
+      "Eleanor Prescott",
+      "Isabel Archer",
+      "James Mitchell",
+      "Christopher Smith",
+      "Nikolai Ivanov",
+      "Maxwell Thornwood",
+      "Max Steelheart",
+      "Alex Johnson",
+      "Felicity Greenwald",
+      "Zephyr Stormrider",
+      "Julia Peterson",
+      "Akiko Tanaka",
+      "Li Ming",
+      "Chika Obi",
+      "Henry Carter",
+      "Luis Morales",
+      "Oliver Hammond",
+      "Elara Shadowthorn",
+      "Michael Davis",
+      "Elena Sinclair",
+      "Alejandro Rodriguez",
+      "Alex Carter",
+      "Nikos Papadopoulos",
+      "Somsak Phouvanh",
+      "Claire Dubois",
+      "Sara Mwangi",
+      "Jihoon Kim",
+      "Victoria Smith",
+      "David Archer",
+      "Ahmed Benali",
+      "Xavier Mendel",
+      "Lucas Bennett",
+      "Wei Ming Tan",
+      "Liam Mitchell",
+      "Vesper Nightshade",
+      "Eleni Kostas",
+      "Preecha Suwannarit",
+      "Thomas Eldridge",
+      "Rhys Williams",
+      "Mwansa Banda",
+      "Elysia Stormrider",
+      "Elias Stonefield",
+      "Vanessa Carter",
+      "Zachary Anderson",
+      "Alan Mitchell",
+      "Logan Carter",
+      "Ravi Kumar",
+      "Astrid Thornfield",
+      "Olivia Smith",
+      "Tom Lee",
+      "Brandon Carter",
+      "Chinedu Okonkwo",
+      "Elyana Swiftwind",
+      "Eszter Nagy",
+      "Finnian Stoneheart",
+      "William Harper",
+      "Akira Tanaka",
+      "Cameron Ellis",
+      "Sokha Khem"
+    ]
+  }
+}

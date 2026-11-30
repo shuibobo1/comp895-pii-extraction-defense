@@ -1,0 +1,101 @@
+{
+  "model": "A1",
+  "seed": 44,
+  "text": true,
+  "features": [
+    "f2_relative_position",
+    "f2_anchor_distance",
+    "f2_block_depth",
+    "f3_anchor_token_overlap",
+    "f3_neighbor_jaccard",
+    "f3_work_cue",
+    "f3_education_cue",
+    "f4_occurrences",
+    "f4_blocks",
+    "f4_regions",
+    "f5_current_cue",
+    "f5_historical_cue",
+    "f5_time_range",
+    "f5_temporal_unknown",
+    "f2_region_body_content",
+    "f2_region_header",
+    "f2_region_footer",
+    "f2_region_nav"
+  ],
+  "excluded_group": "F1",
+  "dataset": "training_dataset/data/formal_v2",
+  "dataset_sha256": {
+    "training": {
+      "features.csv": "c42eac65deb119a14349b8bde461c2207b96018dbe3cffe1ab6c8a17cfb19c95",
+      "text_inputs.jsonl": "246b497e2bdf98497fd18c5a6ddb12ba2b76dd24b477f146dcbc32a71f6f98f5",
+      "targets.jsonl": "4f0edb6bd68c8d0a8ff67db9b0f94e55035ff2179923caf0a00463d1e7e9609a",
+      "candidates.jsonl": "2ae75e2fe0d17be24265b5b426f8d7d03ab2a57061949ba947b104cc53218c7f",
+      "samples.jsonl": "f521637d99bc1b80c0ae98e67738bf25e4e54f444484c404a273f5b944ded005"
+    },
+    "validation": {
+      "features.csv": "87c88ea293b51add859901af2fe39f269c18e50ffd191d4c28d16c4129cd9fc3",
+      "text_inputs.jsonl": "5345a6426d7e2a6ab294df3bb55db90b6f510242ef600a0df771d8c8473f7c14",
+      "targets.jsonl": "cfa8c5813c53bfc0d46c4c331afae240fda162bddd8f369fd1a988493bcb48f8",
+      "candidates.jsonl": "610287e3fd854dc68b5eb06b7e0a80454ed86b0df5f5b33db1c5ddeac6bbad6d",
+      "samples.jsonl": "38d6047fd11129bf89e4d9c864c5b5156d2f9d0edab5a6428e7f0c620d1d5277"
+    }
+  },
+  "text_model": {
+    "id": "microsoft/deberta-v3-base",
+    "revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+    "weights_sha256": "691d48a2800b926a19e3051def466fc2cca4f59a15e42ce4a0cf7f1b380b5e33",
+    "tokenizer_revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+    "vocab_sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+    "tokenizer_class": "DebertaV2Tokenizer",
+    "max_length": 512,
+    "pooling": "first_token",
+    "padding": "right_next_multiple_of_8"
+  },
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "head_widths": [
+    128
+  ],
+  "dropout": 0.2,
+  "bf16": true,
+  "optimizer": "AdamW",
+  "fused_adamw": true,
+  "learning_rate": 2e-05,
+  "lr_schedule": "constant",
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_epochs": 10,
+  "patience": 3,
+  "loss": "BCEWithLogitsLoss",
+  "pos_weight": 3.714673913043478,
+  "training_class_counts": {
+    "positive": 368,
+    "negative": 1367
+  },
+  "threshold": 0.5,
+  "selection": "validation_average_precision",
+  "deterministic_algorithms": false,
+  "gpu": {
+    "physical_index": 2,
+    "uuid": "GPU-39d28782-edbe-f1de-fa95-7bec47f862fe",
+    "name": "NVIDIA RTX A5000",
+    "pci_bus_id": "00000000:41:00.0",
+    "driver_version": "580.173.02",
+    "torch_total_memory": 25283526656
+  },
+  "software": {
+    "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+    "executable": "/home/bioailab-374/anaconda3/envs/XWstudy/bin/python",
+    "versions": {
+      "torch": "2.8.0",
+      "transformers": "4.49.0",
+      "scikit-learn": "1.7.1",
+      "numpy": "1.26.4",
+      "pandas": "2.3.2",
+      "sentencepiece": "0.2.1",
+      "matplotlib": "3.9.1"
+    },
+    "cuda_build": "12.1",
+    "cuda_visible_devices": "GPU-39d28782-edbe-f1de-fa95-7bec47f862fe"
+  }
+}

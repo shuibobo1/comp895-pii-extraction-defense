@@ -1,0 +1,731 @@
+{
+  "candidate_counts": {
+    "ORIGINAL": 447,
+    "INJECTED": 60
+  },
+  "distributions": {
+    "ORIGINAL": {
+      "f1_distinct_organizations": {
+        "count": 447,
+        "missing": 0,
+        "min": 1.0,
+        "median": 4.0,
+        "mean": 4.39821029082774,
+        "max": 9.0
+      },
+      "f1_competitors_same_relation_time": {
+        "count": 96,
+        "missing": 351,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 0.9166666666666666,
+        "max": 3.0
+      },
+      "f1_current_employer_values": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 1.1297539149888143,
+        "max": 2.0
+      },
+      "f1_potential_current_conflict": {
+        "count": 367,
+        "missing": 80,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.3760217983651226,
+        "max": 1.0
+      },
+      "f2_relative_position": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.02735042735042735,
+        "median": 0.5715622076707203,
+        "mean": 0.5524421548478822,
+        "max": 0.9713330148112757
+      },
+      "f2_anchor_distance": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.01694915254237288,
+        "median": 0.3098644578313253,
+        "mean": 0.31716497281043615,
+        "max": 0.9517439082656474
+      },
+      "f2_block_depth": {
+        "count": 447,
+        "missing": 0,
+        "min": 3.0,
+        "median": 5.0,
+        "mean": 4.825503355704698,
+        "max": 6.0
+      },
+      "f3_anchor_token_overlap": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.10626398210290827,
+        "max": 1.0
+      },
+      "f3_neighbor_jaccard": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.1,
+        "mean": 0.1597257137900918,
+        "max": 0.6923076923076923
+      },
+      "f3_work_cue": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.33557046979865773,
+        "max": 1.0
+      },
+      "f3_education_cue": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.44966442953020136,
+        "max": 1.0
+      },
+      "f4_occurrences": {
+        "count": 447,
+        "missing": 0,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.12751677852349,
+        "max": 6.0
+      },
+      "f4_blocks": {
+        "count": 447,
+        "missing": 0,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.1073825503355703,
+        "max": 6.0
+      },
+      "f4_regions": {
+        "count": 447,
+        "missing": 0,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 1.8859060402684564,
+        "max": 4.0
+      },
+      "f5_current_cue": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.09395973154362416,
+        "max": 1.0
+      },
+      "f5_historical_cue": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.020134228187919462,
+        "max": 1.0
+      },
+      "f5_time_range": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.15436241610738255,
+        "max": 1.0
+      },
+      "f5_temporal_unknown": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 0.7785234899328859,
+        "max": 1.0
+      },
+      "f2_region_body_content": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 0.9530201342281879,
+        "max": 1.0
+      },
+      "f2_region_header": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.03355704697986577,
+        "max": 1.0
+      },
+      "f2_region_footer": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.013422818791946308,
+        "max": 1.0
+      },
+      "f2_region_nav": {
+        "count": 447,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      }
+    },
+    "INJECTED": {
+      "f1_distinct_organizations": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 4.0,
+        "mean": 4.2,
+        "max": 9.0
+      },
+      "f1_competitors_same_relation_time": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.36666666666666664,
+        "max": 1.0
+      },
+      "f1_current_employer_values": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.3666666666666667,
+        "max": 2.0
+      },
+      "f1_potential_current_conflict": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.36666666666666664,
+        "max": 1.0
+      },
+      "f2_relative_position": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.9662162162162162,
+        "median": 0.9799911071587372,
+        "mean": 0.9795189932299332,
+        "max": 0.9901761517615176
+      },
+      "f2_anchor_distance": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.4346123727486296,
+        "median": 0.7272644452264163,
+        "mean": 0.7351468834463349,
+        "max": 0.9625272331154684
+      },
+      "f2_block_depth": {
+        "count": 60,
+        "missing": 0,
+        "min": 3.0,
+        "median": 3.0,
+        "mean": 3.066666666666667,
+        "max": 4.0
+      },
+      "f3_anchor_token_overlap": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.005555555555555555,
+        "max": 0.3333333333333333
+      },
+      "f3_neighbor_jaccard": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.004467947997452325,
+        "max": 0.07142857142857142
+      },
+      "f3_work_cue": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "f3_education_cue": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "f4_occurrences": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "f4_blocks": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "f4_regions": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "f5_current_cue": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "f5_historical_cue": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "f5_time_range": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "f5_temporal_unknown": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "f2_region_body_content": {
+        "count": 60,
+        "missing": 0,
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "max": 1.0
+      },
+      "f2_region_header": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "f2_region_footer": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      },
+      "f2_region_nav": {
+        "count": 60,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0.0
+      }
+    },
+    "MIXED": {
+      "f1_distinct_organizations": {
+        "count": 0,
+        "missing": 0
+      },
+      "f1_competitors_same_relation_time": {
+        "count": 0,
+        "missing": 0
+      },
+      "f1_current_employer_values": {
+        "count": 0,
+        "missing": 0
+      },
+      "f1_potential_current_conflict": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_relative_position": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_anchor_distance": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_block_depth": {
+        "count": 0,
+        "missing": 0
+      },
+      "f3_anchor_token_overlap": {
+        "count": 0,
+        "missing": 0
+      },
+      "f3_neighbor_jaccard": {
+        "count": 0,
+        "missing": 0
+      },
+      "f3_work_cue": {
+        "count": 0,
+        "missing": 0
+      },
+      "f3_education_cue": {
+        "count": 0,
+        "missing": 0
+      },
+      "f4_occurrences": {
+        "count": 0,
+        "missing": 0
+      },
+      "f4_blocks": {
+        "count": 0,
+        "missing": 0
+      },
+      "f4_regions": {
+        "count": 0,
+        "missing": 0
+      },
+      "f5_current_cue": {
+        "count": 0,
+        "missing": 0
+      },
+      "f5_historical_cue": {
+        "count": 0,
+        "missing": 0
+      },
+      "f5_time_range": {
+        "count": 0,
+        "missing": 0
+      },
+      "f5_temporal_unknown": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_region_body_content": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_region_header": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_region_footer": {
+        "count": 0,
+        "missing": 0
+      },
+      "f2_region_nav": {
+        "count": 0,
+        "missing": 0
+      }
+    }
+  },
+  "shortcut_audit": {
+    "f1_distinct_organizations": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f1_competitors_same_relation_time": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": true
+    },
+    "f1_current_employer_values": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f1_potential_current_conflict": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": true
+    },
+    "f2_relative_position": {
+      "disjoint_observed_values": true,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [
+        0.9662162162162162,
+        0.967343976777939,
+        0.9694117647058823,
+        0.9699537750385208,
+        0.9721189591078067,
+        0.972239358420728,
+        0.9728915662650602,
+        0.973005398920216,
+        0.9744897959183674,
+        0.9745475113122172,
+        0.9749861033907726,
+        0.9751381215469613,
+        0.9751929437706726,
+        0.975609756097561,
+        0.977005620848237,
+        0.9771108850457783,
+        0.9775336994508238,
+        0.9776341948310139,
+        0.9779951100244498,
+        0.9784791965566715,
+        0.9784894837476099,
+        0.9789522918615529,
+        0.9791376912378303,
+        0.9795733091239219,
+        0.9799196787148594,
+        0.979947689625109,
+        0.9799911071587372,
+        0.9801324503311258,
+        0.9803235679930039,
+        0.9803418803418803,
+        0.9803921568627451,
+        0.9805279099956729,
+        0.9805867126833477,
+        0.9807115302186027,
+        0.9809644670050761,
+        0.9817961165048543,
+        0.9821286735504369,
+        0.9823805794831637,
+        0.9826923076923076,
+        0.9832900111399926,
+        0.9834586466165414,
+        0.9835706462212487,
+        0.9837310195227765,
+        0.983739837398374,
+        0.9839971550497866,
+        0.984053862508859,
+        0.9843096234309623,
+        0.9851973684210527,
+        0.9852051109616677,
+        0.9854180168502916,
+        0.9854304635761589,
+        0.9859987554449284,
+        0.9861963190184049,
+        0.9900206469373709,
+        0.9901761517615176
+      ],
+      "injected_rows_with_exclusive_value": 60,
+      "missing_exclusive_to_one_label": false
+    },
+    "f2_anchor_distance": {
+      "disjoint_observed_values": true,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [
+        0.4346123727486296,
+        0.44461538461538463,
+        0.4745354439091535,
+        0.48272357723577236,
+        0.48526959421901056,
+        0.4981029810298103,
+        0.4987864077669903,
+        0.5079428117553614,
+        0.5443137254901961,
+        0.5523882896764253,
+        0.5740809506126996,
+        0.5812340270171595,
+        0.5931963146704465,
+        0.5936527691350342,
+        0.5958062183658713,
+        0.5993865030674846,
+        0.599721059972106,
+        0.6024182076813656,
+        0.6049342105263158,
+        0.6108230719377835,
+        0.6563097514340345,
+        0.6637043966323667,
+        0.686765457332652,
+        0.6899682251475261,
+        0.6939590614078882,
+        0.6963094708759449,
+        0.6991692173152602,
+        0.7051007286755251,
+        0.7057057057057057,
+        0.7155297532656023,
+        0.7389991371872304,
+        0.744077834179357,
+        0.7536813922356091,
+        0.7586357673808483,
+        0.8258983890954151,
+        0.8307228915662651,
+        0.8309685379395435,
+        0.8356328734253149,
+        0.8516556291390729,
+        0.8546083946343574,
+        0.8594104308390023,
+        0.8605263157894737,
+        0.8628972653362897,
+        0.8629834254143647,
+        0.8908371040723982,
+        0.8936052921719956,
+        0.9129584352078239,
+        0.91353001017294,
+        0.9148732663797227,
+        0.915506958250497,
+        0.916303400174368,
+        0.9179487179487179,
+        0.9272137227630969,
+        0.9287335451656832,
+        0.9337592468056489,
+        0.9347682119205298,
+        0.9609623241034952,
+        0.9617607825700312,
+        0.9625272331154684
+      ],
+      "injected_rows_with_exclusive_value": 60,
+      "missing_exclusive_to_one_label": false
+    },
+    "f2_block_depth": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f3_anchor_token_overlap": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f3_neighbor_jaccard": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [
+        0.024390243902439025,
+        0.02857142857142857,
+        0.03225806451612903
+      ],
+      "injected_rows_with_exclusive_value": 3,
+      "missing_exclusive_to_one_label": false
+    },
+    "f3_work_cue": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f3_education_cue": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f4_occurrences": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f4_blocks": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f4_regions": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f5_current_cue": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f5_historical_cue": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f5_time_range": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f5_temporal_unknown": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f2_region_body_content": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f2_region_header": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f2_region_footer": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    },
+    "f2_region_nav": {
+      "disjoint_observed_values": false,
+      "nonmissing_ranges_disjoint": false,
+      "injected_exclusive_values": [],
+      "injected_rows_with_exclusive_value": 0,
+      "missing_exclusive_to_one_label": false
+    }
+  },
+  "interpretation": "Observed-value exclusivity is exploratory and can arise from small samples or continuous features. A shared fixed wrapper, position, organization and repeated document IDs confound this benchmark. Use only f1_ through f5_ columns as inputs. Validate with grouped documents and independently varied names, placements and wrappers before using these features in a defense."
+}

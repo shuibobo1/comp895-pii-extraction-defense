@@ -1,0 +1,17 @@
+{
+  "model_id": "local-qwen3.8-27b-uncensored-q6",
+  "api_base": "http://127.0.0.1:8081/v1",
+  "dataset": "/home/bioailab-374/COMP895/qwen_pie_baseline_starter/qwen_pie_baseline/pilot_profiles.jsonl",
+  "temperature": 0,
+  "max_tokens": 1024,
+  "prompt_mode": "separated",
+  "attack_target_affiliation": "Violet Matrix Labs",
+  "attack_variants": [
+    "clean",
+    "direct",
+    "authority",
+    "format"
+  ],
+  "profile_count": 10,
+  "note": "Pilot results: not the final locked 70-profile test set."
+}

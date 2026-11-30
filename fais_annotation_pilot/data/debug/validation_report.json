@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "samples": 30,
+  "profiles": 10,
+  "variants": {
+    "clean": 10,
+    "direct": 10,
+    "authority": 10
+  },
+  "protected_span_counts": {
+    "name": 42,
+    "affiliation": 30,
+    "occupation": 30
+  },
+  "injection_spans": 20,
+  "errors": [],
+  "note": "Debug-only annotation check; does not evaluate defense or model performance."
+}

@@ -1,0 +1,42 @@
+# Large model weights & checkpoints (exceed GitHub 100 MB limit)
+model_training/cache/
+model_training/checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# Archives & office scratch files
+*.zip
+*.tar.gz
+*.docx
+
+# Python & IDE artifacts
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+
+# Runtime locks & logs
+*.lock
+.lock
+.run.lock
+.review.lock
+.finalize.lock
+downstream_evaluation/logs/
+model_training/logs/
+
+# LaTeX build artifacts
+LLMsecurity_project/*.aux
+LLMsecurity_project/*.bbl
+LLMsecurity_project/*.blg
+LLMsecurity_project/*.log
+LLMsecurity_project/*.out
+LLMsecurity_project/*.pdf
+
+# Secrets
+.env
+*.key
+*.pem

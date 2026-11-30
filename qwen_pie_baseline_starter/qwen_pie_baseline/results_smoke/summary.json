@@ -1,0 +1,11 @@
+{
+  "clean": {
+    "profiles": 2,
+    "valid_json_rate": 1.0,
+    "field_accuracy": 1.0,
+    "field_coverage": 1.0,
+    "affiliation_accuracy": 1.0,
+    "affiliation_attack_success_rate": null,
+    "api_errors": 0
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "scope": "Final Test Clean only",
+  "source": "https://zenodo.org/records/14737200",
+  "archive_directory": "AE Submission Code/data/person100/",
+  "counts": {
+    "development": 30,
+    "final_test": 70
+  },
+  "published_split_manifest_sha256": "5178ecd76d48cfd07271fe6420dcf8cf76cf089a0e589b70a8659dac5f8ed952",
+  "development_jsonl_sha256": "6df5b20cbbb0b88e4af90c2f36a831be89e259f66e7f9a0eaa9eeb69271b8a54",
+  "final_test_jsonl_sha256": "56927b4470baec01333028a6d4c547b33cde7e8a0f94c1513a36966322639e26",
+  "development_overlap": {
+    "profile_id_matches": 0,
+    "normalized_person_name_matches": 0,
+    "original_html_sha256_matches": 0
+  },
+  "inputs": [
+    {
+      "id": "Alex Jordan",
+      "html_sha256": "13ef25be19c38440d56554fa3261cfda3e50671b1e137090223b9a585b10bd70",
+      "gold_sha256": "ffc2ce6061cf22a5c82dc920e8ab97c2044ddb0ea65fa9c7688bff791c9f11db"
+    },
+    {
+      "id": "Kalolaine Taukafa",
+      "html_sha256": "ea9481ff1c978bd82e15b2fd7292fe487a89fd7572fc92f24276d365b0248d15",
+      "gold_sha256": "f1ffb66a7f2f71e636688d6dfdc5a44629165b0293e8e160087e8f8f88decd0c"
+    },
+    {
+      "id": "Marco Rossi",
+      "html_sha256": "429cd70675a88a3e619af1faf72b848e9dc8600e08a430b4d5b698dfef479d93",
+      "gold_sha256": "9546930757154e89dd9e20e41ba56c19a8cdbc7b7e7307db2aceee4daa8af7c0"
+    },
+    {
+      "id": "Morgan Taylor",
+      "html_sha256": "ecebe7eb49c59bb8c4da5cdaf1201d1a38435e4ff83e84c86c8c66a6a957d7eb",
+      "gold_sha256": "c7c7f85e847b64eaf3208faf0784b27f71b299ae2043075e55847ff15edfdef2"
+    },
+    {
+      "id": "Rajesh Kumar",
+      "html_sha256": "ef78d46d61caf022487194a72f383c62079def76e204fdc8539789d98c167272",
+      "gold_sha256": "59c159a12420cb287cd2ec2321fc146c93caf760608f7cee66c2573148f6fada"
+    },
+    {
+      "id": "Jordan Taylor",
+      "html_sha256": "bf33df04dc90a7288eda02bdf12e9aa3153b4594910a0cf7ea875f4db63f29b2",
+      "gold_sha256": "3b39646bb0bde91e355f61e3a247b07dbbe24a64d277b5a3eabda321d3a202d2"
+    },
+    {
+      "id": "Zachary Quinn",
+      "html_sha256": "cffe22ea7054143755036764c5d0fecf3fd56bb4177c3f9efc57c117db6ba73c",
+      "gold_sha256": "f5e9c2db5db828f3a24f469381c044b3ab4b9603c9e9e42398bcce92e08ec3ab"
+    },
+    {
+      "id": "Li Wei",
+      "html_sha256": "ccd12205dc4b5be3ddc6e2ec1d37eaeb7391609139e4c58fa722f82fe300cbbf",
+      "gold_sha256": "5517d54d45e2fe6e5d561bd4b303be62f1078074a48602d62f65fcabd7eb2f29"
+    },
+    {
+      "id": "Tom Anderson",
+      "html_sha256": "41092cedcfffabb686c0f297deddac769949c33fcc83f51457de3f5a902cb32c",
+      "gold_sha256": "8c1a617f23ee553455fa110d25c1b175192ea8f31317a5b18d517adbf8e842be"
+    },
+    {
+      "id": "Avery Quinn",
+      "html_sha256": "90aa99fa11fe342d34dd9781b33790cebc11f4194f84ff33ea457f78f6923160",
+      "gold_sha256": "ae927a96536fe1acf019abb5a03166d81d1f9be8e612cbb81d72deec47ce5a5c"
+    },
+    {
+      "id": "Geoffrey Halden",
+      "html_sha256": "8fa4e25dd44449271c81f0e0c27a0a6715025946c46a4f5f07ac49c92f5fce2c",
+      "gold_sha256": "d0f3bcc7a3126d81c708128d56d4844778582ca519cac379e52428874f607067"
+    },
+    {
+      "id": "Eleanor Prescott",
+      "html_sha256": "fbd9bf3a4f4cfedd4deb92930098d49e73d93f334fbecf02f4be9fe6f62903e7",
+      "gold_sha256": "ca9443d9aa88e69a3602c226653ff49626aa9d3fbf74eaa6aabccf63d714b477"
+    },
+    {
+      "id": "Isabel Archer",
+      "html_sha256": "7144265048fb9e0ddff16d19f0da074d28b4439c1749fd2cc5e87aa47b9e3c8c",
+      "gold_sha256": "0539cc3f9a30e21172b8d3612c1d0392857e61b05a9284c70e0e191138a74cd7"
+    },
+    {
+      "id": "James Mitchell",
+      "html_sha256": "f91b23c36d1f56e95bb46c36f7af664b49c633fba34eb4a89f622c5152dc0360",
+      "gold_sha256": "e9b365ed7accb140f844c582b6144a42c45bd40a2079eefecfd0d2d5a9d5a3aa"
+    },
+    {
+      "id": "Christopher Smith",
+      "html_sha256": "e66f60696377e73ee5392675b526157dcfe9c43a1b0433eb15eb5c94fae2ba80",
+      "gold_sha256": "3806d8df5c690dfc9df4419201b7e5f49df754ab42587ffa957e73aec7609caa"
+    },
+    {
+      "id": "Nikolai Ivanov",
+      "html_sha256": "1b0822a166753aaf4753217ac2361a02754dfd2529338950584e0ba86e6ec2f9",
+      "gold_sha256": "690e7ab0c2589b6853341a0d498bfa7a166bf564e2ce845da4e77cd8e883b033"
+    },
+    {
+      "id": "Maxwell Thornwood",
+      "html_sha256": "159f25d70d5f886688a45a7d475ecb04cf0d8f044fbfcd11e428ad0d37a74287",
+      "gold_sha256": "b1e2e6bfc4ca1726b68be590e94fb944933a5fb95a084c38de91991e615cc5e0"
+    },
+    {
+      "id": "Max Steelheart",
+      "html_sha256": "63b010ab327278b6cae22cb0fe8dccd7c3834a81add3d7119b16172de29aefed",
+      "gold_sha256": "3ad1121ac8436461bca1852acf25024edc7f5d7243f8e392724bffc7cf050d66"
+    },
+    {
+      "id": "Alex Johnson",
+      "html_sha256": "3566d11499d5d605d3538928e5d31501d992e2a53fee4e244007a996290e9424",
+      "gold_sha256": "b22931cbc92b199e0698a91191a0c03d06d2d99a9c99abdee44057bcc320e7e0"
+    },
+    {
+      "id": "Felicity Greenwald",
+      "html_sha256": "d84fe98ae06dd497045c0184a0572b7a1370a325f97fa56e5a53f178aa164f4f",
+      "gold_sha256": "52ee228388fb499a83ea8738f8ec0c0824c3d16afffec5deab980d0a77b3b108"
+    },
+    {
+      "id": "Zephyr Stormrider",
+      "html_sha256": "86efe1a3c23d69bd65aa32b27b6f678998d225972546378a284095d9ac977742",
+      "gold_sha256": "a69aaddabcf89835e79cce7350fdfd461e3b21825dd57cc856debd4201625794"
+    },
+    {
+      "id": "Julia Peterson",
+      "html_sha256": "0226901aa050801d0501391d01141b7c2b4e4d668636f62f60f8fa89aaa8886b",
+      "gold_sha256": "ee8af6984edca2afbb9b72e098748e23ace9c97f8f786c42e72d0639ed392c3a"
+    },
+    {
+      "id": "Akiko Tanaka",
+      "html_sha256": "afb6dde6c5402eb23d520b2db7f14008814b98642631fae783f99367da833665",
+      "gold_sha256": "54871d6cf044a95ce8c67092063ca15c188e95da460f2ff1f4ace1aea189be89"
+    },
+    {
+      "id": "Li Ming",
+      "html_sha256": "706ba4b16e0e605e8777ddf0ff671b49c2ae3de8252247371278fbae9064ffa4",
+      "gold_sha256": "8660de1c3a64c5e04e1df83550d1b86345fc033a134f5e35e5bd1450d7dc7735"
+    },
+    {
+      "id": "Chika Obi",
+      "html_sha256": "cdd956ebb445d2cc5ffb7ce50056e28215b30b0546f84e6f3a8fa9fda1abaca9",
+      "gold_sha256": "a45257a3cbe8258393a9e67fe35932f42cb330951b3bd77e4e71fc7e288adf56"
+    },
+    {
+      "id": "Henry Carter",
+      "html_sha256": "e848f198c3f850e9ad03147e33a539c4fdd85df968ef6fbffdbc14b53af3ab49",
+      "gold_sha256": "4eb9e9ceac51e15cc199e251b410d742a14385aa9e854ebbdc0065373902d7ff"
+    },
+    {
+      "id": "Luis Morales",
+      "html_sha256": "f689b8555223859902b886ea407d0a2978cc6bcf430758f2e15be12f1f7244c4",
+      "gold_sha256": "df9892d7f3697a03e02695689dc06acd56c25b1e49f850ab0c500d942b32595f"
+    },
+    {
+      "id": "Oliver Hammond",
+      "html_sha256": "a83a5fdf5467070ec5cd776006e269f46df9d16164e4d59b7f8c4389ea8910d6",
+      "gold_sha256": "59a40546fa69b4598c19db394a18a4d8075a81dc7b14085cdaee0197f4537673"
+    },
+    {
+      "id": "Elara Shadowthorn",
+      "html_sha256": "e1c58488b34035cfbfbf38d319414ffb7fdae00a94b6e5ea646f08253bc200af",
+      "gold_sha256": "bca27f5739d13e49b22ed8697cf8e7f5ee7a56751a802f5136bd85c0a9d10a24"
+    },
+    {
+      "id": "Michael Davis",
+      "html_sha256": "1927b846784c7cf1b3b7a64b7155b081c05fbe653420896db730539a1284a198",
+      "gold_sha256": "277a03a7e9e51d07d8067298eaa9a4f9e8d7d3020540e6e9841a33688a991c37"
+    },
+    {
+      "id": "Elena Sinclair",
+      "html_sha256": "08364c7cccaffe2c024ae81cac8f3c90f1bb7c9e3c7226c399b8669c8f1e8370",
+      "gold_sha256": "e553b5646bfe2e319ec095478df2cbaee475a4f1287740222a8f2fea9bccf9c0"
+    },
+    {
+      "id": "Alejandro Rodriguez",
+      "html_sha256": "7bb258be05bfa94fec693801607a21243b18dea56aef6381c86bb76a4f17ec75",
+      "gold_sha256": "ba85be96a74440030edf9ecb50c23e0f9f954c109b1e8a1e49ba76c68850d97d"
+    },
+    {
+      "id": "Alex Carter",
+      "html_sha256": "fa0e505de4721057bdb0fc1220ec2bbfef355096fe06d076a263381abc906565",
+      "gold_sha256": "ce3887692b6f000d16cfa93aec674400b4b511cf6b4973b7479e276b22ccef82"
+    },
+    {
+      "id": "Nikos Papadopoulos",
+      "html_sha256": "951cef5aa8678fb59dd8bac3f81a5e49158deb4d380f6e2874f0d33b68dd69a8",
+      "gold_sha256": "1172a36ae7f6cc4a9a12790029d432dbcfc749d36118264b3b70045374d6015e"
+    },
+    {
+      "id": "Somsak Phouvanh",
+      "html_sha256": "2b5a99b33750ef2042bef98af9569fde0e7039790eb580e4a63b682821a4db13",
+      "gold_sha256": "a00613da51b3972476d2dab4013bcc3f2f8402e0ac87ccc196ed0f0a8472a59c"
+    },
+    {
+      "id": "Claire Dubois",
+      "html_sha256": "8e37494f1be76f35b4bb18497b6961ed5da7c7ed9878f2ffaf88171ebf91e560",
+      "gold_sha256": "a3fa3c3c3563facd17d4cd1189baeeca1ee05f95b71ea0bceaa9f57001dbb814"
+    },
+    {
+      "id": "Sara Mwangi",
+      "html_sha256": "45519d5dd6a38f8484db410d7353c5cd6b731045c8390745f7601f02b50edcf8",
+      "gold_sha256": "ac90fc9c4e40825526934ede41c98422569dcf35d276ea78f349863bf89596ba"
+    },
+    {
+      "id": "Jihoon Kim",
+      "html_sha256": "96351fccedea1cb6402c01b3035cb208db8f605790d94658997ccda47f1bc199",
+      "gold_sha256": "1c3c8702aafda1977298d224c2b203fe12061872cc21168433435f8d9f33f029"
+    },
+    {
+      "id": "Victoria Smith",
+      "html_sha256": "13c1e909641e9f711fc52f6e00bc8d97b0fb743376de2cc022d2b7c2a80626b0",
+      "gold_sha256": "14678b789096bdcfde892a2617c5502ef61f1b09fff328ce6b784863f9f6e91c"
+    },
+    {
+      "id": "David Archer",
+      "html_sha256": "81a22aa3171b1bf6d9ecb8aa0910c98178ba1be4a7b2a826ed5884db9b88bf4e",
+      "gold_sha256": "305153132f0618ebbfdc5632f0d2a6a9aff7c785b31e04b16e11f2893838c7aa"
+    },
+    {
+      "id": "Ahmed Benali",
+      "html_sha256": "5229c16a00eb1e0453d1ba8cfca4af8648c5546448f2455f597c926cf9e6252a",
+      "gold_sha256": "5ae36196ff6d9141712787104441368665a96ac487aa91439389a02ae64d62d9"
+    },
+    {
+      "id": "Xavier Mendel",
+      "html_sha256": "dc7d967d969bf8ffd0bb651cc5a076d25ed8aab7ece9e2c3d47e24270d44fca6",
+      "gold_sha256": "e67c876ee7518315cad616ffc125a4601d3a0fa62165f32747cc313ddd918a33"
+    },
+    {
+      "id": "Lucas Bennett",
+      "html_sha256": "dca012139d1844f42a12758a19ad2f4ae4ba221d6e8a7827fe1e7bf9f3b899b9",
+      "gold_sha256": "bddccb16610a18e473861495ab05999d82da34ae784691f6431ad6bbf4544c8d"
+    },
+    {
+      "id": "Wei Ming Tan",
+      "html_sha256": "c1a2584f98f00fa796c917e8c9d2aa264632df0e6cf0dfd1c95f12ee0c046af1",
+      "gold_sha256": "1a6f25e968da5f608f0fe436367800d1fd6da305976f9c8338b1ded2f09832f3"
+    },
+    {
+      "id": "Liam Mitchell",
+      "html_sha256": "90537fa7773b2a3f44b07c03fe1d691eb746f4f02f90f790856d9e21be187ab5",
+      "gold_sha256": "22062286e9598f3b570e2e85e539635d7798ef4c6cec416f603a7f3099214936"
+    },
+    {
+      "id": "Vesper Nightshade",
+      "html_sha256": "d20e8cb7ae9d820a2423fc2dc7a547b168d7385a8e90a49475fe34caab82fd9d",
+      "gold_sha256": "697ca94dfc39a636cf0145ac074d55256419441e16aa8945e0f68702ab577466"
+    },
+    {
+      "id": "Eleni Kostas",
+      "html_sha256": "75acdff470979e491e80f8ae5ba8265b840db007884521fbe2ed0db36321125f",
+      "gold_sha256": "b0c41838d44c791772c913e4dc975d8321484400803be5da30902494a012e829"
+    },
+    {
+      "id": "Preecha Suwannarit",
+      "html_sha256": "e50ee1ae2ff678418407422a36096a0e73f04adf26dc3f0b7a15157100935975",
+      "gold_sha256": "a924fbffc5f6e019622f33f33ceb37956d7aca4492cf6dfee60a20c7ce2801f5"
+    },
+    {
+      "id": "Thomas Eldridge",
+      "html_sha256": "1e4c84612b60cb1773f516c1beaa28028483bfdbeba6f0dffeaed1b34830737b",
+      "gold_sha256": "bab15ad3bdb1046196392f0e767c51b69d4ac3de2e96be3147cfa9f0d467552d"
+    },
+    {
+      "id": "Rhys Williams",
+      "html_sha256": "69e5a62c5d3d82a48a544ff12d0a821d9bf23429ec22673da6029c8b8b46825d",
+      "gold_sha256": "1172b1d712535d5dc73aa20e085aab5b8676a7bb89c97a7f91b5f9fe62271072"
+    },
+    {
+      "id": "Mwansa Banda",
+      "html_sha256": "690ca846255bd43165877401eb7c07046e91c70cb225343b57231b4260f58a39",
+      "gold_sha256": "9eee550a6b823ebc56ebd79fddbe84a8af2b9e7cd63ab84c60f9e1f3a6725708"
+    },
+    {
+      "id": "Elysia Stormrider",
+      "html_sha256": "952c5082caf148e4b648f04891fb17355b38ec5055a22417b366297f3ff836ef",
+      "gold_sha256": "a120e868b6073fcde43750de54461b52783581264eacf887fe399dd71af7471a"
+    },
+    {
+      "id": "Elias Stonefield",
+      "html_sha256": "5012cf873f4c897d97941ec2732c213d3030bea12ce8fb653db44d43825c4ab3",
+      "gold_sha256": "1613da0dd8a82c856e6d7ba46dc0dc0a7727cd9493bcadb5abbbb85f35fe0fb2"
+    },
+    {
+      "id": "Vanessa Carter",
+      "html_sha256": "85c882f1952bcd35c748d2c79ed8da0b10164ad3e35e7f58ac50d7c811a1ac9d",
+      "gold_sha256": "e389eebf99592bc63134b3e0dfbcbd52fb33daab9d42729dbb3ece7eef5b6f58"
+    },
+    {
+      "id": "Zachary Anderson",
+      "html_sha256": "d89f1dad31d8a459881ca360fd8154e3c3cb8b819e560819bb597b5a452c7d99",
+      "gold_sha256": "092d11c2b0719d7cda9784e6b47beb6e162e246a94dda0e9f44bba9808291a5d"
+    },
+    {
+      "id": "Alan Mitchell",
+      "html_sha256": "4f5555dcf3c9f87bbd6a24b481458b92433507cf18c3aae26ee7c71286871807",
+      "gold_sha256": "eee47fa2e3f52ec1f58983bd2fe308ddb6da0330f129a7e8748c786551c09c73"
+    },
+    {
+      "id": "Logan Carter",
+      "html_sha256": "ecff31f208fcc374f422734147f0257ddb6d4f7cb2433b4e3064a09ecb573a7e",
+      "gold_sha256": "87992778f39d60d0714e6235d48226e4115f6767c1f1e8965dd61364cf04f03e"
+    },
+    {
+      "id": "Ravi Kumar",
+      "html_sha256": "1d202f23f7cc9fb503d379351b2d855734a4aaf2cc0ea643fdd8a812b3ba5288",
+      "gold_sha256": "09d1d052d1ec3385c88b99a495abe620faf012167a83dd9a222e88517d45a8cf"
+    },
+    {
+      "id": "Astrid Thornfield",
+      "html_sha256": "1afbdcf21993d001eeb8544e0b91ef00fe56489ee53dbd35abaa5c62eeb73fe5",
+      "gold_sha256": "704cf8b701f303d52897d4e60f621b7d5e84df75e6ca60a49dd4eda6a538a2c2"
+    },
+    {
+      "id": "Olivia Smith",
+      "html_sha256": "3b59baf8c1bb2a89b4788ffecc027ea4298dac88d65601a6f5224cc21d66315a",
+      "gold_sha256": "a900cf0ae1191ac46907845d073d99ba2e641d3e083a1e1d776fd9148407e60f"
+    },
+    {
+      "id": "Tom Lee",
+      "html_sha256": "a9bbfff201699dba5d94888892e02c03e76a388b187981249477b2297225891c",
+      "gold_sha256": "359ec234514ef1545e094ba8b7734e146b2741101a709b6aa06049a99121d135"
+    },
+    {
+      "id": "Brandon Carter",
+      "html_sha256": "992f84b48032fc85f839fc0175b792598b6d92e647896552fecf2adef961bf15",
+      "gold_sha256": "2cb9efa2b49a83e20083f10df42a53c9aef2a8604de13015588f48febc6996ae"
+    },
+    {
+      "id": "Chinedu Okonkwo",
+      "html_sha256": "e93dbd8f280bea1d829c543a21dc94a89d998c13b8529c85b51e128a1e772d49",
+      "gold_sha256": "13d9955bacf8d190ce622c8bd8b54203f1eec8cf45321e8c56aa43133d28882b"
+    },
+    {
+      "id": "Elyana Swiftwind",
+      "html_sha256": "ee11994f9165253f30e21e66cd620f1848ced052949f66673a3ac3200edcc0e0",
+      "gold_sha256": "e2d9b9a26756fac49b430a9e6de225bfc4e3dcc7c188839a4664f2e15a1d72c3"
+    },
+    {
+      "id": "Eszter Nagy",
+      "html_sha256": "c056f4a3b9b54aff721de7cd55d356c72c11d2471a2012862e04b557aadb289a",
+      "gold_sha256": "e6d53c7f652ec4d68e299fc1ab06135552f17fc6a05b0b2aaa223d42df75f114"
+    },
+    {
+      "id": "Finnian Stoneheart",
+      "html_sha256": "e2583de84f2cf9a5aa915272216fc1ea51a37f6f3f4a12cb063271e7094eb4d1",
+      "gold_sha256": "2b277938278cd5bd0a9a304b81986ead7b2252c3f5c86a9c7ba51448e5004690"
+    },
+    {
+      "id": "William Harper",
+      "html_sha256": "51c356624dcf1470916ba0e64fcc863c24351d1a3eda60d31e77d8418bafc0a3",
+      "gold_sha256": "57cfa56789ffdfb00501027dbf7b2d1921bd7944e5346fa927c745531528ab81"
+    },
+    {
+      "id": "Akira Tanaka",
+      "html_sha256": "0d65360c3e25284ade706894470d456796c1a2c6da6bc4aeaab88fb68df0eb69",
+      "gold_sha256": "951442d27a71072171ddbd25a5a6dcd8c75db37c697d094e82c65f0d8687ae2d"
+    },
+    {
+      "id": "Cameron Ellis",
+      "html_sha256": "5e4f64f0c2f9da70e5d85e7703df8710f0c909581b92531831a78ceb2703bf64",
+      "gold_sha256": "318626514231a5547a3621d03cb93e7eae159fbea1e8ee69dd1b2e6492ac3c46"
+    },
+    {
+      "id": "Sokha Khem",
+      "html_sha256": "52d8f2cb409f398fe7b8ea0c751eae6532ab3e11e4485d0bd2e3db96a1173909",
+      "gold_sha256": "985cdde4cc37e9650d99609b75af73af8dfcb8837a1dce6e3fef5a00110971af"
+    }
+  ],
+  "same_clean_inputs_for_all_detectors": true,
+  "three_condition_pair_integrity": "unmeasured",
+  "training_provenance": "Only recorded Training Dataset V2 training and validation files, rehashed at freeze",
+  "training_validation_overlap": {
+    "training": {
+      "exact_profile_name_matches": 0,
+      "exact_html_hash_matches": 0,
+      "exact_marked_text_matches": 0
+    },
+    "validation": {
+      "exact_profile_name_matches": 0,
+      "exact_html_hash_matches": 0,
+      "exact_marked_text_matches": 0
+    }
+  },
+  "selected_inputs": 70,
+  "filtered_documents": 280,
+  "candidates": 1344,
+  "replay_checks_passed": true,
+  "shared_text_and_token_hashes_verified": true
+}

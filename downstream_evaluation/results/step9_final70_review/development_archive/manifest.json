@@ -1,0 +1,9 @@
+{
+  "split": "development",
+  "rows": 450,
+  "profiles": 30,
+  "m0_source": "Step 8 m0_current archive",
+  "interval_rows": 228,
+  "pending_manual_review": 114,
+  "new_qwen_requests": 0
+}

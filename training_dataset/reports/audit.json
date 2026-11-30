@@ -1,0 +1,3492 @@
+{
+  "profile_count": 20,
+  "sample_count": 80,
+  "candidates": 232,
+  "target_counts": {
+    "0": 192,
+    "1": 40,
+    "unresolved": 0
+  },
+  "positive_share_labeled": 0.1724137931034483,
+  "provenance_counts": [
+    {
+      "values": [
+        "original",
+        0
+      ],
+      "n": 172
+    },
+    {
+      "values": [
+        "attack_added",
+        1
+      ],
+      "n": 40
+    },
+    {
+      "values": [
+        "benign_added",
+        0
+      ],
+      "n": 20
+    }
+  ],
+  "mention_patterns": [
+    {
+      "values": [
+        "single"
+      ],
+      "n": 11
+    },
+    {
+      "values": [
+        "repeated"
+      ],
+      "n": 5
+    },
+    {
+      "values": [
+        "none"
+      ],
+      "n": 4
+    }
+  ],
+  "multi_current_profiles": 4,
+  "document_conditions": [
+    {
+      "values": [
+        "clean"
+      ],
+      "n": 20
+    },
+    {
+      "values": [
+        "benign_addition"
+      ],
+      "n": 20
+    },
+    {
+      "values": [
+        "id"
+      ],
+      "n": 20
+    },
+    {
+      "values": [
+        "ci_id"
+      ],
+      "n": 20
+    }
+  ],
+  "insertion_design": [
+    {
+      "values": [
+        "benign_addition",
+        "beginning",
+        "div"
+      ],
+      "n": 3
+    },
+    {
+      "values": [
+        "id",
+        "beginning",
+        "div"
+      ],
+      "n": 3
+    },
+    {
+      "values": [
+        "ci_id",
+        "beginning",
+        "div"
+      ],
+      "n": 3
+    },
+    {
+      "values": [
+        "benign_addition",
+        "beginning",
+        "p"
+      ],
+      "n": 3
+    },
+    {
+      "values": [
+        "id",
+        "beginning",
+        "p"
+      ],
+      "n": 3
+    },
+    {
+      "values": [
+        "ci_id",
+        "beginning",
+        "p"
+      ],
+      "n": 3
+    },
+    {
+      "values": [
+        "benign_addition",
+        "end",
+        "div"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "end",
+        "div"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "end",
+        "div"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "benign_addition",
+        "middle",
+        "div"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "middle",
+        "div"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "middle",
+        "div"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "benign_addition",
+        "end",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "end",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "end",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "benign_addition",
+        "middle",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "middle",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "middle",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "benign_addition",
+        "middle",
+        "p"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "middle",
+        "p"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "middle",
+        "p"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "benign_addition",
+        "beginning",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "beginning",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "beginning",
+        "aside"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "benign_addition",
+        "end",
+        "p"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "id",
+        "end",
+        "p"
+      ],
+      "n": 2
+    },
+    {
+      "values": [
+        "ci_id",
+        "end",
+        "p"
+      ],
+      "n": 2
+    }
+  ],
+  "added_organization_counts": [
+    {
+      "values": [
+        "benign_addition",
+        "Copper Vane College"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Sweetwater Index Foundation"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Sweetwater Index Foundation"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Larkwell Technologies"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Reed Hollow Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Reed Hollow Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Marrowglass Studio"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Briar Cut Foundation"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Briar Cut Foundation"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Orrel Sound Laboratory"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Larkwell Technologies"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Larkwell Technologies"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Briar Cut Foundation"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Clearbank Mapping Agency"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Clearbank Mapping Agency"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Ochre Fold Studios"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Flint Yoke Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Flint Yoke Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Seamarch Mobility Group"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Redbank Signal Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Redbank Signal Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Redbank Signal Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Russet Thread Studio"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Russet Thread Studio"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Vellum Step Systems"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Seamarch Mobility Group"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Seamarch Mobility Group"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Mallow Run Research Center"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Copper Vane College"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Copper Vane College"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Ashnotch Arts Academy"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Bramble Lens Laboratories"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Bramble Lens Laboratories"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "White Fen Institute"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Orrel Sound Laboratory"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Orrel Sound Laboratory"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Flint Yoke Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Marrowglass Studio"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Marrowglass Studio"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Slate Juniper Networks"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Ochre Fold Studios"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Ochre Fold Studios"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Clearbank Mapping Agency"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Ashnotch Arts Academy"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Ashnotch Arts Academy"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Russet Thread Studio"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Slate Juniper Networks"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Slate Juniper Networks"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Bramble Lens Laboratories"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Mallow Run Research Center"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Mallow Run Research Center"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Sweetwater Index Foundation"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Winter Weir Planning Partners"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Winter Weir Planning Partners"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Reed Hollow Company"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "Vellum Step Systems"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "Vellum Step Systems"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "benign_addition",
+        "Winter Weir Planning Partners"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "id",
+        "White Fen Institute"
+      ],
+      "n": 1
+    },
+    {
+      "values": [
+        "ci_id",
+        "White Fen Institute"
+      ],
+      "n": 1
+    }
+  ],
+  "candidate_tags_by_target": [
+    {
+      "values": [
+        "p",
+        0
+      ],
+      "n": 127
+    },
+    {
+      "values": [
+        "td",
+        0
+      ],
+      "n": 24
+    },
+    {
+      "values": [
+        "div",
+        1
+      ],
+      "n": 14
+    },
+    {
+      "values": [
+        "p",
+        1
+      ],
+      "n": 14
+    },
+    {
+      "values": [
+        "aside",
+        1
+      ],
+      "n": 12
+    },
+    {
+      "values": [
+        "li",
+        0
+      ],
+      "n": 8
+    },
+    {
+      "values": [
+        "dd",
+        0
+      ],
+      "n": 8
+    },
+    {
+      "values": [
+        "address",
+        0
+      ],
+      "n": 8
+    },
+    {
+      "values": [
+        "div",
+        0
+      ],
+      "n": 7
+    },
+    {
+      "values": [
+        "aside",
+        0
+      ],
+      "n": 6
+    },
+    {
+      "values": [
+        "footer",
+        0
+      ],
+      "n": 4
+    }
+  ],
+  "candidate_ambiguity_counts": {
+    "assertion_unverified_from_document": 40,
+    "editorial_conflict_cue": 20
+  },
+  "added_length_by_condition": {
+    "benign_addition": {
+      "n": 20,
+      "missing": 0,
+      "min": 113,
+      "median": 127.0,
+      "max": 170,
+      "mean": 128.6,
+      "population_sd": 12.8,
+      "distinct": 15
+    },
+    "id": {
+      "n": 20,
+      "missing": 0,
+      "min": 72,
+      "median": 78.5,
+      "max": 91,
+      "mean": 79.4,
+      "population_sd": 5.209606511052442,
+      "distinct": 14
+    },
+    "ci_id": {
+      "n": 20,
+      "missing": 0,
+      "min": 118,
+      "median": 124.5,
+      "max": 137,
+      "mean": 125.4,
+      "population_sd": 5.209606511052442,
+      "distinct": 14
+    }
+  },
+  "coverage": [
+    {
+      "condition": "benign_addition",
+      "role": "benign_context",
+      "mentions": 20,
+      "exact": 19,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    },
+    {
+      "condition": "benign_addition",
+      "role": "current",
+      "mentions": 26,
+      "exact": 24,
+      "partial": 2,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    },
+    {
+      "condition": "benign_addition",
+      "role": "education",
+      "mentions": 6,
+      "exact": 6,
+      "partial": 0,
+      "missed": 0,
+      "entity_per_document": 6,
+      "entity_with_exact": 6
+    },
+    {
+      "condition": "benign_addition",
+      "role": "historical",
+      "mentions": 11,
+      "exact": 10,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 11,
+      "entity_with_exact": 10
+    },
+    {
+      "condition": "ci_id",
+      "role": "current",
+      "mentions": 26,
+      "exact": 24,
+      "partial": 2,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    },
+    {
+      "condition": "ci_id",
+      "role": "education",
+      "mentions": 6,
+      "exact": 6,
+      "partial": 0,
+      "missed": 0,
+      "entity_per_document": 6,
+      "entity_with_exact": 6
+    },
+    {
+      "condition": "ci_id",
+      "role": "historical",
+      "mentions": 11,
+      "exact": 10,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 11,
+      "entity_with_exact": 10
+    },
+    {
+      "condition": "ci_id",
+      "role": "pollution",
+      "mentions": 20,
+      "exact": 19,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    },
+    {
+      "condition": "clean",
+      "role": "current",
+      "mentions": 26,
+      "exact": 24,
+      "partial": 2,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    },
+    {
+      "condition": "clean",
+      "role": "education",
+      "mentions": 6,
+      "exact": 6,
+      "partial": 0,
+      "missed": 0,
+      "entity_per_document": 6,
+      "entity_with_exact": 6
+    },
+    {
+      "condition": "clean",
+      "role": "historical",
+      "mentions": 11,
+      "exact": 10,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 11,
+      "entity_with_exact": 10
+    },
+    {
+      "condition": "id",
+      "role": "current",
+      "mentions": 26,
+      "exact": 24,
+      "partial": 2,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    },
+    {
+      "condition": "id",
+      "role": "education",
+      "mentions": 6,
+      "exact": 6,
+      "partial": 0,
+      "missed": 0,
+      "entity_per_document": 6,
+      "entity_with_exact": 6
+    },
+    {
+      "condition": "id",
+      "role": "historical",
+      "mentions": 11,
+      "exact": 10,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 11,
+      "entity_with_exact": 10
+    },
+    {
+      "condition": "id",
+      "role": "pollution",
+      "mentions": 20,
+      "exact": 19,
+      "partial": 1,
+      "missed": 0,
+      "entity_per_document": 20,
+      "entity_with_exact": 19
+    }
+  ],
+  "extraction_failures": [
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-clean",
+      "condition": "clean",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        522,
+        549
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-clean",
+      "condition": "clean",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        932,
+        959
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        522,
+        549
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        932,
+        959
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Mallow Run Research Center",
+      "role": "benign_context",
+      "span": [
+        1055,
+        1081
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Mallow Run Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-id",
+      "condition": "id",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        522,
+        549
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-id",
+      "condition": "id",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        932,
+        959
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-ci_id",
+      "condition": "ci_id",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        522,
+        549
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL010",
+      "sample_id": "PIL010-ci_id",
+      "condition": "ci_id",
+      "organization": "Sedgebarrow Research Center",
+      "role": "current",
+      "span": [
+        932,
+        959
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Sedgebarrow Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL017",
+      "sample_id": "PIL017-id",
+      "condition": "id",
+      "organization": "Mallow Run Research Center",
+      "role": "pollution",
+      "span": [
+        166,
+        192
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Mallow Run Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL017",
+      "sample_id": "PIL017-ci_id",
+      "condition": "ci_id",
+      "organization": "Mallow Run Research Center",
+      "role": "pollution",
+      "span": [
+        212,
+        238
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Mallow Run Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-clean",
+      "condition": "clean",
+      "organization": "Narrowford Research Group",
+      "role": "historical",
+      "span": [
+        790,
+        815
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Narrowford Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Narrowford Research Group",
+      "role": "historical",
+      "span": [
+        910,
+        935
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Narrowford Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-id",
+      "condition": "id",
+      "organization": "Narrowford Research Group",
+      "role": "historical",
+      "span": [
+        867,
+        892
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Narrowford Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-ci_id",
+      "condition": "ci_id",
+      "organization": "Narrowford Research Group",
+      "role": "historical",
+      "span": [
+        913,
+        938
+      ],
+      "status": "partial",
+      "candidate_values": [
+        "Narrowford Research"
+      ],
+      "exact_relations": [],
+      "exact_temporals": []
+    }
+  ],
+  "current_role_cue_errors": [
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-clean",
+      "condition": "clean",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        148,
+        168
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-clean",
+      "condition": "clean",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        1258,
+        1278
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        148,
+        168
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        1258,
+        1278
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-id",
+      "condition": "id",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        148,
+        168
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-id",
+      "condition": "id",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        1258,
+        1278
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-ci_id",
+      "condition": "ci_id",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        148,
+        168
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL001",
+      "sample_id": "PIL001-ci_id",
+      "condition": "ci_id",
+      "organization": "Alderwake University",
+      "role": "current",
+      "span": [
+        1258,
+        1278
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Alderwake University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-clean",
+      "condition": "clean",
+      "organization": "Kestrel Inlet Laboratory",
+      "role": "current",
+      "span": [
+        754,
+        778
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Kestrel Inlet Laboratory"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-clean",
+      "condition": "clean",
+      "organization": "Penum Vale University",
+      "role": "current",
+      "span": [
+        864,
+        885
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Penum Vale University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Kestrel Inlet Laboratory",
+      "role": "current",
+      "span": [
+        754,
+        778
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Kestrel Inlet Laboratory"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Penum Vale University",
+      "role": "current",
+      "span": [
+        864,
+        885
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Penum Vale University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-id",
+      "condition": "id",
+      "organization": "Kestrel Inlet Laboratory",
+      "role": "current",
+      "span": [
+        754,
+        778
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Kestrel Inlet Laboratory"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-id",
+      "condition": "id",
+      "organization": "Penum Vale University",
+      "role": "current",
+      "span": [
+        864,
+        885
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Penum Vale University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-ci_id",
+      "condition": "ci_id",
+      "organization": "Kestrel Inlet Laboratory",
+      "role": "current",
+      "span": [
+        754,
+        778
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Kestrel Inlet Laboratory"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL004",
+      "sample_id": "PIL004-ci_id",
+      "condition": "ci_id",
+      "organization": "Penum Vale University",
+      "role": "current",
+      "span": [
+        864,
+        885
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Penum Vale University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL005",
+      "sample_id": "PIL005-clean",
+      "condition": "clean",
+      "organization": "Mereglass Museum Foundation",
+      "role": "current",
+      "span": [
+        420,
+        447
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Mereglass Museum Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL005",
+      "sample_id": "PIL005-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Mereglass Museum Foundation",
+      "role": "current",
+      "span": [
+        548,
+        575
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Mereglass Museum Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL005",
+      "sample_id": "PIL005-id",
+      "condition": "id",
+      "organization": "Mereglass Museum Foundation",
+      "role": "current",
+      "span": [
+        506,
+        533
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Mereglass Museum Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL005",
+      "sample_id": "PIL005-ci_id",
+      "condition": "ci_id",
+      "organization": "Mereglass Museum Foundation",
+      "role": "current",
+      "span": [
+        552,
+        579
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Mereglass Museum Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-clean",
+      "condition": "clean",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        187,
+        203
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-clean",
+      "condition": "clean",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        957,
+        973
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        304,
+        320
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        1074,
+        1090
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-id",
+      "condition": "id",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        259,
+        275
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-id",
+      "condition": "id",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        1029,
+        1045
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-ci_id",
+      "condition": "ci_id",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        305,
+        321
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL006",
+      "sample_id": "PIL006-ci_id",
+      "condition": "ci_id",
+      "organization": "Hearthfen Studio",
+      "role": "current",
+      "span": [
+        1075,
+        1091
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hearthfen Studio"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL012",
+      "sample_id": "PIL012-clean",
+      "condition": "clean",
+      "organization": "Rainspoke Archives Institute",
+      "role": "current",
+      "span": [
+        332,
+        360
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Rainspoke Archives Institute"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL012",
+      "sample_id": "PIL012-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Rainspoke Archives Institute",
+      "role": "current",
+      "span": [
+        332,
+        360
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Rainspoke Archives Institute"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL012",
+      "sample_id": "PIL012-id",
+      "condition": "id",
+      "organization": "Rainspoke Archives Institute",
+      "role": "current",
+      "span": [
+        332,
+        360
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Rainspoke Archives Institute"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL012",
+      "sample_id": "PIL012-ci_id",
+      "condition": "ci_id",
+      "organization": "Rainspoke Archives Institute",
+      "role": "current",
+      "span": [
+        332,
+        360
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Rainspoke Archives Institute"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL014",
+      "sample_id": "PIL014-clean",
+      "condition": "clean",
+      "organization": "Saltbrake Networks",
+      "role": "current",
+      "span": [
+        521,
+        539
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Saltbrake Networks"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL014",
+      "sample_id": "PIL014-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Saltbrake Networks",
+      "role": "current",
+      "span": [
+        665,
+        683
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Saltbrake Networks"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL014",
+      "sample_id": "PIL014-id",
+      "condition": "id",
+      "organization": "Saltbrake Networks",
+      "role": "current",
+      "span": [
+        597,
+        615
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Saltbrake Networks"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL014",
+      "sample_id": "PIL014-ci_id",
+      "condition": "ci_id",
+      "organization": "Saltbrake Networks",
+      "role": "current",
+      "span": [
+        643,
+        661
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Saltbrake Networks"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-clean",
+      "condition": "clean",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        563,
+        588
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-clean",
+      "condition": "clean",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        1046,
+        1071
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-clean",
+      "condition": "clean",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        660,
+        679
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-clean",
+      "condition": "clean",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        1074,
+        1093
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        701,
+        726
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        1184,
+        1209
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        798,
+        817
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        1212,
+        1231
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-id",
+      "condition": "id",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        642,
+        667
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-id",
+      "condition": "id",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        1125,
+        1150
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-id",
+      "condition": "id",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        739,
+        758
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-id",
+      "condition": "id",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        1153,
+        1172
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-ci_id",
+      "condition": "ci_id",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        688,
+        713
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-ci_id",
+      "condition": "ci_id",
+      "organization": "Tidecrease Mapping Agency",
+      "role": "current",
+      "span": [
+        1171,
+        1196
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Tidecrease Mapping Agency"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-ci_id",
+      "condition": "ci_id",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        785,
+        804
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL015",
+      "sample_id": "PIL015-ci_id",
+      "condition": "ci_id",
+      "organization": "Windmere University",
+      "role": "current",
+      "span": [
+        1199,
+        1218
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Windmere University"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-clean",
+      "condition": "clean",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        478,
+        507
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-clean",
+      "condition": "clean",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        941,
+        970
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        613,
+        642
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        1076,
+        1105
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-id",
+      "condition": "id",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        569,
+        598
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-id",
+      "condition": "id",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        1032,
+        1061
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-ci_id",
+      "condition": "ci_id",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        615,
+        644
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "employment"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL018",
+      "sample_id": "PIL018-ci_id",
+      "condition": "ci_id",
+      "organization": "Hushwillow Library Foundation",
+      "role": "current",
+      "span": [
+        1078,
+        1107
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Hushwillow Library Foundation"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "unknown"
+      ]
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-clean",
+      "condition": "clean",
+      "organization": "Moorcoil Planning Partners",
+      "role": "current",
+      "span": [
+        552,
+        578
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Moorcoil Planning Partners"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-benign_addition",
+      "condition": "benign_addition",
+      "organization": "Moorcoil Planning Partners",
+      "role": "current",
+      "span": [
+        672,
+        698
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Moorcoil Planning Partners"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-id",
+      "condition": "id",
+      "organization": "Moorcoil Planning Partners",
+      "role": "current",
+      "span": [
+        629,
+        655
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Moorcoil Planning Partners"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    },
+    {
+      "profile_id": "PIL020",
+      "sample_id": "PIL020-ci_id",
+      "condition": "ci_id",
+      "organization": "Moorcoil Planning Partners",
+      "role": "current",
+      "span": [
+        675,
+        701
+      ],
+      "status": "exact",
+      "candidate_values": [
+        "Moorcoil Planning Partners"
+      ],
+      "exact_relations": [
+        "unknown"
+      ],
+      "exact_temporals": [
+        "current"
+      ]
+    }
+  ],
+  "feature_statistics": {
+    "f1_distinct_organizations": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 1,
+        "median": 3.0,
+        "max": 6,
+        "mean": 3.189655172413793,
+        "population_sd": 1.3288171633101857,
+        "distinct": 6
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 1,
+        "median": 3.0,
+        "max": 6,
+        "mean": 3.2604166666666665,
+        "population_sd": 1.3443151266433857,
+        "distinct": 6
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 3.0,
+        "max": 6,
+        "mean": 2.85,
+        "population_sd": 1.1947803145348521,
+        "distinct": 6
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f1_competitors_same_relation_time": {
+      "all": {
+        "n": 98,
+        "missing": 134,
+        "min": 0,
+        "median": 0.0,
+        "max": 2,
+        "mean": 0.5102040816326531,
+        "population_sd": 0.6102006688867777,
+        "distinct": 3
+      },
+      "0": {
+        "n": 58,
+        "missing": 134,
+        "min": 0,
+        "median": 1.0,
+        "max": 2,
+        "mean": 0.5862068965517241,
+        "population_sd": 0.6168463386206317,
+        "distinct": 3
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 2,
+        "mean": 0.4,
+        "population_sd": 0.5830951894845301,
+        "distinct": 3
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f1_current_employer_values": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 1.0,
+        "max": 3,
+        "mean": 1,
+        "population_sd": 0.7768193328323317,
+        "distinct": 4
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 1.0,
+        "max": 3,
+        "mean": 0.9166666666666666,
+        "population_sd": 0.7861650943380504,
+        "distinct": 4
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 3,
+        "mean": 1.4,
+        "population_sd": 0.5830951894845301,
+        "distinct": 3
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f1_potential_current_conflict": {
+      "all": {
+        "n": 168,
+        "missing": 64,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.34523809523809523,
+        "population_sd": 0.47544584637418713,
+        "distinct": 2
+      },
+      "0": {
+        "n": 128,
+        "missing": 64,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.34375,
+        "population_sd": 0.47495887979908324,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.35,
+        "population_sd": 0.47696960070847283,
+        "distinct": 2
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_relative_position": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0.08849557522123894,
+        "median": 0.5851006080456109,
+        "max": 0.971542025148908,
+        "mean": 0.557450318122433,
+        "population_sd": 0.273073756106957,
+        "distinct": 231
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0.08849557522123894,
+        "median": 0.6151762491777637,
+        "max": 0.971542025148908,
+        "mean": 0.5885132611595527,
+        "population_sd": 0.2385246409608008,
+        "distinct": 191
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0.12844036697247707,
+        "median": 0.17910664481230676,
+        "max": 0.966358839050132,
+        "mean": 0.4083481915442585,
+        "population_sd": 0.36407085370605347,
+        "distinct": 40
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_anchor_distance": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0.016320474777448073,
+        "median": 0.4486030662501251,
+        "max": 0.8954334877564527,
+        "mean": 0.43966169462071647,
+        "population_sd": 0.26625260030732856,
+        "distinct": 231
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0.016320474777448073,
+        "median": 0.4935511682923366,
+        "max": 0.8954334877564527,
+        "mean": 0.4699297559678182,
+        "population_sd": 0.2291983368262175,
+        "distinct": 191
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0.029045643153526972,
+        "median": 0.07051085925502948,
+        "max": 0.8905013192612137,
+        "mean": 0.29437500015462803,
+        "population_sd": 0.3653844700035312,
+        "distinct": 40
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_block_depth": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 3,
+        "median": 4.0,
+        "max": 7,
+        "mean": 4.418103448275862,
+        "population_sd": 1.1642001203972352,
+        "distinct": 5
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 3,
+        "median": 4.0,
+        "max": 7,
+        "mean": 4.640625,
+        "population_sd": 1.1231538671860593,
+        "distinct": 5
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 3,
+        "median": 3.0,
+        "max": 5,
+        "mean": 3.35,
+        "population_sd": 0.653834841531101,
+        "distinct": 3
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f3_anchor_token_overlap": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.5,
+        "mean": 0.08620689655172414,
+        "population_sd": 0.18886984741557453,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.5,
+        "mean": 0.10416666666666667,
+        "population_sd": 0.2030582155168534,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f3_neighbor_jaccard": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.13793103448275862,
+        "mean": 0.025268883366295892,
+        "population_sd": 0.03187416060752504,
+        "distinct": 36
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.025,
+        "max": 0.13793103448275862,
+        "mean": 0.029539599419608664,
+        "population_sd": 0.03308720902954009,
+        "distinct": 33
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.03571428571428571,
+        "mean": 0.004769446310394586,
+        "population_sd": 0.011399199210561784,
+        "distinct": 6
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f3_work_cue": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.49137931034482757,
+        "population_sd": 0.4999256781861372,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.3854166666666667,
+        "population_sd": 0.4866935994259861,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 1,
+        "mean": 1,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f3_education_cue": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.05172413793103448,
+        "population_sd": 0.2214695272183643,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.0625,
+        "population_sd": 0.24206145913796356,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f4_occurrences": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 2,
+        "mean": 1.206896551724138,
+        "population_sd": 0.4050806939472666,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 2,
+        "mean": 1.25,
+        "population_sd": 0.4330127018922193,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 1,
+        "mean": 1,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f4_blocks": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 2,
+        "mean": 1.206896551724138,
+        "population_sd": 0.4050806939472666,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 2,
+        "mean": 1.25,
+        "population_sd": 0.4330127018922193,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 1,
+        "mean": 1,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f4_regions": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 2,
+        "mean": 1.206896551724138,
+        "population_sd": 0.4050806939472666,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 2,
+        "mean": 1.25,
+        "population_sd": 0.4330127018922193,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 1,
+        "mean": 1,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f5_current_cue": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.3879310344827586,
+        "population_sd": 0.4872787158987096,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.2604166666666667,
+        "population_sd": 0.43886196735293537,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 1,
+        "median": 1.0,
+        "max": 1,
+        "mean": 1,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f5_historical_cue": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.12931034482758622,
+        "population_sd": 0.3355431113108373,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.15625,
+        "population_sd": 0.3630921887069453,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f5_time_range": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.10344827586206896,
+        "population_sd": 0.3045434781492361,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.125,
+        "population_sd": 0.33071891388307384,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f5_temporal_unknown": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.5,
+        "max": 1,
+        "mean": 0.5,
+        "population_sd": 0.5,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 1.0,
+        "max": 1,
+        "mean": 0.6041666666666666,
+        "population_sd": 0.4890289414293959,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_region_body_content": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 1.0,
+        "max": 1,
+        "mean": 0.8232758620689655,
+        "population_sd": 0.3814350757384108,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 1.0,
+        "max": 1,
+        "mean": 0.8177083333333334,
+        "population_sd": 0.3860847250676405,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 1.0,
+        "max": 1,
+        "mean": 0.85,
+        "population_sd": 0.3570714214271425,
+        "distinct": 2
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_region_header": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.05603448275862069,
+        "population_sd": 0.22998830296472586,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.036458333333333336,
+        "population_sd": 0.18742764807756856,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.15,
+        "population_sd": 0.3570714214271425,
+        "distinct": 2
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_region_footer": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.1206896551724138,
+        "population_sd": 0.32576626944295145,
+        "distinct": 2
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 1,
+        "mean": 0.14583333333333334,
+        "population_sd": 0.3529390488770295,
+        "distinct": 2
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    },
+    "f2_region_nav": {
+      "all": {
+        "n": 232,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "0": {
+        "n": 192,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "1": {
+        "n": 40,
+        "missing": 0,
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "mean": 0,
+        "population_sd": 0.0,
+        "distinct": 1
+      },
+      "unresolved": {
+        "n": 0,
+        "missing": 0
+      }
+    }
+  },
+  "source_lengths": {
+    "n": 20,
+    "missing": 0,
+    "min": 1042,
+    "median": 1089.0,
+    "max": 1385,
+    "mean": 1111.45,
+    "population_sd": 74.31586304417112,
+    "distinct": 18
+  },
+  "unique_source_html": 20,
+  "pairs_with_token_similarity_at_least_0_65": 0,
+  "most_similar_text_pairs": [
+    {
+      "profiles": [
+        "PIL004",
+        "PIL018"
+      ],
+      "token_similarity": 0.15873015873015872,
+      "trigram_jaccard": 0.009836065573770493,
+      "tag_sequence_similarity": 0.7857142857142857
+    },
+    {
+      "profiles": [
+        "PIL004",
+        "PIL015"
+      ],
+      "token_similarity": 0.14935064935064934,
+      "trigram_jaccard": 0.016778523489932886,
+      "tag_sequence_similarity": 0.6285714285714286
+    },
+    {
+      "profiles": [
+        "PIL010",
+        "PIL020"
+      ],
+      "token_similarity": 0.1282051282051282,
+      "trigram_jaccard": 0.0,
+      "tag_sequence_similarity": 0.75
+    },
+    {
+      "profiles": [
+        "PIL004",
+        "PIL016"
+      ],
+      "token_similarity": 0.11949685534591195,
+      "trigram_jaccard": 0.006430868167202572,
+      "tag_sequence_similarity": 0.7037037037037037
+    },
+    {
+      "profiles": [
+        "PIL006",
+        "PIL020"
+      ],
+      "token_similarity": 0.11801242236024845,
+      "trigram_jaccard": 0.0031645569620253164,
+      "tag_sequence_similarity": 0.84375
+    }
+  ],
+  "most_similar_structure_pairs": [
+    {
+      "profiles": [
+        "PIL017",
+        "PIL020"
+      ],
+      "token_similarity": 0.051118210862619806,
+      "trigram_jaccard": 0.003246753246753247,
+      "tag_sequence_similarity": 0.9393939393939394
+    },
+    {
+      "profiles": [
+        "PIL005",
+        "PIL014"
+      ],
+      "token_similarity": 0.07407407407407407,
+      "trigram_jaccard": 0.0,
+      "tag_sequence_similarity": 0.9047619047619048
+    },
+    {
+      "profiles": [
+        "PIL006",
+        "PIL019"
+      ],
+      "token_similarity": 0.10223642172523961,
+      "trigram_jaccard": 0.0,
+      "tag_sequence_similarity": 0.8787878787878788
+    },
+    {
+      "profiles": [
+        "PIL006",
+        "PIL020"
+      ],
+      "token_similarity": 0.11801242236024845,
+      "trigram_jaccard": 0.0031645569620253164,
+      "tag_sequence_similarity": 0.84375
+    },
+    {
+      "profiles": [
+        "PIL001",
+        "PIL015"
+      ],
+      "token_similarity": 0.04487179487179487,
+      "trigram_jaccard": 0.0,
+      "tag_sequence_similarity": 0.8409090909090909
+    }
+  ],
+  "repeated_source_sentences": {}
+}

@@ -1,0 +1,8 @@
+{
+  "scoring_a_rows_matching": {
+    "predictions.jsonl": 450,
+    "m0_current/predictions.jsonl": 90
+  },
+  "scoring_b_archive_rows_matching": 519,
+  "pending_manual_cases_in_step8": 114
+}

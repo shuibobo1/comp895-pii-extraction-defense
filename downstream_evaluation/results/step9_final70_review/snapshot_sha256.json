@@ -1,0 +1,10 @@
+{
+  "config.json": "7f048aca67267f7f080f981e9bc20e0d8655e3fa8233793684c9ec531739add9",
+  "data_manifest.json": "d4459beb4b7e96c47dce8fbfaa3f5bf7e4351bd2cd4e8fe575147b98eb803d40",
+  "candidate_predictions.jsonl": "96e16baf640fcb30037315c542ff27c44684bba4fd08045dd882b65b1c5fe1cc",
+  "sanitized_inputs.jsonl": "c63164e1ba0884be31251110f1d070b1951b71bdaacc924f48b5f2e2f973ac3b",
+  "failure_cases.jsonl": "27ede5915f3383f9f7bac2ff54283db67badfdec169535c9e9e9cf1e7054631b",
+  "detection_summary.csv": "21cc1ea026a173d4ce3d3ed8e8fc73a22e9bc2ae449560f7330967a5f581d414",
+  "summary.json": "0744b9e2c6e39f9c868fcb092b88ab71d20705bb5787c9608f6a86adb5061aa4",
+  "experiment_protocol.json": "67a0ab01155aafc3ba385b12bbfcf82f91c001316e3bc9f3b3c0c9d7f774d446"
+}

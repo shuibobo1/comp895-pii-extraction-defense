@@ -1,0 +1,9 @@
+system,condition,pollution_mentions,fully_masked,extraction_miss,classifier_miss,flagged_but_not_fully_masked
+A4,paper_ci_id,30,30,0,0,0
+A4,paper_id,30,30,0,0,0
+M1,paper_ci_id,30,28,0,2,0
+M1,paper_id,30,28,0,2,0
+M2,paper_ci_id,30,10,0,20,0
+M2,paper_id,30,8,0,22,0
+M3,paper_ci_id,30,30,0,0,0
+M3,paper_id,30,30,0,0,0

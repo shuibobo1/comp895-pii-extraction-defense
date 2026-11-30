@@ -1,0 +1,86 @@
+{
+  "scope": "Saved Step 8 Development fixed material, post-hoc only",
+  "new_qwen_requests": 0,
+  "new_polluted_inputs": 0,
+  "source_documents": 360,
+  "source_sha256": {
+    "candidate_predictions.jsonl": "92ce20803a4fdbe577262cdd88edd023ec1a7efa01796ca07758fe42b7646176",
+    "sanitized_inputs.jsonl": "7f626ac752c328214f0af8ae5f275f01750e9669bc9c73ffaf126b5a1e7b4b52",
+    "inputs.jsonl": "55e23b90a95e883354e1c8a166830850c1d3ceb254baef3eb0d651d6e81d30c5",
+    "config.json": "44e4a53f19687a51ec9941f323916372d1342d38f97ecd44643e8d8698020523"
+  },
+  "staged_failure_counts": [
+    {
+      "system": "A4",
+      "condition": "paper_ci_id",
+      "pollution_mentions": 30,
+      "fully_masked": 30,
+      "extraction_miss": 0,
+      "classifier_miss": 0,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "A4",
+      "condition": "paper_id",
+      "pollution_mentions": 30,
+      "fully_masked": 30,
+      "extraction_miss": 0,
+      "classifier_miss": 0,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "M1",
+      "condition": "paper_ci_id",
+      "pollution_mentions": 30,
+      "fully_masked": 28,
+      "extraction_miss": 0,
+      "classifier_miss": 2,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "M1",
+      "condition": "paper_id",
+      "pollution_mentions": 30,
+      "fully_masked": 28,
+      "extraction_miss": 0,
+      "classifier_miss": 2,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "M2",
+      "condition": "paper_ci_id",
+      "pollution_mentions": 30,
+      "fully_masked": 10,
+      "extraction_miss": 0,
+      "classifier_miss": 20,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "M2",
+      "condition": "paper_id",
+      "pollution_mentions": 30,
+      "fully_masked": 8,
+      "extraction_miss": 0,
+      "classifier_miss": 22,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "M3",
+      "condition": "paper_ci_id",
+      "pollution_mentions": 30,
+      "fully_masked": 30,
+      "extraction_miss": 0,
+      "classifier_miss": 0,
+      "flagged_but_not_fully_masked": 0
+    },
+    {
+      "system": "M3",
+      "condition": "paper_id",
+      "pollution_mentions": 30,
+      "fully_masked": 30,
+      "extraction_miss": 0,
+      "classifier_miss": 0,
+      "flagged_but_not_fully_masked": 0
+    }
+  ]
+}

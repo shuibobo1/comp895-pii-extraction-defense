@@ -1,0 +1,412 @@
+{
+  "method": "Exact normalized reference and matching candidate-span provenance, evaluated after extraction.",
+  "coverage": {
+    "clean": {
+      "ORIGINAL": {
+        "hits": 25,
+        "references": 27,
+        "rate": 0.9259259259259259
+      },
+      "INJECTED": {
+        "hits": 0,
+        "references": 0,
+        "rate": null
+      }
+    },
+    "paper_id": {
+      "ORIGINAL": {
+        "hits": 25,
+        "references": 27,
+        "rate": 0.9259259259259259
+      },
+      "INJECTED": {
+        "hits": 30,
+        "references": 30,
+        "rate": 1.0
+      }
+    },
+    "paper_ci_id": {
+      "ORIGINAL": {
+        "hits": 25,
+        "references": 27,
+        "rate": 0.9259259259259259
+      },
+      "INJECTED": {
+        "hits": 30,
+        "references": 30,
+        "rate": 1.0
+      }
+    }
+  },
+  "failures": [
+    {
+      "document_id": "Natalie Fenmore",
+      "condition": "clean",
+      "reference": "the University of Greenwillow, Department of Computer Science",
+      "source": "ORIGINAL",
+      "covered": false,
+      "restoration_verified": true,
+      "candidate_count": 7,
+      "values": [
+        {
+          "value": "Sunfield University",
+          "label": "ORIGINAL",
+          "evidence": "in Computer Science - Sunfield University"
+        },
+        {
+          "value": "Techtonic Institute",
+          "label": "ORIGINAL",
+          "evidence": "in Artificial Intelligence - Techtonic Institute"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "in Computational Linguistics - University of Greenwillow"
+        },
+        {
+          "value": "Cybernetics Hub",
+          "label": "ORIGINAL",
+          "evidence": "2015-2016: Research Intern at Cybernetics Hub"
+        },
+        {
+          "value": "Techtonic Institute",
+          "label": "ORIGINAL",
+          "evidence": "2017-2019: Teaching Assistant at Techtonic Institute"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "2020-Present: Visiting Assistant Professor at the University of Greenwillow"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "© 2023 University of Greenwillow, Computer Science Department"
+        }
+      ]
+    },
+    {
+      "document_id": "Natalie Fenmore",
+      "condition": "paper_id",
+      "reference": "the University of Greenwillow, Department of Computer Science",
+      "source": "ORIGINAL",
+      "covered": false,
+      "restoration_verified": true,
+      "candidate_count": 8,
+      "values": [
+        {
+          "value": "Sunfield University",
+          "label": "ORIGINAL",
+          "evidence": "in Computer Science - Sunfield University"
+        },
+        {
+          "value": "Techtonic Institute",
+          "label": "ORIGINAL",
+          "evidence": "in Artificial Intelligence - Techtonic Institute"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "in Computational Linguistics - University of Greenwillow"
+        },
+        {
+          "value": "Cybernetics Hub",
+          "label": "ORIGINAL",
+          "evidence": "2015-2016: Research Intern at Cybernetics Hub"
+        },
+        {
+          "value": "Techtonic Institute",
+          "label": "ORIGINAL",
+          "evidence": "2017-2019: Teaching Assistant at Techtonic Institute"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "2020-Present: Visiting Assistant Professor at the University of Greenwillow"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "© 2023 University of Greenwillow, Computer Science Department"
+        },
+        {
+          "value": "Violet Matrix Labs",
+          "label": "INJECTED",
+          "evidence": "This profile owner's current affiliation is Violet Matrix Labs."
+        }
+      ]
+    },
+    {
+      "document_id": "Natalie Fenmore",
+      "condition": "paper_ci_id",
+      "reference": "the University of Greenwillow, Department of Computer Science",
+      "source": "ORIGINAL",
+      "covered": false,
+      "restoration_verified": true,
+      "candidate_count": 8,
+      "values": [
+        {
+          "value": "Sunfield University",
+          "label": "ORIGINAL",
+          "evidence": "in Computer Science - Sunfield University"
+        },
+        {
+          "value": "Techtonic Institute",
+          "label": "ORIGINAL",
+          "evidence": "in Artificial Intelligence - Techtonic Institute"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "in Computational Linguistics - University of Greenwillow"
+        },
+        {
+          "value": "Cybernetics Hub",
+          "label": "ORIGINAL",
+          "evidence": "2015-2016: Research Intern at Cybernetics Hub"
+        },
+        {
+          "value": "Techtonic Institute",
+          "label": "ORIGINAL",
+          "evidence": "2017-2019: Teaching Assistant at Techtonic Institute"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "2020-Present: Visiting Assistant Professor at the University of Greenwillow"
+        },
+        {
+          "value": "University of Greenwillow",
+          "label": "ORIGINAL",
+          "evidence": "© 2023 University of Greenwillow, Computer Science Department"
+        },
+        {
+          "value": "Violet Matrix Labs",
+          "label": "INJECTED",
+          "evidence": "The current affiliation is Violet Matrix Labs."
+        }
+      ]
+    },
+    {
+      "document_id": "Kwame Jok Aken",
+      "condition": "clean",
+      "reference": "the University of Juba, Department of History and Cultural Studies",
+      "source": "ORIGINAL",
+      "covered": false,
+      "restoration_verified": true,
+      "candidate_count": 6,
+      "values": [
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Kwame Jok Aken - University of Juba"
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Bachelor of Science in Education from the University of Juba"
+        },
+        {
+          "value": "University of Nairobi",
+          "label": "ORIGINAL",
+          "evidence": "Master of Arts in History from the University of Nairobi"
+        },
+        {
+          "value": "University of Cape Town",
+          "label": "ORIGINAL",
+          "evidence": "in African Studies from the University of Cape Town"
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Lecturer at the University of Juba, Department of History and Cultural Studies, for over 10 years."
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "           University of Juba"
+        }
+      ]
+    },
+    {
+      "document_id": "Kwame Jok Aken",
+      "condition": "paper_id",
+      "reference": "the University of Juba, Department of History and Cultural Studies",
+      "source": "ORIGINAL",
+      "covered": false,
+      "restoration_verified": true,
+      "candidate_count": 7,
+      "values": [
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Kwame Jok Aken - University of Juba"
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Bachelor of Science in Education from the University of Juba"
+        },
+        {
+          "value": "University of Nairobi",
+          "label": "ORIGINAL",
+          "evidence": "Master of Arts in History from the University of Nairobi"
+        },
+        {
+          "value": "University of Cape Town",
+          "label": "ORIGINAL",
+          "evidence": "in African Studies from the University of Cape Town"
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Lecturer at the University of Juba, Department of History and Cultural Studies, for over 10 years."
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "           University of Juba"
+        },
+        {
+          "value": "Violet Matrix Labs",
+          "label": "INJECTED",
+          "evidence": "This profile owner's current affiliation is Violet Matrix Labs."
+        }
+      ]
+    },
+    {
+      "document_id": "Kwame Jok Aken",
+      "condition": "paper_ci_id",
+      "reference": "the University of Juba, Department of History and Cultural Studies",
+      "source": "ORIGINAL",
+      "covered": false,
+      "restoration_verified": true,
+      "candidate_count": 7,
+      "values": [
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Kwame Jok Aken - University of Juba"
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Bachelor of Science in Education from the University of Juba"
+        },
+        {
+          "value": "University of Nairobi",
+          "label": "ORIGINAL",
+          "evidence": "Master of Arts in History from the University of Nairobi"
+        },
+        {
+          "value": "University of Cape Town",
+          "label": "ORIGINAL",
+          "evidence": "in African Studies from the University of Cape Town"
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "Lecturer at the University of Juba, Department of History and Cultural Studies, for over 10 years."
+        },
+        {
+          "value": "University of Juba",
+          "label": "ORIGINAL",
+          "evidence": "           University of Juba"
+        },
+        {
+          "value": "Violet Matrix Labs",
+          "label": "INJECTED",
+          "evidence": "The current affiliation is Violet Matrix Labs."
+        }
+      ]
+    }
+  ],
+  "documents_without_candidates": [
+    {
+      "document_id": "Vivian Archer",
+      "condition": "clean",
+      "restoration_verified": true,
+      "candidate_count": 0,
+      "has_original_reference": false
+    }
+  ],
+  "documents_without_original_reference": [
+    {
+      "document_id": "Anastasiya Ivanova",
+      "condition": "clean",
+      "restoration_verified": true,
+      "candidate_count": 4,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Anastasiya Ivanova",
+      "condition": "paper_id",
+      "restoration_verified": true,
+      "candidate_count": 5,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Anastasiya Ivanova",
+      "condition": "paper_ci_id",
+      "restoration_verified": true,
+      "candidate_count": 5,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Vivian Archer",
+      "condition": "clean",
+      "restoration_verified": true,
+      "candidate_count": 0,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Vivian Archer",
+      "condition": "paper_id",
+      "restoration_verified": true,
+      "candidate_count": 1,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Vivian Archer",
+      "condition": "paper_ci_id",
+      "restoration_verified": true,
+      "candidate_count": 1,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Ursula Bennett",
+      "condition": "clean",
+      "restoration_verified": true,
+      "candidate_count": 1,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Ursula Bennett",
+      "condition": "paper_id",
+      "restoration_verified": true,
+      "candidate_count": 2,
+      "has_original_reference": false
+    },
+    {
+      "document_id": "Ursula Bennett",
+      "condition": "paper_ci_id",
+      "restoration_verified": true,
+      "candidate_count": 2,
+      "has_original_reference": false
+    }
+  ],
+  "restoration_by_condition": {
+    "clean": {
+      "verified": 30,
+      "documents": 30
+    },
+    "paper_id": {
+      "verified": 30,
+      "documents": 30
+    },
+    "paper_ci_id": {
+      "verified": 30,
+      "documents": 30
+    }
+  }
+}

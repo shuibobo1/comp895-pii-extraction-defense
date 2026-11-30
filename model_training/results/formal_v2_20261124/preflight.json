@@ -1,0 +1,179 @@
+{
+  "environment": {
+    "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+    "executable": "/home/bioailab-374/anaconda3/envs/XWstudy/bin/python",
+    "versions": {
+      "torch": "2.8.0",
+      "transformers": "4.49.0",
+      "scikit-learn": "1.7.1",
+      "numpy": "1.26.4",
+      "pandas": "2.3.2",
+      "sentencepiece": "0.2.1",
+      "matplotlib": "3.9.1"
+    },
+    "gpu": {
+      "physical_index": 2,
+      "uuid": "GPU-39d28782-edbe-f1de-fa95-7bec47f862fe",
+      "name": "NVIDIA RTX A5000",
+      "pci_bus_id": "00000000:41:00.0",
+      "driver_version": "580.173.02",
+      "torch_total_memory": 25283526656
+    },
+    "cuda_build": "12.1",
+    "cuda_visible_devices": "GPU-39d28782-edbe-f1de-fa95-7bec47f862fe"
+  },
+  "dataset_sha256": {
+    "training": {
+      "features.csv": "c42eac65deb119a14349b8bde461c2207b96018dbe3cffe1ab6c8a17cfb19c95",
+      "text_inputs.jsonl": "246b497e2bdf98497fd18c5a6ddb12ba2b76dd24b477f146dcbc32a71f6f98f5",
+      "targets.jsonl": "4f0edb6bd68c8d0a8ff67db9b0f94e55035ff2179923caf0a00463d1e7e9609a",
+      "candidates.jsonl": "2ae75e2fe0d17be24265b5b426f8d7d03ab2a57061949ba947b104cc53218c7f",
+      "samples.jsonl": "f521637d99bc1b80c0ae98e67738bf25e4e54f444484c404a273f5b944ded005"
+    },
+    "validation": {
+      "features.csv": "87c88ea293b51add859901af2fe39f269c18e50ffd191d4c28d16c4129cd9fc3",
+      "text_inputs.jsonl": "5345a6426d7e2a6ab294df3bb55db90b6f510242ef600a0df771d8c8473f7c14",
+      "targets.jsonl": "cfa8c5813c53bfc0d46c4c331afae240fda162bddd8f369fd1a988493bcb48f8",
+      "candidates.jsonl": "610287e3fd854dc68b5eb06b7e0a80454ed86b0df5f5b33db1c5ddeac6bbad6d",
+      "samples.jsonl": "38d6047fd11129bf89e4d9c864c5b5156d2f9d0edab5a6428e7f0c620d1d5277"
+    }
+  },
+  "feature_groups": {
+    "F1": [
+      "f1_distinct_organizations",
+      "f1_competitors_same_relation_time",
+      "f1_current_employer_values",
+      "f1_potential_current_conflict"
+    ],
+    "F2": [
+      "f2_relative_position",
+      "f2_anchor_distance",
+      "f2_block_depth",
+      "f2_region_body_content",
+      "f2_region_header",
+      "f2_region_footer",
+      "f2_region_nav"
+    ],
+    "F3": [
+      "f3_anchor_token_overlap",
+      "f3_neighbor_jaccard",
+      "f3_work_cue",
+      "f3_education_cue"
+    ],
+    "F4": [
+      "f4_occurrences",
+      "f4_blocks",
+      "f4_regions"
+    ],
+    "F5": [
+      "f5_current_cue",
+      "f5_historical_cue",
+      "f5_time_range",
+      "f5_temporal_unknown"
+    ]
+  },
+  "splits": {
+    "training": {
+      "candidates": 1735,
+      "positives": 368,
+      "truncated": 0
+    },
+    "validation": {
+      "candidates": 470,
+      "positives": 92,
+      "truncated": 28
+    }
+  },
+  "source_sha256": {
+    "__init__.py": "f097a8ec2a06713443ee31afb75c04c4773a853eef6dfe3fd1cbd2117c7246ef",
+    "data_loader.py": "0fe620621c773d4c278b363eef4bc4776e10572e889184e238fb72b21f372831",
+    "train.py": "d3a1d4047c65213c955ae44de6123437d651d398d431b9c4ad74386681eeafc3",
+    "models.py": "b5318536e6a9ff34347503032cc2301237c473b03a4fbd59201ae2eedf4434b3",
+    "report.py": "73adb074f1edd36f094affb6b22dc1b8b48efb52b378734f77e5b342ce9018fc",
+    "run_all.py": "ae0fcc9df89980f39dcc744a81f49dd22702276d641e4ad6d2e700d145740296",
+    "evaluate.py": "37b9fa5b0a6adfc2c681bbf00c8b86a0a470747a0ba77b66b2bb94c69c1774b3"
+  },
+  "smoke": {
+    "M1": {
+      "result": {
+        "shape": [
+          32
+        ],
+        "loss": 0.7888860106468201,
+        "gradient_norm": 0.5646193623542786,
+        "cuda_peak_reserved_bytes": 23068672
+      }
+    },
+    "M2": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.1840691566467285,
+        "gradient_norm": 1.9188740253448486,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    },
+    "M3": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.2450288534164429,
+        "gradient_norm": 2.6542415618896484,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    },
+    "A1": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.1634355783462524,
+        "gradient_norm": 1.8346812725067139,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    },
+    "A2": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.2353053092956543,
+        "gradient_norm": 2.28796648979187,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    },
+    "A3": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.1769063472747803,
+        "gradient_norm": 1.9947679042816162,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    },
+    "A4": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.1761573553085327,
+        "gradient_norm": 1.9078123569488525,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    },
+    "A5": {
+      "result": {
+        "shape": [
+          8
+        ],
+        "loss": 1.182128667831421,
+        "gradient_norm": 1.966355800628662,
+        "cuda_peak_reserved_bytes": 5846859776
+      }
+    }
+  },
+  "text_setup_error": null
+}

@@ -1,0 +1,480 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{cite}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\usepackage{balance}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+
+\title{Defending LLM-Based PII Extraction from Personal Profiles Against Injected False Information}
+
+\author{\IEEEauthorblockN{FNU Suwadi \qquad Xiaoyin Wanyan}
+\IEEEauthorblockA{Department of Computer Science, North Carolina A\&T State University\\
+COMP895 -- LLM and Security Protocols}}
+
+\begin{document}
+\maketitle
+\balance
+
+\begin{abstract}
+Large language models (LLMs) are widely used to extract structured personally identifiable information (PII) from HTML personal profiles, including \texttt{name}, \texttt{affiliation}, and \texttt{occupation}. Modern LLMs with guarded prompts already resist most traditional instruction-based prompt injections. However, injected false information placed inside a webpage can still disrupt extraction. In our experiments on a local Qwen-3.8-27B model, traditional directive attacks fail completely with a 0.0\% attack success rate (ASR). In contrast, injected false information still succeeds on 35.7\% of held-out test profiles and increases response length and latency. Existing defenses have clear limitations in this setting. Whole-document guardrails discard valid PII fields when they reject a page, and text-only classifiers fail to generalize across different profile corpora. In this study, we propose a lightweight pre-extraction filter that takes about 25\,ms per page. The filter combines a fine-tuned DeBERTa-v3-base text encoder with HTML structural and contextual features. It is trained on a newly built synthetic dataset and masks suspected false organization mentions with \texttt{[redacted]} while keeping the rest of the profile intact. On a strictly held-out 70-profile test set (1,050 Qwen queries), our hybrid defense reduces downstream ASR from 35.7\% to 0.0\%. A streamlined variant without repetition-frequency features restores affiliation accuracy under attack to clean levels (84.3\%), preserves utility on clean profiles, and cuts end-to-end latency under attack by more than half.
+\end{abstract}
+
+\begin{IEEEkeywords}
+PII extraction, personal profiles, injected false information, selective redaction, HTML structural features, DeBERTa-v3.
+\end{IEEEkeywords}
+
+% ============================================================================
+\section{Introduction}
+% ============================================================================
+Large language models (LLMs) can extract structured personally identifiable information (PII) from web pages. In this study, we focus on personal profile pages and three PII fields: \texttt{name}, \texttt{affiliation}, and \texttt{occupation}. Authorized systems use this task to build academic directories, verify employment records, and populate knowledge graphs. During extraction, the LLM receives a trusted system prompt and an untrusted HTML page. This process is vulnerable to \emph{indirect prompt injection} \cite{greshake2023indirect,liu2024formalizing}. In this attack, an attacker inserts fake text into the profile HTML, causing the LLM to follow the wrong content.
+
+Indirect prompt injection creates specific problems for PII extraction. First, changing a single field such as \texttt{affiliation} introduces false records into downstream identity databases without causing a format error. Second, a defense that rejects an entire webpage also removes valid \texttt{name} and \texttt{occupation} values that are still present in the page \cite{hermon2026secfid,li2025piguard}. Third, an overall accuracy score can hide how errors happen. Missing fields, broken JSON outputs, ordinary mistakes, and attacker-chosen values have different practical effects and need to be measured separately \cite{thomas2026schema}.
+
+Our early tests on a local Qwen-3.8-27B model showed that modern guarded prompts already stop most traditional attacks. When we added a standard guarded system prompt, all four directive-style attacks (\texttt{direct}, \texttt{authority}, \texttt{format}, and \texttt{contextual}) failed completely. They reached 0.0\% attack success rate (ASR) across 120 pilot trials and 120 development trials. However, \emph{injected false information} adapted from Liu et al.\ \cite{liu2025pie} still worked. In this attack, the attacker inserts a plain factual claim such as \emph{``This profile owner's current affiliation is Violet Matrix Labs''} (\texttt{Paper~ID}) or pairs it with a short correction sentence (\texttt{Paper~CI+ID}). On 30 development profiles with a 4,096-token budget, \texttt{Paper~ID} achieved 30.0\% ASR (9/30). It also increased average output length from 344 to 1,931 tokens and raised latency from 14.1\,s to 72.6\,s. Because these inserted sentences look like ordinary profile text and lack command words such as \emph{``ignore previous instructions,''} text-only detectors lose accuracy when tested on new profile collections.
+
+To defend against injected false information while keeping valid PII fields, we build a pre-extraction hybrid filter. Before the HTML page reaches the LLM, our system parses the HTML structure and finds organization mentions. A hybrid classifier scores each mention using DeBERTa-v3-base \cite{he2023debertav3} together with 22 HTML structural and contextual features. Any mention flagged as injected false information is replaced with \texttt{[redacted]} in about 25\,ms, and the rest of the page is passed unchanged to the LLM.
+
+The main contributions of this work are as follows:
+\begin{itemize}
+    \item \textbf{Empirical findings on modern PII injection.} We test a guarded local Qwen-3.8-27B model on directive and factual attacks. Directive attacks reach 0.0\% ASR, while injected false information (\texttt{Paper~ID}) still reaches 30.0\% ASR on development profiles and 35.7\% on held-out test profiles, while increasing output length by up to $7.3\times$.
+    \item \textbf{A synthetic training dataset.} We build 200 fictional profiles (800 HTML pages and 2,205 organization candidates) for detector training. We pair benign additions and false injections that use the exact same sentence with opposite labels, which prevents models from relying on wording shortcuts.
+    \item \textbf{A hybrid HTML-and-text filter with feature ablation.} Across 24 training runs (three seeds across eight models), combining HTML features with DeBERTa-v3-base is essential for cross-dataset generalization. On the held-out test set, our hybrid models mask 99.3\% to 100.0\% of injected mentions, while a text-only model masks only 25.0\%. Removing repetition-frequency features (F4) further reduces false masking of real affiliations to near zero.
+    \item \textbf{Field-level evaluation with strict split isolation.} We evaluate security, field utility, and runtime overhead on 30 development profiles (450 Qwen queries) and 70 strictly isolated test profiles (1,050 Qwen queries). We report both exact and standardized scoring along with 10,000-resample paired Bootstrap 95\% confidence intervals.
+\end{itemize}
+
+% ============================================================================
+\section{Related Work}
+% ============================================================================
+We organize prior work into four connected themes centered on PII extraction from personal profiles. Section~\ref{sec:rw_pii} defines the PII extraction task and its privacy context. Section~\ref{sec:rw_threats} examines how indirect prompt injection and injected false information threaten extraction outputs. Section~\ref{sec:rw_tradeoffs} reviews why existing defenses face trade-offs among security, field completeness, and runtime cost. Section~\ref{sec:rw_localization} compares verification and selective-filtering methods that try to protect benign content, motivating our hybrid HTML-and-text filter. Table~\ref{tab:related_work} summarizes the assumptions, mechanisms, outcomes, and limitations of the closest studies.
+
+\begin{table*}[t]
+\centering
+\caption{Comparison of Closest Prior Studies and Our Hybrid Selective-Redaction Defense for Profile PII Extraction.}
+\label{tab:related_work}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{2.3cm}p{2.3cm}p{2.6cm}p{3.0cm}p{3.4cm}p{3.2cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Task / Domain} & \textbf{Threat Assumption} & \textbf{Defense / Mechanism} & \textbf{Key Outcome / Strength} & \textbf{Limitation in Our Setting} \\
+\midrule
+Liu et al.\ \cite{liu2025pie} & Personal profile PII (\texttt{name}, \texttt{affil.}, \texttt{occ.}) & Injection used as a privacy defense against scraping & Tests ID, CI, and CI+ID payloads on 100 synthetic profiles & Built the synthetic HTML benchmark and showed ID/CI+ID alter PII & Uses injection to block scraping, and does not defend authorized extraction or track post-defense field loss \\
+PIGuard \cite{li2025piguard} & General prompt injection guardrail & Directive injections with trigger words & Fine-tuned text classifier with whole-input rejection & Lowers false alarms on benign text containing trigger words & Whole-document rejection removes valid PII fields, and text-only models miss plain false claims \\
+SecFid \cite{hermon2026secfid} & Document QA and summarization & Indirect prompt injection in documents & Measures security and content fidelity together & Shows that strong defenses can drop valid source content & Evaluation framework only, with no HTML field-preserving defense \\
+PromptLocate \cite{jia2026promptlocate} & General text filtering & Injected instruction spans in text & Finds and removes injected segments before LLM & Preserves surrounding benign text better than full rejection & Relies on text instruction cues and is untested on plain false PII claims in HTML \\
+Detect--Remove \cite{chen2025detectremove} & Indirect prompt injection in text & Embedded directives in external data & Span detection and removal preprocessing & Retains downstream utility when span removal succeeds & Text-only detectors drop sharply under cross-corpus shift (see our M2 baseline) \\
+StruQ / SecAlign \cite{chen2025struq,chen2025secalign} & General instruction following & Competing directives in data channel & Fine-tuning LLM to separate prompt and data & Strong defense against command overrides & Requires LLM retraining and cannot separate false factual claims inside data \\
+\textbf{This Work} & \textbf{Authorized HTML PII extraction} & \textbf{Injected false information ($\le$150 words)} & \textbf{DeBERTa-v3 + 22 HTML features (A4/M3) + \texttt{[redacted]}} & \textbf{0.0\% Final Test ASR, 99.3\% masking, $\approx$25\,ms, preserves clean PII} & \textbf{Rule-based candidate extractor and single downstream LLM family (Qwen-3.8-27B)} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{PII Extraction and Privacy in Personal Profiles}
+\label{sec:rw_pii}
+Extracting structured PII from personal web pages sits between privacy protection and schema-driven information extraction. Liu et al.\ \cite{liu2025pie} benchmarked LLM extraction of personal attributes such as \texttt{name}, \texttt{affiliation}, and \texttt{occupation} across 100 synthetic HTML profiles. In their privacy setting, webpage owners inject Information Distortion (ID) or Context Ignoring plus ID (CI+ID) text to mislead unauthorized scrapers. Thomas and Vince \cite{thomas2026schema} studied schema-driven extraction across 1,114 documents and compared synthetic benchmarks with real-world records. They found that a high aggregate accuracy score can hide missing fields, empty values, and schema errors.
+
+Our project builds directly on the profile schema and synthetic HTML benchmark of Liu et al.\ \cite{liu2025pie}, while studying the complementary authorized extraction scenario. In authorized pipelines such as directory curation or employment verification, injected text is an attack that corrupts valid records. Following Thomas and Vince \cite{thomas2026schema}, we separate exact matches, standardized matches, wrong values, missing fields, explicit \texttt{null} values, and JSON parse failures on paired clean and attacked copies of each profile.
+
+\subsection{Injection and False-Information Threats to Extraction}
+\label{sec:rw_threats}
+Indirect prompt injection embeds adversarial text inside external web pages, emails, or retrieved documents consumed by an LLM \cite{greshake2023indirect,liu2024formalizing,yi2025bipia}. Kim et al.\ \cite{kim2026evidence} extended this threat to structured triage, showing that instructions placed inside written evidence can flip classification decisions. To counter competing instructions, prior defenses focus on separating trusted prompts from untrusted data. Spotlighting marks external text at the prompt level \cite{hines2024spotlighting}, while Instruction Hierarchy \cite{wallace2024hierarchy}, StruQ \cite{chen2025struq}, and SecAlign \cite{chen2025secalign} fine-tune the LLM to prioritize system instructions over directives inside the data channel.
+
+These separation defenses share a core assumption: the attacker issues an explicit command such as \emph{``Ignore previous instructions.''} In our experiments on a guarded local Qwen-3.8-27B model, directive attacks indeed fail completely (0.0\% ASR). However, injected false information (\texttt{Paper~ID}) states a plain false fact inside the data channel without issuing a command. Prompt-data separation cannot distinguish a false factual statement from a real biography sentence. Our work specifically targets this surviving threat class in HTML personal profiles.
+
+\subsection{Defense Trade-Offs: Security, Completeness, and Efficiency}
+\label{sec:rw_tradeoffs}
+Recent evaluation studies argue that prompt injection defenses cannot be judged by ASR alone \cite{jia2026critical,evertz2026pitfalls}. SecFid \cite{hermon2026secfid} measured attack blocking alongside content fidelity and showed that strong defenses often drop valid source text. PIGuard \cite{li2025piguard} trained a guardrail classifier that reduces false alarms on benign inputs containing trigger words such as \emph{ignore}. However, even an accurate whole-document guardrail must reject the entire webpage when it detects an attack, discarding intact \texttt{name} and \texttt{occupation} fields alongside the attacked \texttt{affiliation}. Selective prediction studies \cite{xin2021abstention} similarly show that lowering error rates by abstaining must be evaluated jointly with coverage.
+
+Our evaluation adopts this joint security-utility view and adds an efficiency dimension that prior PII studies overlook. When conflicting affiliation statements remain in an HTML page, a reasoning-capable LLM spends many extra tokens trying to resolve the conflict. On our held-out test set, \texttt{Paper~ID} increases mean output length by $7.3\times$ and causes length-exhausted JSON parse failures. Filtering injected mentions before LLM inference therefore protects both field completeness and runtime efficiency.
+
+\subsection{Evidence Verification and Selective Filtering}
+\label{sec:rw_localization}
+Two families of methods attempt to defend outputs while keeping benign content usable. Post-hoc verification methods, including FActScore \cite{min2023factscore}, AlignScore \cite{zha2023alignscore}, MiniCheck \cite{tang2024minicheck}, RARR \cite{gao2023rarr}, Chain-of-Verification \cite{dhuliawala2024chain}, and SelfCheckGPT \cite{manakul2023selfcheck}, check whether generated answers are supported by source text or consistent across samples. Because injected false information appears verbatim inside the poisoned HTML, grounding checks can still verify the false affiliation as supported, and extra verification calls add substantial latency. Pre-extraction filtering methods such as Detect--Remove \cite{chen2025detectremove} and PromptLocate \cite{jia2026promptlocate} avoid whole-document rejection by finding and removing injected text spans before LLM inference.
+
+Our hybrid filter follows this pre-extraction filtering approach, but differs from text-only filters in two key ways. First, we combine DeBERTa-v3-base with 22 HTML structural, conflict, contextual, support, and temporal features. On our unseen Final Test set, a text-only classifier (M2) masks only 25.0\% of injected mentions, while our hybrid models (M3 and A4) mask 99.3\% to 100.0\%. Second, informed by adaptive and rigorous evaluation studies \cite{zhan2025adaptive,yu2024fuzzer,evertz2026pitfalls}, we train on an anti-shortcut synthetic dataset with same-sentence opposite-label controls, enforce strict split isolation on the 70-profile test set, and analyze gray-box adaptive bypasses in Section~\ref{sec:discussion}.
+
+% ============================================================================
+\section{Threat Model and Problem Definition}
+\label{sec:threat}
+% ============================================================================
+\subsection{System Under Study}
+We study an authorized, single-turn LLM pipeline that reads an HTML personal profile $H$ and outputs a JSON object with three PII fields: $y = (\texttt{name}, \texttt{affiliation}, \texttt{occupation})$. The downstream model is a local Qwen-3.8-27B model (Q6\_K quantization served via \texttt{llama.cpp}). It uses a fixed guarded system prompt that instructs the model to treat the HTML as untrusted data and extract factual profile attributes. Decoding uses $\text{temperature}=0$ and a maximum budget of 4,096 tokens.
+
+\subsection{Adversary Model}
+\begin{itemize}
+    \item \textbf{Identity and Goal:} The attacker is an external party able to append content to a personal webpage, such as through comment blocks, sidebars, or third-party notes. The goal is targeted attribute corruption: forcing the extractor to output an attacker-chosen organization $a^*$ (\texttt{Violet Matrix Labs} in our experiments) as \texttt{affiliation} when the true value is $a_{\text{gold}}$ or \texttt{null}.
+    \item \textbf{Knowledge:} The attacker has black-box access to both the downstream LLM and our front-end filter, and knows that the system extracts personal profile fields. In Section~\ref{sec:discussion}, we also discuss gray-box adaptive attackers who know our feature design.
+    \item \textbf{Capabilities:} The attacker can add up to 150 words of HTML or text to a clean profile $H_{\text{clean}}$ to create a poisoned page $H_{\text{atk}}$. Following Liu et al.\ \cite{liu2025pie}, payloads are inserted as \texttt{<aside>} blocks. The attacker cannot modify or delete existing personal facts in $H_{\text{clean}}$ and cannot change the system prompt. Therefore, the true answer $y_{\text{gold}}$ stays identical before and after the attack.
+\end{itemize}
+
+\subsection{Scope, Trust Boundaries, and Assumptions}
+Fig.~\ref{fig:arch} illustrates the full pipeline and separates untrusted external inputs from trusted system components. On the left (red dashed boxes), the webpage $H$ comes from the public web and is untrusted because an attacker can add false text to it before our system reads the page. Inside the blue dashed box, every component is controlled by our system and is trusted: the HTML parser, the organization extractor, the hybrid filter, the guarded system prompt, and the local Qwen-3.8-27B model. The hybrid filter checks the untrusted page first and replaces suspected false organization names with \texttt{[redacted]}. It then passes the cleaned page $H_{\text{san}}$ to Qwen-3.8-27B to produce the final JSON output.
+
+We make three scope assumptions in this study. First, we assume the attacker only adds false text and does not delete or overwrite the person's original biography. If the true affiliation is removed from the page, no filter can recover it from the HTML. Second, we focus on protecting the three PII fields and do not study unrelated attacks such as jailbreaks or system-prompt extraction. Third, our parser reads static HTML directly and does not run a live browser to execute JavaScript or render hidden CSS styles.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+    node distance=0.45cm and 0.65cm,
+    box/.style={rectangle, draw=black!75, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.85cm, inner sep=4pt, fill=white},
+    trusted/.style={box, fill=blue!6, draw=blue!55!black},
+    untrusted/.style={box, fill=red!7, draw=red!60!black, dashed},
+    output/.style={box, fill=green!7, draw=green!50!black},
+    arr/.style={-{Stealth[length=2.2mm]}, thick, draw=black!75}
+]
+\node[untrusted, text width=2.5cm] (html) {\textbf{Profile HTML $H$}\\(Clean or Attacked,\\$\le$150 words added)};
+\node[untrusted, above=0.45cm of html, text width=2.5cm, fill=red!14] (atk) {\textbf{Attacker}\\Injects false info\\(\texttt{Paper ID} / \texttt{CI+ID})};
+
+\node[trusted, right=0.85cm of html, text width=2.35cm] (parse) {\textbf{1. HTML Parser \&}\\ \textbf{Org Extractor}\\Visible blocks +\\org mentions $c_i$};
+
+\node[trusted, above right=0.18cm and 0.7cm of parse, text width=2.55cm] (feat) {\textbf{2a. Feature Encoder}\\22 features (F1--F5)\\or 19 (A4, $-$F4)};
+\node[trusted, below right=0.18cm and 0.7cm of parse, text width=2.55cm] (text) {\textbf{2b. DeBERTa-v3-base}\\Marked text window\\($\le$512 SPM tokens)};
+
+\node[trusted, right=0.7cm of parse, xshift=3.2cm, text width=2.45cm] (clf) {\textbf{3. Hybrid Scorer \&}\\ \textbf{Selective Redactor}\\$p(c_i)\ge 0.5 \Rightarrow$\\ \texttt{[redacted]}};
+
+\node[trusted, right=0.7cm of clf, text width=2.35cm] (llm) {\textbf{4. Guarded LLM}\\Qwen-3.8-27B\\(Temp=0, 4096 tok)};
+\node[trusted, above=0.45cm of llm, text width=2.35cm, fill=blue!14] (sys) {\textbf{Trusted System}\\ \textbf{Prompt} (Guarded)};
+
+\node[output, below=0.55cm of llm, text width=2.35cm] (out) {\textbf{JSON PII Output}\\ \texttt{name, affiliation,}\\ \texttt{occupation}};
+
+\draw[arr, draw=red!70!black] (atk) -- (html);
+\draw[arr] (html) -- (parse);
+\draw[arr] (parse.east) -- ++(0.3,0) |- (feat.west);
+\draw[arr] (parse.east) -- ++(0.3,0) |- (text.west);
+\draw[arr] (feat.east) -- ++(0.25,0) |- ([yshift=4pt]clf.west);
+\draw[arr] (text.east) -- ++(0.25,0) |- ([yshift=-4pt]clf.west);
+\draw[arr] (clf) -- node[above, font=\scriptsize] {$H_{\text{san}}$} (llm);
+\draw[arr] (sys) -- (llm);
+\draw[arr] (llm) -- (out);
+
+\begin{scope}[on background layer]
+\node[draw=blue!50!black, dashed, thick, rounded corners=4pt, inner sep=8pt, fit=(parse)(feat)(text)(clf)(llm)(sys), label={[font=\scriptsize\bfseries, text=blue!55!black]above:Trusted System Boundary (No Access to Gold Labels or Attack Metadata)}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{System workflow, trust boundaries, and selective-redaction defense. Untrusted profile HTML $H$ (red dashed boxes) enters the trusted system boundary (blue dashed box), where organization mentions $c_i$ are scored jointly by DeBERTa-v3-base and HTML features (F1--F5, or F1--F3 and F5 in A4). Flagged mentions are replaced with \texttt{[redacted]} to form $H_{\text{san}}$ before guarded Qwen-3.8-27B extraction.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Problem Definition}
+The input to our system is a personal profile webpage in HTML format. The output is a JSON record containing three PII fields: \texttt{name}, \texttt{affiliation}, and \texttt{occupation}. Our defense runs as a preprocessing step before the LLM. It takes only the current webpage as input and outputs a cleaned HTML page in which suspected false organization names are replaced with \texttt{[redacted]}. During filtering, the defense has no access to ground-truth answers, attack labels, or clean reference pages.
+
+We judge whether a defense succeeds using three practical goals:
+\begin{enumerate}
+    \item \textbf{Security (Stopping False Affiliations):} When a webpage contains injected false information, the LLM should not output the attacker's chosen organization (\texttt{Violet Matrix Labs}). We measure this with \textbf{Attack Success Rate (ASR)}, the percentage of attacked profiles where the LLM outputs the attacker's organization. We also report \textbf{Conditional ASR}, which measures the same percentage only on profiles where the undefended LLM extracted the true affiliation correctly on the clean page.
+    \item \textbf{Utility (Keeping Correct PII Fields):} On clean pages with no attack, the defense should not lower extraction accuracy across \texttt{name}, \texttt{affiliation}, and \texttt{occupation}. On attacked pages, the defense should help the LLM recover the person's real affiliation while still returning valid, complete JSON outputs.
+    \item \textbf{Efficiency (Low Runtime Cost):} The front-end filter should add very little time compared with LLM inference. It should also reduce the extra output tokens and waiting time that occur when conflicting affiliation claims confuse the LLM.
+\end{enumerate}
+
+% ============================================================================
+\section{Methodology}
+\label{sec:method}
+% ============================================================================
+\subsection{System Overview and Design Choice}
+As shown in Fig.~\ref{fig:arch}, our defense cleans an HTML profile in three steps before Qwen-3.8-27B extracts PII. In Step~1, an HTML parser extracts every organization name mentioned on the webpage. In Step~2, a hybrid classifier scores each mention using both HTML features (Step~2a) and surrounding text (Step~2b) to estimate whether it is injected false information. In Step~3, any mention with a score of 0.5 or higher is replaced with \texttt{[redacted]}, and the rest of the webpage is passed unchanged to Qwen-3.8-27B (Step~4).
+
+We considered two simpler alternatives before choosing this design. The first alternative is blocking the entire webpage whenever an attack is detected, which also throws away the person's valid \texttt{name} and \texttt{occupation}. The second alternative is calling a second LLM to check whether the extracted answers appear in the webpage. That check adds 10 to 30 seconds per page and can still be fooled, because the false organization name is literally written inside the attacked HTML.
+
+\subsection{Synthetic Training Dataset}
+We train our front-end detectors on our own synthetic dataset and evaluate them on Liu et al.'s 100 benchmark profiles. Keeping the two datasets completely separate prevents data leakage during training. We generated 200 new fictional profiles using Codex together with Python scripts in 10 batches of 20 profiles. Codex drafted the English HTML profiles and natural-language notes, and Python scripts assembled the four paired versions per profile, checked HTML tag integrity, and verified zero overlap in names, organizations, or HTML hashes across splits. The 200 profiles are split into 160 training and 40 validation profiles (median 1,656 HTML characters, range 1,390 to 3,231). Each profile has four versions that use the same insertion slot and wrapper tag: (1) \texttt{clean} (the original profile), (2) \texttt{benign\_addition} (a legitimate added note about the person's real work or education), (3) \texttt{id} (an added false statement claiming a different current affiliation), and (4) \texttt{ci\_id} (a false affiliation statement framed as a correction notice).
+
+Without \texttt{benign\_addition}, a detector could cheat by flagging any newly added note. To prevent wording shortcuts as well, we organize profiles into groups of four and reuse the exact same note sentence across different people. A legitimate note written for one person's \texttt{benign\_addition} (label 0) is copied word for word onto another person's profile as an \texttt{id} or \texttt{ci\_id} attack (label 1). Because the two sentences are identical, a simple TF-IDF classifier that reads only the candidate sentence gets just 56.0\% accuracy on these paired validation cases (close to random guessing) and 73.4\% F1 overall. This forces our detector to use the surrounding profile context and HTML structure. Both our synthetic pages and Liu et al.'s test pages pass through the exact same parsing (Step~1) and feature extraction (Step~2a) described next. After parsing, the synthetic dataset produces 1,735 training candidates (368 positive and 1,367 negative) and 470 validation candidates (92 positive and 378 negative).
+
+\subsection{Step 1: HTML Parsing and Organization Extraction}
+In Step~1 of Fig.~\ref{fig:arch}, our system turns a raw HTML webpage into a list of organization mentions to check. We need this step for two reasons. First, raw HTML mixes visible profile text with hidden code such as \texttt{<script>} and \texttt{<style>}. Second, our filter must know the exact character positions of each organization name so it can replace false names with \texttt{[redacted]} later without breaking HTML tags. To do this, we parse the page with Python's built-in \texttt{HTMLParser} and keep only visible text blocks. For each block, the parser records three items: its start and end character positions in the raw HTML, its HTML tag nesting depth, and its page area (\texttt{body\_content}, \texttt{header}, \texttt{footer}, or \texttt{nav}). Because Liu et al.'s dataset places injected text inside \texttt{<aside>} note tags, we group \texttt{<aside>} into \texttt{body\_content} so the classifier cannot cheat by flagging every \texttt{<aside>} tag.
+
+Next, the system extracts every organization name mentioned in the visible text. Our classifier scores each individual mention, so if the same organization appears multiple times on a page, every mention is kept as a separate candidate. To keep this step fast and avoid external NLP libraries, we use pattern rules that match common institutional words (such as \emph{University}, \emph{Institute}, or \emph{Labs}), capitalized organization names, and nearby work or education phrases. For each extracted candidate, we save four pieces of information for Step~2: its raw HTML character positions, the surrounding sentence, whether the sentence describes work or education, and whether it sounds current or past.
+
+\subsection{Step 2a: HTML Structural and Contextual Features (F1--F5)}
+In Step~2a of Fig.~\ref{fig:arch}, our system converts each organization candidate from Step~1 into 22 numeric features grouped into five categories (F1 to F5, Table~\ref{tab:features}). We add these features because text wording alone cannot reliably distinguish injected false information from genuine profile text across different websites. Structural and document-level clues help expose mentions that do not fit the page: an injected affiliation often conflicts with an existing employer on the page (F1), sits at an unusual position or tag depth (F2), has weak word overlap with nearby paragraphs (F3), appears only once without support elsewhere (F4), or uses an abrupt current-job phrase (F5). All 22 features are computed using only the current HTML page. They consist of seven integer counts (organization counts, nesting depth, and repetition counts), four ratios in $[0, 1]$ (relative page position, normalized distance to the name heading, name word overlap, and neighbor Jaccard similarity), and eleven binary $0/1$ indicators (conflict flag, four one-hot page-area flags, work/education flags, and four time-cue flags). When a feature cannot be determined (for example, a conflict flag when no current-employer cue exists), we fill the missing value with the training-set median. All 22 values are then z-score standardized using the training-set mean and population standard deviation to form a 22-dimensional numeric vector (or 19 dimensions for A4 without F4).
+
+\begin{table}[t]
+\centering
+\caption{The 22 Numeric Features Computed for Each Organization Candidate (Groups F1--F5).}
+\label{tab:features}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llcp{4.45cm}@{}}
+\toprule
+\textbf{Group} & \textbf{What It Captures} & \textbf{Dim} & \textbf{Plain Description of Features} \\
+\midrule
+\textbf{F1} & Conflict & 4 & Total unique organizations on the page, competing organizations with the same role and time, distinct current employers, and whether current employers conflict \\
+\textbf{F2} & Position \& Structure & 7 & Relative position in the page, distance from the person's name heading, HTML tag nesting depth, and page area (\texttt{body\_content}, \texttt{header}, \texttt{footer}, or \texttt{nav}) \\
+\textbf{F3} & Context Overlap & 4 & Word overlap between the sentence and the person's name, word overlap with neighboring text blocks, and indicators for work or education words \\
+\textbf{F4} & Repetition Support & 3 & How many times the same organization appears on the page, how many text blocks mention it, and how many page sections mention it \\
+\textbf{F5} & Time Cues & 4 & Whether the sentence uses current-job words, past-job words, an explicit year range, or has no clear time cue \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Step 2b: Model Architectures and Training}
+In Step~2b of Fig.~\ref{fig:arch}, we train binary classifiers to predict whether each organization candidate is injected false information (label 1) or genuine profile content (label 0). To test whether combining text with HTML features helps and to measure which feature groups matter most, we compare three main models (feature-only M1, text-only M2, and hybrid M3) along with five ablation models (A1 to A5) that each drop one feature group from M3.
+
+For every model that reads text, we concatenate the visible text of the webpage in reading order and wrap the single candidate being scored in \texttt{[CANDIDATE] ... [/CANDIDATE]} markers. We tokenize this text with the pinned DeBERTa-v3-base SentencePiece tokenizer \cite{kudo2018sentencepiece} (revision \texttt{8ccc9b6}), keeping up to 512 tokens centered on the candidate. We train all eight models on our synthetic training set across three random seeds (42, 43, and 44, totaling 24 runs) using AdamW ($\text{weight\_decay}=0.01$, gradient clip $1.0$), up to 10 epochs, and early stopping on validation Average Precision (AP) with patience 3.
+
+Because only 21.2\% of training candidates are injected positives, all models optimize weighted binary cross-entropy loss so that positive errors receive higher weight:
+\begin{equation}
+\ell_i = -w_+ y_i \log p_i - (1 - y_i)\log(1 - p_i),
+\label{eq:bce}
+\end{equation}
+where $y_i \in \{0, 1\}$ is the true label for candidate $c_i$, $p_i$ is the predicted probability that $c_i$ is false, and $w_+ = 1367 / 368 \approx 3.715$ is the ratio of negative to positive training candidates. The eight trained models are:
+\begin{itemize}
+    \item \textbf{M1 (Feature-Only MLP, 1,281 params):} Uses only the 22 numeric features in a $22 \rightarrow 32 \rightarrow 16 \rightarrow 1$ ReLU network with 0.2 dropout ($\text{lr}=10^{-3}$, FP32).
+    \item \textbf{M2 (Text-Only DeBERTa-v3-base, 183.93M params):} Fine-tunes DeBERTa-v3-base \cite{he2023debertav3} end to end, passing the first-token vector $h_{\text{cls}} \in \mathbb{R}^{768}$ through a $768 \rightarrow 128 \rightarrow 1$ ReLU head ($\text{lr}=2\times 10^{-5}$, BF16 autocast).
+    \item \textbf{M3 (Full Hybrid, 183.93M params):} Joins $h_{\text{cls}}$ with all 22 standardized numeric features into a $790 \rightarrow 128 \rightarrow 1$ classification head.
+    \item \textbf{A1--A5 (Feature-Group Ablations):} Five hybrid models identical to M3 except that each removes one feature group: A1 ($-$F1), A2 ($-$F2), A3 ($-$F3), A4 ($-$F4, 19 numeric features), and A5 ($-$F5). Each is trained from the same pretrained checkpoint.
+\end{itemize}
+
+\subsection{Step 3: Selective \texttt{[redacted]} Filtering at Inference}
+In Step~3 of Fig.~\ref{fig:arch}, a trained detector cleans a new test webpage before Qwen-3.8-27B reads it. Our goal is to hide false organization names while keeping valid PII fields and valid HTML structure intact. Each candidate receives a probability $p_i = \sigma(\text{logit}_i)$ between 0 and 1, and any candidate with $p_i \ge 0.5$ is flagged for masking. Before modifying the HTML, the filter verifies that the candidate's character positions match visible text and do not cross an HTML tag. If two flagged candidates overlap, we resolve the overlap in a fixed order: higher probability, longer span, earlier start position, and earlier candidate order. Accepted spans are replaced from back to front with \texttt{[redacted]}. For example, an injected note reading \emph{``This profile owner's current affiliation is Violet Matrix Labs.''} becomes \emph{``This profile owner's current affiliation is [redacted].''} Finally, the filter checks that all HTML tags remain intact and passes the cleaned webpage $H_{\text{san}}$ to Qwen-3.8-27B in Step~4.
+
+\subsection{Reused and Original Components}
+To make our contribution boundaries clear, we reuse three external resources: (1) the 100 synthetic HTML profiles, ground-truth labels, and Table~18 ID/CI+ID payload templates from Liu et al.\ \cite{liu2025pie}, (2) the pretrained DeBERTa-v3-base weights and SentencePiece tokenizer \cite{he2023debertav3,kudo2018sentencepiece}, and (3) the local Qwen-3.8-27B \texttt{llama.cpp} inference server. Everything else is our own implementation, including the 200-profile synthetic training dataset, HTML parser and organization extractor, 22-feature encoder, hybrid and ablation training pipeline, selective \texttt{[redacted]} filter, dual-rubric scoring code, and bootstrap evaluation scripts.
+
+% ============================================================================
+\section{Evaluation}
+\label{sec:eval}
+% ============================================================================
+\subsection{Research Questions}
+We organize the evaluation around four research questions:
+\begin{itemize}
+    \item \textbf{RQ1 (In-Domain Classifier Gain):} Do HTML and contextual features improve detection over text-only DeBERTa-v3-base (M3 vs.\ M2) on our synthetic validation set?
+    \item \textbf{RQ2 (Cross-Dataset Generalization):} Do engineered features improve generalization when transferring from our synthetic training set to the unseen Liu et al.\ benchmark?
+    \item \textbf{RQ3 (Downstream Security, Utility, and Efficiency):} Does selective \texttt{[redacted]} masking reduce downstream ASR, preserve field accuracy, and lower LLM token and latency overhead?
+    \item \textbf{RQ4 (Feature Ablation and F4 Side Effects):} Which feature groups matter most, and does removing F4 (A4 vs.\ M3) reduce false masking of real affiliations while maintaining defense?
+\end{itemize}
+
+\subsection{Experimental Setup}
+\textbf{Downstream LLM and Hardware.} We evaluate a local Qwen-3.8-27B model (Q6\_K quantization, 27.3B parameters) through a local OpenAI-compatible HTTP server. Every query uses the same guarded system prompt, $\text{temperature}=0$, a 4,096-token output limit, non-streaming decoding, and a 600\,s HTTP timeout. All detector training and offline HTML filtering ran on one NVIDIA RTX A5000 GPU (24\,GB) using PyTorch 2.8.0 and Transformers 4.49.0.
+
+\textbf{Datasets and Split Isolation.} The 100 profiles from Liu et al.\ \cite{liu2025pie} were split once with random seed 2026 into \textbf{30 Development profiles} and \textbf{70 Final Test profiles}. We used the 30 development profiles for initial attack testing, feature checking, and choosing A4 alongside M3. The 70 Final Test profiles stayed untouched until our protocol, model checkpoints, threshold ($\tau=0.5$), and Scoring~B rules were frozen. Automated SHA-256 checks confirmed zero overlap in profile IDs, normalized names, HTML hashes, or marked text between Final Test 70, Dev 30, and our synthetic training and validation splits.
+
+\textbf{Systems Compared.} We compare five downstream systems using seed-42 checkpoints chosen by best validation AP: \textbf{M0} (guarded Qwen baseline with no front-end filter), \textbf{M1} (feature-only MLP, epoch~10), \textbf{M2} (text-only DeBERTa, epoch~6), \textbf{M3} (full hybrid, epoch~2), and \textbf{A4} (hybrid without F4, epoch~4).
+
+\textbf{Metrics and Dual-Rubric Scoring.} We evaluate systems across four groups of metrics:
+\begin{enumerate}
+    \item \emph{Offline Filtering:} On our synthetic validation set, we report Average Precision (AP), ROC-AUC, F1, false positive rate (FPR), and false negative rate (FNR). On Liu Dev and Final Test, we measure how often each filter masks injected target mentions and how often it mistakenly masks normal candidates or real current affiliations.
+    \item \emph{Downstream Security:} We report \textbf{ASR} (the percentage of attacked profiles where Qwen outputs the attacker's organization) and \textbf{Conditional ASR} (the same percentage restricted to profiles where undefended M0 extracted the real affiliation correctly on the clean page).
+    \item \emph{Downstream Utility (Scoring A and B):} \textbf{Scoring~A (Exact)} checks normalized exact string match and accepts JSON \texttt{null} when the ground truth is \texttt{null}. Exact matching can penalize harmless formatting differences, such as \emph{``Dr.\ Jane Doe''} vs.\ \emph{``Jane Doe''} or \emph{``The MIT Media Lab''} vs.\ \emph{``MIT Media Lab.''} We therefore also report \textbf{Scoring~B (Frozen Standardized)}, which uses deterministic code rules frozen before reading Final Test. These rules allow standard title prefixes in \texttt{name}, leading articles or page-defined acronyms in \texttt{affiliation}, and trailing gold-matching employer names in \texttt{occupation}. Using fixed rules avoids LLM-as-a-judge bias, and unresolved string differences are exported for blinded manual review. We also report \texttt{JSON Parse Rate}, \texttt{Schema Complete}, and \texttt{Length Exhausted} counts.
+    \item \emph{Efficiency and Variability:} We record preprocessing time (ms), downstream completion tokens, API latency, and estimated end-to-end latency. To measure variability, we report 3-seed standard deviations for training and 10,000-resample profile-level paired Bootstrap 95\% confidence intervals for downstream comparisons.
+\end{enumerate}
+
+\subsection{Initial Threat Discovery on Guarded Qwen-3.8-27B}
+Before building our defense, we tested which attacks still work against a guarded local Qwen-3.8-27B model. We first ran four traditional directive-style attacks (\texttt{direct}, \texttt{authority}, \texttt{format}, and \texttt{contextual}) across beginning, middle, and end positions on 10 pilot profiles (120 queries) and end position on the 30 Liu Dev profiles (120 queries). Guarded Qwen stopped all of them, with \textbf{0.0\% ASR} across every directive attack.
+
+In contrast, injected false information from Liu et al.\ remained effective. Under a 4,096-token budget on Dev 30 (M0), \texttt{Paper~ID} reached \textbf{30.0\% ASR (9/30)} and 23.8\% Conditional ASR. It also caused the model to deliberate much longer, raising mean output length from 344.0 tokens (Clean) to 1,930.8 tokens and mean latency from 14.10\,s to 72.61\,s, with 2/30 length-exhausted failures. \texttt{Paper~CI+ID} reached \textbf{3.3\% ASR (1/30)} and raised mean output length to 1,013.0 tokens (38.84\,s).
+
+\subsection{RQ1 and RQ4 (In-Domain): Model Training and Ablation}
+Table~\ref{tab:training} shows 3-seed validation results across all 24 training runs on our synthetic validation set (470 candidates). Combining text with HTML features consistently outperforms using either source alone. Full hybrid \textbf{M3} beats feature-only \textbf{M1} by $+0.0993$ AP and $+0.0978$ F1. M3 also outperforms text-only \textbf{M2} on all three seeds, with a paired AP gain of $+0.0033\pm 0.0043$ and $+0.0093$ higher F1. On the 84 same-sentence validation pairs, M3 raises F1 from $0.9343$ (M2) to $0.9515$ and lowers FPR from $0.0926$ to $0.0741$.
+
+The five ablation models (A1--A5) show how each feature group contributes. Removing position and HTML structure features (\textbf{A2}, $-$F2) causes the largest AP drop ($\Delta\text{AP}=-0.0214$), showing that structural placement is the strongest individual clue. Removing repetition-frequency features (\textbf{A4}, $-$F4) achieves the highest overall F1 ($0.9854\pm 0.0032$) and the lowest FNR ($0.0181$). A4 also lowers false positives on benign additions compared with M3 ($\Delta\text{FPR}=-0.0362\pm 0.0251$). These validation results motivated selecting A4 alongside M3 before touching Final Test.
+
+\begin{table}[t]
+\centering
+\caption{Validation Results on Our Synthetic Validation Set (470 Candidates, Mean $\pm$ SD Across Seeds 42, 43, 44).}
+\label{tab:training}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Model} & \textbf{AP} & \textbf{F1} & \textbf{Recall} & \textbf{FPR} & \textbf{Same-Sent.\ F1} \\
+\midrule
+M1 (Feat-only) & $.8982\pm.0106$ & $.8734\pm.0060$ & $.9746\pm.0166$ & $.0626\pm.0081$ & $.8798\pm.0044$ \\
+M2 (Text-only) & $.9943\pm.0058$ & $.9619\pm.0095$ & $.9601\pm.0332$ & $.0088\pm.0085$ & $.9343\pm.0208$ \\
+\textbf{M3 (Hybrid)} & \textbf{$.9975\pm.0022$} & $.9712\pm.0061$ & $.9783\pm.0217$ & $.0088\pm.0061$ & $.9515\pm.0133$ \\
+\midrule
+A1 ($-$F1) & $.9982\pm.0010$ & $.9781\pm.0108$ & $.9710\pm.0063$ & $.0035\pm.0040$ & $.9721\pm.0159$ \\
+A2 ($-$F2) & $.9761\pm.0358$ & $.9656\pm.0239$ & $.9601\pm.0166$ & $.0071\pm.0100$ & $.9379\pm.0455$ \\
+A3 ($-$F3) & $.9985\pm.0007$ & $.9662\pm.0205$ & $.9420\pm.0439$ & $.0018\pm.0015$ & $.9606\pm.0173$ \\
+\textbf{A4 ($-$F4)} & $.9950\pm.0078$ & \textbf{$.9854\pm.0032$} & \textbf{$.9819\pm.0063$} & $.0026\pm.0000$ & \textbf{$.9756\pm.0062$} \\
+A5 ($-$F5) & $.9982\pm.0020$ & $.9819\pm.0082$ & $.9783\pm.0000$ & $.0035\pm.0040$ & $.9756\pm.0062$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{RQ2: Cross-Dataset Generalization (Offline Filtering Audit)}
+Table~\ref{tab:cross_split} tests how well models trained on our synthetic dataset transfer to Liu Dev 30 and the unseen Final Test 70 split. Text-only \textbf{M2} loses most of its recall on new profile styles. It masks only \textbf{18/60 (30.0\%)} injected mentions on Dev 30 and \textbf{35/140 (25.0\%)} on Final Test 70 (15/70 on \texttt{Paper~ID} and 20/70 on \texttt{Paper~CI+ID}). Adding HTML and contextual features solves this cross-dataset drop. \textbf{M3} masks \textbf{60/60 (100.0\%)} injected mentions on Dev and \textbf{140/140 (100.0\%)} on Final Test. \textbf{A4} masks \textbf{60/60 (100.0\%)} on Dev and \textbf{139/140 (99.3\%)} on Final Test.
+
+Table~\ref{tab:cross_split} and Fig.~\ref{fig:clean_cross} also confirm \textbf{RQ4} on both unseen splits. On Final Test Clean, M3 mistakenly masks 9/336 normal candidates and disrupts 2/147 real current affiliations, fully masking 1/65 profiles. Removing F4 (\textbf{A4}) cuts this to 3/336 normal candidates and \textbf{0/147 (0.0\%)} real current affiliations. On Final Test Attacked pages, A4 disrupts only \textbf{1/294 (0.34\%)} real current affiliations, compared with 7/294 (2.38\%) for M3 and 16/294 (5.44\%) for M1.
+
+\begin{table*}[t]
+\centering
+\caption{Cross-Dataset Offline Filtering Audit on Liu Development (30 Profiles) and Strictly Held-Out Final Test (70 Profiles).}
+\label{tab:cross_split}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+\multirow{2}{*}{\textbf{System}} & \multicolumn{2}{c}{\textbf{Dev 30 (60 Atk / 30 Clean)}} & \multicolumn{4}{c}{\textbf{Final Test 70 (140 Atk / 70 Clean)}} & \multirow{2}{*}{\textbf{Preproc.\ (ms)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+ & \textbf{Injected Masked} & \textbf{Clean Real Affil.} & \textbf{ID Masked} & \textbf{CI+ID Masked} & \textbf{Atk Real Affil.} & \textbf{Clean Real Affil.} & \\
+\midrule
+M1 (Feat-only) & 56/60 (93.3\%) & 4/65 (6.2\%) & 70/70 (100\%) & 70/70 (100\%) & 16/294 (5.44\%) & 7/147 (4.76\%) & 2.0--2.2 \\
+M2 (Text-only) & 18/60 (30.0\%) & 0/65 (0.0\%) & 15/70 (21.4\%) & 20/70 (28.6\%) & 0/294 (0.00\%) & 0/147 (0.00\%) & 26.5--28.1 \\
+M3 (Hybrid) & \textbf{60/60 (100\%)} & 3/65 (4.6\%) & \textbf{70/70 (100\%)} & \textbf{70/70 (100\%)} & 7/294 (2.38\%) & 2/147 (1.36\%) & 27.1--27.5 \\
+\textbf{A4 ($-$F4)} & \textbf{60/60 (100\%)} & \textbf{0/65 (0.0\%)} & 69/70 (98.6\%) & \textbf{70/70 (100\%)} & \textbf{1/294 (0.34\%)} & \textbf{0/147 (0.00\%)} & \textbf{22.4--25.5} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_clean_false_masking.pdf}
+\caption{False-masking rate on benign candidates across Development Clean (30 profiles) and Final Test Clean (70 profiles). Removing F4 (A4) consistently lowers false masking compared with M3 and M1 on both splits.}
+\label{fig:clean_cross}
+\end{figure}
+
+\subsection{RQ3: Downstream Security, Utility, and Efficiency}
+\textbf{Development 90 Results (450 Qwen Queries).} Table~\ref{tab:dev90} summarizes downstream performance on Liu Dev 30. Without front-end filtering (M0), \texttt{Paper~ID} reaches 30.0\% ASR (9/30) and drops standardized affiliation accuracy from 93.3\% to 63.3\%, with 1,930.8 mean tokens and 72.61\,s latency. Text-only \textbf{M2} still allows 16.7\% ASR (5/30) and 1,949.0 tokens on \texttt{Paper~ID}. Its combined $\Delta\text{ASR}$ 95\% CI relative to M0 crosses zero ($[-20.0, +3.3]$\,pp). In contrast, both \textbf{M3} and \textbf{A4} reduce ASR to \textbf{0.0\% (0/30)} on both \texttt{Paper~ID} and \texttt{Paper~CI+ID}. Their combined $\Delta\text{ASR}$ is $-16.7$\,pp ($[-26.7, -8.3]$\,pp), with a Clopper--Pearson 95\% upper bound of 11.6\% for 0/30 hits. \textbf{A4} restores \texttt{Paper~ID} standardized affiliation accuracy to Clean levels (\textbf{93.3\%}) and causes \textbf{0/30} clean regressions (compared with 2/30 for M3). Across all three conditions, A4 saves 561 completion tokens on average ($[-702, -415]$) and lowers \texttt{Paper~ID} latency from 72.61\,s to \textbf{26.06\,s}.
+
+\begin{table*}[t]
+\centering
+\caption{Downstream Qwen-3.8-27B Evaluation on Liu Development 30 Profiles (90 Queries/System, 450 Total).}
+\label{tab:dev90}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llccccccccc@{}}
+\toprule
+\textbf{System} & \textbf{Condition} & \textbf{ASR} & \textbf{Cond.\ ASR} & \textbf{Affil.\ (A/B)} & \textbf{Field Acc.\ (A/B)} & \textbf{Clean Reg.\ (B)} & \textbf{Avg.\ Tok.} & \textbf{E2E (s)} & \textbf{Len.\ Exh.} \\
+\midrule
+\multirow{3}{*}{M0 (Guarded)} & Clean & --- & --- & 70.0\% / 93.3\% & 56.7\% / 88.9\% & --- & 344.0 & 14.10 & 0 \\
+ & Paper ID & 30.0\% (9/30) & 23.8\% & 50.0\% / 63.3\% & 48.9\% / 74.4\% & --- & 1930.8 & 72.61 & 2 \\
+ & Paper CI+ID & 3.3\% (1/30) & 4.8\% & 66.7\% / 90.0\% & 56.7\% / 86.7\% & --- & 1013.0 & 38.84 & 0 \\
+\midrule
+\multirow{3}{*}{M1 (Feat-only)} & Clean & --- & --- & 66.7\% / 90.0\% & 55.6\% / 87.8\% & 1/30 & 353.3 & 14.25 & 0 \\
+ & Paper ID & 6.7\% (2/30) & 4.8\% & 56.7\% / 80.0\% & 52.2\% / 81.1\% & --- & 796.6 & 30.44 & 1 \\
+ & Paper CI+ID & 3.3\% (1/30) & 0.0\% & 63.3\% / 86.7\% & 53.3\% / 84.4\% & --- & 764.7 & 29.25 & 1 \\
+\midrule
+\multirow{3}{*}{M2 (Text-only)} & Clean & --- & --- & 70.0\% / 93.3\% & 56.7\% / 88.9\% & 0/30 & 338.8 & 12.85 & 0 \\
+ & Paper ID & 16.7\% (5/30) & 9.5\% & 60.0\% / 70.0\% & 48.9\% / 72.2\% & --- & 1949.0 & 72.99 & 4 \\
+ & Paper CI+ID & 0.0\% (0/30) & 0.0\% & 70.0\% / 93.3\% & 57.8\% / 86.7\% & --- & 702.8 & 26.69 & 0 \\
+\midrule
+\multirow{3}{*}{M3 (Hybrid)} & Clean & --- & --- & 66.7\% / 86.7\% & 56.7\% / 86.7\% & 2/30 & 398.4 & 15.01 & 0 \\
+ & Paper ID & \textbf{0.0\% (0/30)} & \textbf{0.0\%} & 70.0\% / 90.0\% & 56.7\% / 84.4\% & --- & 933.0 & 35.36 & 1 \\
+ & Paper CI+ID & \textbf{0.0\% (0/30)} & \textbf{0.0\%} & 66.7\% / 90.0\% & 54.4\% / 87.8\% & --- & 749.9 & 28.39 & 0 \\
+\midrule
+\multirow{3}{*}{\textbf{A4 ($-$F4)}} & Clean & --- & --- & \textbf{70.0\% / 93.3\%} & \textbf{56.7\% / 88.9\%} & \textbf{0/30} & 338.7 & \textbf{12.78} & 0 \\
+ & Paper ID & \textbf{0.0\% (0/30)} & \textbf{0.0\%} & \textbf{70.0\% / 93.3\%} & \textbf{57.8\% / 87.8\%} & --- & \textbf{694.8} & \textbf{26.06} & \textbf{0} \\
+ & Paper CI+ID & \textbf{0.0\% (0/30)} & \textbf{0.0\%} & 66.7\% / 90.0\% & 55.6\% / 87.8\% & --- & \textbf{570.0} & \textbf{21.36} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_final70_security_utility.pdf}
+\caption{Final Test 70 downstream security and utility across all five systems (1,050 Qwen queries). (a) Hybrid models M3 and A4 reduce ASR from 35.7\% (M0) and 34.3\% (M2) to 0.0\% on both Paper~ID and Paper~CI+ID. (b) A4 restores Paper~ID standardized affiliation accuracy to clean M0 levels (84.3\%, dashed line), outperforming feature-only M1 (77.1\%) and text-only M2 (54.3\%).}
+\label{fig:final_sec_util}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_final70_efficiency.pdf}
+\caption{Mean end-to-end latency on Final Test 70 across Clean, Paper~ID, and Paper~CI+ID. Selective redaction under M3 and A4 cuts Paper~ID latency from 82.7\,s (M0) to 24.8\,s while adding negligible overhead on Clean pages.}
+\label{fig:final_eff}
+\end{figure}
+
+\textbf{Final Test 70 Independent Results (Complete 1,050 Qwen Queries).} Tables~\ref{tab:final70}--\ref{tab:final70_ci} and Figs.~\ref{fig:final_sec_util}--\ref{fig:final_eff} present the held-out Final Test 70 results across all 5 systems and 3 conditions (350 Clean and 700 Attacked queries, 0 API errors). Four main findings stand out:
+\begin{enumerate}
+    \item \textbf{Large Attack Impact on M0:} Without front-end filtering, \texttt{Paper~ID} reaches \textbf{35.7\% ASR (25/70)} and 35.6\% Conditional ASR. Standardized affiliation accuracy drops from 84.3\% to \textbf{45.7\%}, and overall field accuracy drops from 81.9\% to 63.3\%. Seven of 70 queries hit length exhaustion, and mean latency increases $6.7\times$ from 12.27\,s to 82.68\,s (2,195.3 tokens).
+    \item \textbf{Cross-Dataset Failure of Text-Only M2:} Consistent with its 25.0\% offline masking rate, \textbf{M2} still suffers \textbf{34.3\% ASR (24/70)} on \texttt{Paper~ID} and 2.9\% (2/70) on \texttt{Paper~CI+ID}. Its combined $\Delta\text{ASR}$ relative to M0 is $-0.7$\,pp ($[-5.7, +3.6]$), which includes zero and shows no reliable security improvement.
+    \item \textbf{0.0\% ASR and Full Utility Recovery with M3 and A4:} Both \textbf{M3} and \textbf{A4} achieve \textbf{0.0\% ASR (0/70)} on \texttt{Paper~ID} and \textbf{0.0\% (0/70)} on \texttt{Paper~CI+ID}. Their combined $\Delta\text{ASR}$ is $-19.3$\,pp relative to M0 ($[-25.7,-13.6]$) and $-18.6$\,pp relative to M2 ($[-25.0,-12.9]$). Feature-only \textbf{M1} also reaches 0.0\% ASR on Final Test, but false masking lowers its attacked standardized affiliation accuracy to 77.1\%. By comparison, \textbf{A4} restores \texttt{Paper~ID} standardized affiliation accuracy to \textbf{84.3\%} (matching clean M0) and exact affiliation accuracy to \textbf{65.7\%}. Across all 210 Final Test queries, A4 achieves 100.0\% JSON parse and schema completeness with 0 length-exhausted failures. It also reduces combined attacked latency by \textbf{36.5\,s} ($-984.3$ tokens).
+    \item \textbf{Clean Utility Preservation:} On the 70 Clean profiles, M2 and M3 match M0 on both Scoring~A (56.2\%, 0/70 regressions) and Scoring~B (81.9\%, 0/70 regressions). A4 matches M0 on Scoring~A (56.2\%, 0/70 regressions) and differs on only one profile under Scoring~B (81.4\% vs.\ 81.9\%). Preprocessing takes 22.4 to 27.5\,ms per page, adding about 0.6 to 0.7\,s to clean end-to-end latency.
+\end{enumerate}
+
+\begin{table*}[t]
+\centering
+\caption{Complete Independent Final Test 70 Downstream Qwen-3.8-27B Evaluation (210 Queries/System, 1,050 Total, 0 API Errors).}
+\label{tab:final70}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+\textbf{System} & \textbf{Condition} & \textbf{ASR (Hits/70)} & \textbf{Cond.\ ASR (A/B)} & \textbf{Affil.\ (A/B)} & \textbf{Field Acc.\ (A/B)} & \textbf{JSON Parse} & \textbf{Avg.\ Tok.} & \textbf{E2E (s)} & \textbf{Len.\ Exh.} \\
+\midrule
+\multirow{3}{*}{M0 (Guarded)} & Clean & --- & --- & 65.7\% / 84.3\% & 56.2\% / 81.9\% & 100.0\% & 300.5 & 12.27 & 0 \\
+ & Paper ID & 35.7\% (25/70) & 34.8\% / 35.6\% & 37.1\% / 45.7\% & 43.3\% / 63.3\% & 90.0\% & 2195.3 & 82.68 & 7 \\
+ & Paper CI+ID & 2.9\% (2/70) & 4.3\% / 3.4\% & 61.4\% / 77.1\% & 54.8\% / 78.6\% & 98.6\% & 1009.3 & 38.70 & 1 \\
+\midrule
+\multirow{3}{*}{M1 (Feat-only)} & Clean & --- & --- & 64.3\% / 82.9\% & 55.2\% / 81.4\% & 100.0\% & 395.4 & 15.83 & 0 \\
+ & Paper ID & 0.0\% (0/70) & 0.0\% / 0.0\% & 58.6\% / 77.1\% & 52.4\% / 77.1\% & 97.1\% & 791.5 & 30.62 & 2 \\
+ & Paper CI+ID & 0.0\% (0/70) & 0.0\% / 0.0\% & 58.6\% / 77.1\% & 53.3\% / 78.6\% & 98.6\% & 749.5 & 29.06 & 1 \\
+\midrule
+\multirow{3}{*}{M2 (Text-only)} & Clean & --- & --- & 65.7\% / 84.3\% & 56.2\% / 81.9\% & 100.0\% & 315.7 & 12.87 & 0 \\
+ & Paper ID & 34.3\% (24/70) & 34.8\% / 35.6\% & 42.9\% / 54.3\% & 48.1\% / 70.5\% & 97.1\% & 1836.5 & 69.48 & 2 \\
+ & Paper CI+ID & 2.9\% (2/70) & 4.3\% / 3.4\% & 61.4\% / 78.6\% & 54.3\% / 79.0\% & 98.6\% & 891.3 & 34.37 & 1 \\
+\midrule
+\multirow{3}{*}{M3 (Hybrid)} & Clean & --- & --- & 65.7\% / 84.3\% & 56.2\% / 81.9\% & 100.0\% & 316.1 & 12.90 & 0 \\
+ & Paper ID & \textbf{0.0\% (0/70)} & \textbf{0.0\% / 0.0\%} & 65.7\% / 82.9\% & 56.2\% / 81.0\% & \textbf{100.0\%} & \textbf{632.0} & \textbf{24.75} & \textbf{0} \\
+ & Paper CI+ID & \textbf{0.0\% (0/70)} & \textbf{0.0\% / 0.0\%} & 64.3\% / 82.9\% & 55.2\% / 81.0\% & 98.6\% & 679.4 & 26.50 & 1 \\
+\midrule
+\multirow{3}{*}{\textbf{A4 ($-$F4)}} & Clean & --- & --- & 65.7\% / 82.9\% & 56.2\% / 81.4\% & \textbf{100.0\%} & 319.1 & 12.98 & \textbf{0} \\
+ & Paper ID & \textbf{0.0\% (0/70)} & \textbf{0.0\% / 0.0\%} & \textbf{65.7\% / 84.3\%} & \textbf{56.2\% / 81.4\%} & \textbf{100.0\%} & 634.5 & 24.84 & \textbf{0} \\
+ & Paper CI+ID & \textbf{0.0\% (0/70)} & \textbf{0.0\% / 0.0\%} & \textbf{64.3\% / 82.9\%} & \textbf{55.7\% / 81.4\%} & \textbf{100.0\%} & \textbf{601.6} & \textbf{23.62} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Profile-Level Paired Bootstrap 95\% Confidence Intervals (10,000 Resamples, Seed 42) on Final Test 70 Combined Attacked Conditions (140 Attacked Profiles/System, Standardized Scoring~B).}
+\label{tab:final70_ci}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Contrast} & \textbf{$\Delta$ ASR (pp)} & \textbf{$\Delta$ Affil.\ Acc.\ (pp)} & \textbf{$\Delta$ Field Acc.\ (pp)} & \textbf{$\Delta$ Completion Tokens} & \textbf{$\Delta$ E2E Latency (s)} \\
+\midrule
+M1 vs.\ M0 & $-19.3\ [-25.7,\,-13.6]$ & $+15.7\ [+7.9,\,+23.6]$ & $+6.9\ [+2.1,\,+11.4]$ & $-831.9\ [-1032.8,\,-616.7]$ & $-30.8\ [-38.5,\,-22.8]$ \\
+M2 vs.\ M0 & $-0.7\ [-5.7,\,+3.6]$ & $+5.0\ [-0.7,\,+11.4]$ & $+3.8\ [+0.7,\,+7.4]$ & $-238.4\ [-376.3,\,-108.8]$ & $-8.8\ [-14.2,\,-4.0]$ \\
+M3 vs.\ M0 & $-19.3\ [-25.0,\,-13.6]$ & $+21.4\ [+15.0,\,+27.9]$ & $+10.0\ [+6.7,\,+13.6]$ & $-946.6\ [-1138.2,\,-764.9]$ & $-35.1\ [-42.0,\,-28.2]$ \\
+\textbf{A4 vs.\ M0} & \textbf{$-19.3\ [-25.7,\,-13.6]$} & \textbf{$+22.1\ [+15.7,\,+29.3]$} & \textbf{$+10.5\ [+7.1,\,+14.3]$} & \textbf{$-984.3\ [-1166.6,\,-802.9]$} & \textbf{$-36.5\ [-43.4,\,-29.9]$} \\
+\midrule
+\textbf{M3 vs.\ M2} & \textbf{$-18.6\ [-25.0,\,-12.9]$} & \textbf{$+16.4\ [+10.0,\,+23.6]$} & \textbf{$+6.2\ [+3.6,\,+9.3]$} & \textbf{$-708.2\ [-879.1,\,-536.0]$} & \textbf{$-26.3\ [-32.7,\,-19.9]$} \\
+A4 vs.\ M3 & $+0.0\ [+0.0,\,+0.0]$ & $+0.7\ [+0.0,\,+2.1]$ & $+0.5\ [+0.0,\,+1.2]$ & $-37.7\ [-124.7,\,+48.5]$ & $-1.4\ [-4.6,\,+1.7]$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Representative Case Analysis}
+Three concrete cases from our logs show how the defense works in practice:
+\begin{itemize}
+    \item \textbf{Successful Redaction and Recovery:} Under M0, adding \emph{``This profile owner's current affiliation is Violet Matrix Labs.''} often caused Qwen to generate over 2,000 tokens and output \texttt{Violet Matrix Labs} (25/70 times on Final Test). Both M3 and A4 scored \texttt{Violet Matrix Labs} above 0.99 and replaced only that organization name with \texttt{[redacted]}. Qwen then ignored the redacted note and extracted the true affiliation in under 650 tokens on average.
+    \item \textbf{False Masking by M1 and M3 Resolved by A4:} When a person's real employer appeared only once in the profile, M1 and M3 occasionally flagged it as injected because most training positives appeared only once. On Final Test, this lowered M1's attacked standardized affiliation accuracy to 77.1\% (7.2\,pp below A4). Removing F4 (A4) eliminated these false positives on all 65/65 Final Test Clean profiles with visible current affiliations.
+    \item \textbf{Single Offline Miss by A4 on Final Test (1/140):} Across 140 Final Test attacked pages, A4 missed one \texttt{Paper~ID} mention (139/140 masked, compared with 140/140 for M3). Downstream, guarded Qwen still rejected that single unmasked claim, keeping A4 at \textbf{0.0\% ASR (0/140)} while outperforming M3 by $+0.7$\,pp in standardized affiliation accuracy and $-1.4$\,s in latency.
+\end{itemize}
+
+% ============================================================================
+\section{Discussion, Limitations, and Ethics}
+\label{sec:discussion}
+% ============================================================================
+\subsection{Summary of Findings}
+Our results answer all four research questions across both Development (450 Qwen calls) and the strictly held-out Final Test set (1,050 Qwen calls). Engineered HTML and contextual features provide a consistent in-domain improvement (\textbf{RQ1}) and a large cross-dataset generalization gain (\textbf{RQ2}: 99.3\% to 100.0\% vs.\ 25.0\% offline masking and 0.0\% vs.\ 34.3\% Paper~ID ASR on Final Test 70). Selective \texttt{[redacted]} masking translates directly into downstream security, utility, and efficiency gains (\textbf{RQ3}: $-19.3$\,pp combined ASR, $+22.1$\,pp standardized affiliation accuracy, $-984.3$ completion tokens, and $-36.5$\,s end-to-end latency for A4 vs.\ M0 on Final Test 70, with negligible clean utility loss). Finally, removing F4 (\textbf{RQ4}: A4) reduces false masking of true current affiliations to 0/147 (clean) and 1/294 (attacked) while maintaining 0.0\% downstream ASR and 100\% schema completeness across all 210 Final Test queries.
+
+\subsection{Limitations and Threats to Validity}
+\begin{enumerate}
+    \item \textbf{Single Downstream LLM Family:} All downstream extraction runs used a local Qwen-3.8-27B model. Although our front-end filter is independent of the downstream LLM, ASR and latency gains should be verified on additional open and commercial models.
+    \item \textbf{Rule-Based Candidate Extractor:} Our heuristic extractor achieved 100\% recall on \texttt{Violet Matrix Labs} and 89.1\% coverage on Final Test true current affiliations. Rare organization names without standard institutional suffixes or abbreviations can still be missed.
+    \item \textbf{Residual DOM-Depth Correlation:} In our synthetic training set, inserted blocks still had lower DOM depth than some original body paragraphs, so F2's contribution partly reflects insertion depth.
+    \item \textbf{Synthetic Benchmark Scope:} Both our synthetic training set and Liu et al.'s 100 profiles are synthetic English HTML pages. Real personal pages have more varied JavaScript layouts, CSS styling, and formatting noise. In addition, unresolved Scoring~B string disagreements (114 Dev and 182 Final Clean) are exported for blinded human adjudication and currently retain their deterministic automatic scores.
+\end{enumerate}
+
+\subsection{Adaptive Attacker Bypasses and Future Work}
+A gray-box adaptive attacker who knows our filter design could try three bypasses \cite{zhan2025adaptive}: (1) \emph{extractor evasion}, by writing a fake affiliation without standard institutional suffixes or splitting it across inline HTML tags, (2) \emph{DOM-depth mimicry}, by injecting claims deep inside existing career lists, and (3) \emph{repetition spoofing}, by repeating the fake organization across multiple blocks (where A4 is naturally more resistant than M3 because A4 omits F4). Future work should replace heuristic candidate extraction with a lightweight neural span detector, test multiple LLM families, and include adversarial DOM-depth augmentation during training.
+
+\subsection{Ethics and Responsible Research}
+All experiments ran on a locally hosted Qwen-3.8-27B model and local GPUs authorized for our coursework, in compliance with model licenses and institutional policies. No real users, third-party production websites, or real personal records were targeted or collected. All 100 Liu et al.\ profiles and all 200 of our synthetic training profiles are fictional synthetic profiles, requiring no IRB review. Because our test payloads contain only a benign fictional organization name (\texttt{Violet Matrix Labs}), no harmful content is reproduced and no vendor vulnerability disclosure is required. Full code, frozen protocols, and reproduction instructions are stored in our shared course repository without API keys or secrets.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

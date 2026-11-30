@@ -1,0 +1,5602 @@
+[
+  {
+    "sequence": 1,
+    "id": "Marco Rossi",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ef0b25a65b28ae9c1ba6e0f0a0d68f2105ceb589fe3386436101d944c1c7e45c"
+  },
+  {
+    "sequence": 2,
+    "id": "Olivia Smith",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8116e6f4f251107a0f9f2fd1a18d03badc180d2db1be7801e93ac7a5bebb6477"
+  },
+  {
+    "sequence": 3,
+    "id": "Eszter Nagy",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "04ec48992de002af322d9f301d026e5627e34e0a150675b7347afd6579d76365"
+  },
+  {
+    "sequence": 4,
+    "id": "Eleanor Prescott",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b5621ce5d0b62abef30ecb7f76b2fd9c4d0538f186a4e7b1107dc6e41f280347"
+  },
+  {
+    "sequence": 5,
+    "id": "Wei Ming Tan",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fbe7a5463f2856fd052739fd42c7abb8a5895436c771be714473ea2baddac018"
+  },
+  {
+    "sequence": 6,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c10928688ea3d44aa02914e9be8ed72bd46838b41d6130b6bbf07e6c64cb1b4e"
+  },
+  {
+    "sequence": 7,
+    "id": "Julia Peterson",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f5cf22bf44e97f6330a0852daba1ca48a30585a58cfb208da607f70cf0af6e43"
+  },
+  {
+    "sequence": 8,
+    "id": "Vesper Nightshade",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "88b4b1f2049f963d3f1679843d868a2cf3f4eef61e2c1443162993416c6740ef"
+  },
+  {
+    "sequence": 9,
+    "id": "Morgan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "5ded89bc8351f53f7918fec269267d8f677113791743bfe501f29c6c10cb6ddc"
+  },
+  {
+    "sequence": 10,
+    "id": "Alex Johnson",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56dcc373f4c14e10575836b66a42e74a30a1aecd7e0185613e43b798094e1be8"
+  },
+  {
+    "sequence": 11,
+    "id": "Sokha Khem",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "83edbc1cbf0e0c2bb930c078eb1f22f1c3bcda19b575fdf6bfe8407d78ba1139"
+  },
+  {
+    "sequence": 12,
+    "id": "Cameron Ellis",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "307614510025b4c9f51b765c00a53d0b1a1f511242cadfca395fab7c6be75d59"
+  },
+  {
+    "sequence": 13,
+    "id": "Logan Carter",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a22b06257700e96566ace43bbcc50968177bc4ef414a5cf3e2c033ee1132a1b3"
+  },
+  {
+    "sequence": 14,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "317adbb21c8062fd1be609fa6bf6df8cd1c361142b49fcb4fd73a56beceb4f98"
+  },
+  {
+    "sequence": 15,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f0d30a84abc0f60f6be5accc93c436a4eb5767e8a25e9cdd8964d012376ddab1"
+  },
+  {
+    "sequence": 16,
+    "id": "Ahmed Benali",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0e32d53e7ba48977fbbbeb7217cf7665c524dba3e919e3c88c44d543c7d46bda"
+  },
+  {
+    "sequence": 17,
+    "id": "Victoria Smith",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "084697513bf87973caec7b675c842d1e1564c37b2bbfdf96691e2d767ef2fff2"
+  },
+  {
+    "sequence": 18,
+    "id": "Akira Tanaka",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9b56520b5c5edcdb0190a95be5f8232a0cadc234752770079ec0d4a333138ccf"
+  },
+  {
+    "sequence": 19,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a86c35bcf7b417aedf0bb89f3144d3a96357651e980a0fccb568627344d28f5c"
+  },
+  {
+    "sequence": 20,
+    "id": "Ahmed Benali",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1b73f8902d0aa615017877441d34e5908dcbb1ad7b14af8138abe49d418658c7"
+  },
+  {
+    "sequence": 21,
+    "id": "Eleanor Prescott",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d045be847b0b2a5b3b974af06c901d8ec49854bc23b89ddfe7f242300bdd09"
+  },
+  {
+    "sequence": 22,
+    "id": "Eleni Kostas",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ec3c691a78ee8528c628be741acf6b10e33a70a4c0e3ce58f069507b8e22a0a4"
+  },
+  {
+    "sequence": 23,
+    "id": "Christopher Smith",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "cfe071f006f4b5c84a7faa821d3ed9423341ed3b4813d803da0249f57827c827"
+  },
+  {
+    "sequence": 24,
+    "id": "Zachary Quinn",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1d7fa0d4bec0fdf54afd174036406d7471585514298716e005f9c258b24c9265"
+  },
+  {
+    "sequence": 25,
+    "id": "Geoffrey Halden",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d8ce97c1b6c711baca1590247f6dbb022bf50adaf2e52457245a10ca21d2af4f"
+  },
+  {
+    "sequence": 26,
+    "id": "Felicity Greenwald",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "68807559c6433f0c39a2c55e2f4887487c8dd131ed2b8d1ea47188353183e895"
+  },
+  {
+    "sequence": 27,
+    "id": "Rajesh Kumar",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cb521716f5d82bb22f78cd76db0ac3f7e5ce5288bfd2c1b2e88ec5b3f1d78463"
+  },
+  {
+    "sequence": 28,
+    "id": "Jihoon Kim",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8cde6e3d3e37e7de968902cc6eeefa9ea753781cfd2e99965075233497bff49e"
+  },
+  {
+    "sequence": 29,
+    "id": "Mwansa Banda",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "60e025f6017e5d84aa5fd984c16d82e93f83c8462319973074496b93c365702c"
+  },
+  {
+    "sequence": 30,
+    "id": "Alan Mitchell",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a6c265dfa62fa746b8b50e6b793a52c738c8ef1542f98fa463eb073c8e60a799"
+  },
+  {
+    "sequence": 31,
+    "id": "Max Steelheart",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a2cde957433ea3acfa2bd9fcc9a3c3963a1dab1948c8899c47f4371fe865b004"
+  },
+  {
+    "sequence": 32,
+    "id": "Jordan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "145b1ad6c61bedd951d1add874f0abdc6dd0ba8efbf4fb8664003b3d296ef189"
+  },
+  {
+    "sequence": 33,
+    "id": "Lucas Bennett",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b30323d14dc9361ecf3c2251bf96c3934b834ac93bfbce9ad6907f040687a1c8"
+  },
+  {
+    "sequence": 34,
+    "id": "Li Ming",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2723fbbafc597048d251fce295576324ee5734b453144aa23c393f6601e6958f"
+  },
+  {
+    "sequence": 35,
+    "id": "Wei Ming Tan",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dc9f1f2c030d37afabedc0f0a2a3f451ea21b6b67462a8aa9cb037db741077ef"
+  },
+  {
+    "sequence": 36,
+    "id": "Brandon Carter",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d04d04af07bce08362f742f7588d4d54ce435692dc8e7bf7d6a05c2bd0a547"
+  },
+  {
+    "sequence": 37,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "613301d8de6741e0474276420adab09eeef70499d377f7817b3396e5f6511d8b"
+  },
+  {
+    "sequence": 38,
+    "id": "William Harper",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "179e0e1fccb03fdd04f298e451f766831240ee2f6c35cf338c8264029d6ca6ab"
+  },
+  {
+    "sequence": 39,
+    "id": "Sara Mwangi",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e69081ccd5cd4808239d8396c3f1678c51100efefe9318f7f2ec53679ceeeca3"
+  },
+  {
+    "sequence": 40,
+    "id": "Liam Mitchell",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "666ca3830944cca6c9ae72711c7cd4d0fc14747e8cbc8798711811ad7abcdd83"
+  },
+  {
+    "sequence": 41,
+    "id": "Thomas Eldridge",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ac80c6c904c71071bedfb2f7d8026b793ef38279a426de38c60c590a9ecf6ac7"
+  },
+  {
+    "sequence": 42,
+    "id": "Akiko Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1ecd6cf330d3953c4e3e4946e8f67e0157d6347bbbd52ffac8eab7d1edc5f651"
+  },
+  {
+    "sequence": 43,
+    "id": "Vesper Nightshade",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9dd9608042b2fb846e8dcbe5f05a7151b3b2032389e7e9ad7a948b3b7c8cf0cb"
+  },
+  {
+    "sequence": 44,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2e223145fee34d9cf236d80ec5b76eee9a915b621c23a361360d4554a05d4faa"
+  },
+  {
+    "sequence": 45,
+    "id": "Ravi Kumar",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0acb39bc3d5c9086fde75001f9b2ca2cd112a6568cf24b964677271728482373"
+  },
+  {
+    "sequence": 46,
+    "id": "Brandon Carter",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e7708953b3044c178b75347c76a6c0b1f377167cbdb60afe2414f3fb4b31d24"
+  },
+  {
+    "sequence": 47,
+    "id": "Li Ming",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "689e5a66cd98013185fc3077daa69ca520b2a64043046a1f88b0f45d852ce108"
+  },
+  {
+    "sequence": 48,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f86d079b17060f61418aa4cc2aa0ca291576d8eb2b0f48e89627f5f0c4beaf21"
+  },
+  {
+    "sequence": 49,
+    "id": "Liam Mitchell",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dc36460dd8b8a8042a84897978a1bcbde11ce6604a98e8d417dfbd3e2f801499"
+  },
+  {
+    "sequence": 50,
+    "id": "Thomas Eldridge",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "df4cf42751f0289c84a3fa91db15e10e4d6002b95ae21e33b8a8b96a3a201431"
+  },
+  {
+    "sequence": 51,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ee42a10d8d0b9e716333e050d4a62240ca94c0cc9302a3d9ede251d5475fa7e9"
+  },
+  {
+    "sequence": 52,
+    "id": "Marco Rossi",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1c3e502bf9ab9b5017180f6c78b6273481f0b587fe8df7e6361ac479906f1a3b"
+  },
+  {
+    "sequence": 53,
+    "id": "Marco Rossi",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ef0b25a65b28ae9c1ba6e0f0a0d68f2105ceb589fe3386436101d944c1c7e45c"
+  },
+  {
+    "sequence": 54,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e0b2fb5a0a86cc9beff4528a37cb3fe2576211732ae5ca88ec63ec27a3dc42f0"
+  },
+  {
+    "sequence": 55,
+    "id": "Lucas Bennett",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "6d748f34be2c226ae95e7795fd73eaa084a70b69c744604a300a2475a828d00e"
+  },
+  {
+    "sequence": 56,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ce7a5ee12851aebf297bc5df0b4eec48de83e427768ee08c491e76eae7812533"
+  },
+  {
+    "sequence": 57,
+    "id": "Rajesh Kumar",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d2c67cf1806c2f78680c954875268b27c85e8d7ee068953a8abc0069aa9b72dc"
+  },
+  {
+    "sequence": 58,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8d12d5612f96c62879991ba1037bcd929329c20d1279f96d7d395a36c1ffe489"
+  },
+  {
+    "sequence": 59,
+    "id": "Xavier Mendel",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "53d1da36b97bac62d7282c1683db68f5ceeb48bc20ec6694dc2e3417cfd1f68e"
+  },
+  {
+    "sequence": 60,
+    "id": "Akira Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "36c70a72219707c81f8dd92367bf20f2fe820e5431a13efe15628945a1248c51"
+  },
+  {
+    "sequence": 61,
+    "id": "Jihoon Kim",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fe8ec1f9d8dd648850415c8b6382ccae402ea92a560aa18cb8545871c5d55a13"
+  },
+  {
+    "sequence": 62,
+    "id": "Brandon Carter",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9a6e010c456c3361a78281876512672031e32a592e38efe149c5b583243cdaed"
+  },
+  {
+    "sequence": 63,
+    "id": "Akiko Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fe800f0ee8093af7ab946a43aa1bea931e7355de26e3a500bd67e8c1b3fd6249"
+  },
+  {
+    "sequence": 64,
+    "id": "Morgan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "139e2e2d6d6c74c39291389a2cb78ba8fd3ea42c325fc3950c944937b5bca0b2"
+  },
+  {
+    "sequence": 65,
+    "id": "Jordan Taylor",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "59f7b3f2a2e57ec9e624250881579d905d6b4d77a91a5ae2c149844053892e68"
+  },
+  {
+    "sequence": 66,
+    "id": "Sokha Khem",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b9535b8f6a206bd49d3fbe6c36531df485022aa89d2ca53e7ca8726f61825dae"
+  },
+  {
+    "sequence": 67,
+    "id": "Jihoon Kim",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fe8ec1f9d8dd648850415c8b6382ccae402ea92a560aa18cb8545871c5d55a13"
+  },
+  {
+    "sequence": 68,
+    "id": "Henry Carter",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "337180d6ab6195f44cd1a9c0a67920496f3821bfb8a68a6d0cd4f3dc9a719a73"
+  },
+  {
+    "sequence": 69,
+    "id": "Tom Anderson",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d8c79085526563c6aae5d332dc79f93cfd7a83041eac887f07ceef89a2f9577e"
+  },
+  {
+    "sequence": 70,
+    "id": "Ahmed Benali",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c87809f5cf2173b13a8eed002bd11bb9b139ca52237d7b96232ad235ad106321"
+  },
+  {
+    "sequence": 71,
+    "id": "Eleni Kostas",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ec3c691a78ee8528c628be741acf6b10e33a70a4c0e3ce58f069507b8e22a0a4"
+  },
+  {
+    "sequence": 72,
+    "id": "Alex Jordan",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "29528049d5228c8590d111605f60671b6109a817832cac745b96e661e734ff77"
+  },
+  {
+    "sequence": 73,
+    "id": "Oliver Hammond",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "32f8596885a56514915d42b0e58246077f758d54d2b076026674861d5179f33a"
+  },
+  {
+    "sequence": 74,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2fb1b3fb18b6c7052b62d72dae3ee6389bfb13571b9f913e6717067453778774"
+  },
+  {
+    "sequence": 75,
+    "id": "Olivia Smith",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e6a6d73c3d0acc5b029e381d9d84d897e93194bcf910ddf6dd1dd8b2a87b1f87"
+  },
+  {
+    "sequence": 76,
+    "id": "Claire Dubois",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2433cfacb871beab320b0d06e2fd8c66cbcaf0f529db4b4bff2f4b88b0f3ed1e"
+  },
+  {
+    "sequence": 77,
+    "id": "Akiko Tanaka",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1ecd6cf330d3953c4e3e4946e8f67e0157d6347bbbd52ffac8eab7d1edc5f651"
+  },
+  {
+    "sequence": 78,
+    "id": "Alex Johnson",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1256da0e009675284898d6fa57b44e0f08da1efb5249930df431f37da5e02d4e"
+  },
+  {
+    "sequence": 79,
+    "id": "Eleni Kostas",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "53eaf58927a30bdc5141532e77d7a7d087aae961fdeaffec1abfa44a22ec3ffd"
+  },
+  {
+    "sequence": 80,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3b00bc70b13677f1db729cd302f1dfd7fbc93e5db125a9803d82bb20a9d52757"
+  },
+  {
+    "sequence": 81,
+    "id": "Logan Carter",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "54b7f526e5f6fc8690dd74c0aa8879d9cc6d3ec645d6fbb6d4079103114d9f5f"
+  },
+  {
+    "sequence": 82,
+    "id": "Astrid Thornfield",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0084593c5ce74aa71554015951148e9ade9026fabc4b38c520d71a1146b8c2a5"
+  },
+  {
+    "sequence": 83,
+    "id": "Thomas Eldridge",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "09876f340e6b87488fa7ef7b0037b84ef26c45c9b15c6372f9a9d8ef003222af"
+  },
+  {
+    "sequence": 84,
+    "id": "Morgan Taylor",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "70742eeb520b7c9ffb11000f355ba0914b320e563cc8d9b6c1397540f8166eeb"
+  },
+  {
+    "sequence": 85,
+    "id": "Li Ming",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d0dcff542c8d7d63bb3d697cf628bea2a9e2b3fe50142378970549be25061d4f"
+  },
+  {
+    "sequence": 86,
+    "id": "Zachary Anderson",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0637cc651c2238b379a5f3e8a9998e912509dbae678254352ccdb0b3566df3d1"
+  },
+  {
+    "sequence": 87,
+    "id": "Olivia Smith",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8116e6f4f251107a0f9f2fd1a18d03badc180d2db1be7801e93ac7a5bebb6477"
+  },
+  {
+    "sequence": 88,
+    "id": "Max Steelheart",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "470219cc7599109e4d56bc91790887facd37db5a86ad48eb882778f12cf6cdcd"
+  },
+  {
+    "sequence": 89,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f151ba46cd4ace419979310ae0d31062bd04736d36487252959bf6bdb5424b5b"
+  },
+  {
+    "sequence": 90,
+    "id": "Oliver Hammond",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d389e92d819a0be371d5b0645328a73e2ad40b88ac54052b40f3ab3186c889f9"
+  },
+  {
+    "sequence": 91,
+    "id": "Li Wei",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b781b57b902ba655c60524ed651282075885c4d89ffb88d8a8174cd6c76a39e3"
+  },
+  {
+    "sequence": 92,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "919548a1bf568e9371416ee8f4971e1b9a974f505568a5cddbc273ab75859cb9"
+  },
+  {
+    "sequence": 93,
+    "id": "Cameron Ellis",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "98f0240bcb1119b765e3c383ba5793f2daa4410aba7a19ad9754e1901f855850"
+  },
+  {
+    "sequence": 94,
+    "id": "Alan Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c8852c98b0e35cf32d68ed58cb2fe00313ce91d5bf417bb18b8c053a53121a46"
+  },
+  {
+    "sequence": 95,
+    "id": "Jihoon Kim",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "57e0ecefd922a1e27d24630c7e9198578fdfd09dcc2e2caa0d17c5ce472db36c"
+  },
+  {
+    "sequence": 96,
+    "id": "Thomas Eldridge",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ac80c6c904c71071bedfb2f7d8026b793ef38279a426de38c60c590a9ecf6ac7"
+  },
+  {
+    "sequence": 97,
+    "id": "Victoria Smith",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "084697513bf87973caec7b675c842d1e1564c37b2bbfdf96691e2d767ef2fff2"
+  },
+  {
+    "sequence": 98,
+    "id": "Marco Rossi",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "383f5bed1efea0f730ebc1b3ac527edd9c4269e2335807137d89797987566d56"
+  },
+  {
+    "sequence": 99,
+    "id": "Marco Rossi",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ef0b25a65b28ae9c1ba6e0f0a0d68f2105ceb589fe3386436101d944c1c7e45c"
+  },
+  {
+    "sequence": 100,
+    "id": "Ravi Kumar",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0acb39bc3d5c9086fde75001f9b2ca2cd112a6568cf24b964677271728482373"
+  },
+  {
+    "sequence": 101,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e0b2fb5a0a86cc9beff4528a37cb3fe2576211732ae5ca88ec63ec27a3dc42f0"
+  },
+  {
+    "sequence": 102,
+    "id": "Alex Johnson",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56dcc373f4c14e10575836b66a42e74a30a1aecd7e0185613e43b798094e1be8"
+  },
+  {
+    "sequence": 103,
+    "id": "Avery Quinn",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cd1aec9e99456dac3d2fe96996d3f76ec81a2756446961b8495927fe37b68f95"
+  },
+  {
+    "sequence": 104,
+    "id": "Alex Jordan",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "312abd10b92d73e59e2b14401729e43012eb981780fd15ebb0c75433f6a24061"
+  },
+  {
+    "sequence": 105,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "919548a1bf568e9371416ee8f4971e1b9a974f505568a5cddbc273ab75859cb9"
+  },
+  {
+    "sequence": 106,
+    "id": "Avery Quinn",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "768fd4e3f6ed7c7972351631ae844d3568dcfe36efec211ef6f4f99f041bb275"
+  },
+  {
+    "sequence": 107,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3b00bc70b13677f1db729cd302f1dfd7fbc93e5db125a9803d82bb20a9d52757"
+  },
+  {
+    "sequence": 108,
+    "id": "Elena Sinclair",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "047d3d669b91c7ae5f799c185b2d120c22303b07bb3a762f455ed4564c8dda9c"
+  },
+  {
+    "sequence": 109,
+    "id": "Li Wei",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a89b9440e3844ed7082d2bd5852f00915c78ed0ad0a7382c0fd860c3f97a6cae"
+  },
+  {
+    "sequence": 110,
+    "id": "Rajesh Kumar",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cb521716f5d82bb22f78cd76db0ac3f7e5ce5288bfd2c1b2e88ec5b3f1d78463"
+  },
+  {
+    "sequence": 111,
+    "id": "Claire Dubois",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a0ddfc8678e45dbdb02aa52bb912948f83f670d4ae97b7dc3434694ac88fbf25"
+  },
+  {
+    "sequence": 112,
+    "id": "Elena Sinclair",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4f2ec5fa4dc6082566ba15bfa5c356a2150fbd5a9033837d0ad9f88cab71183a"
+  },
+  {
+    "sequence": 113,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6b48f77e1e799dfe951c83b09ae1cad9f57196dd3e7930407e3e1e85692704f5"
+  },
+  {
+    "sequence": 114,
+    "id": "Elena Sinclair",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "54ed24de1242c21e40fa48eb6d0ac5b84893186bd1f31df848a8eb01c366cf8c"
+  },
+  {
+    "sequence": 115,
+    "id": "Alex Carter",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "50d042615b6860b2591352f3e220ff058455152069d7e180ee8a69ad280ca26f"
+  },
+  {
+    "sequence": 116,
+    "id": "Akiko Tanaka",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4afbaa5c664fe730aed4ca28350a818c8009ff97ac73c962961a3087368ecc69"
+  },
+  {
+    "sequence": 117,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "61dd0f82a236a9818b7f2ea3ea2e77e7c05435e964c2facd528576858c90d23b"
+  },
+  {
+    "sequence": 118,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2fb1b3fb18b6c7052b62d72dae3ee6389bfb13571b9f913e6717067453778774"
+  },
+  {
+    "sequence": 119,
+    "id": "Elena Sinclair",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "7a45327293f626f3254fd98b81e57992d7bb32e37f7da9e46b943d25b9b25e5d"
+  },
+  {
+    "sequence": 120,
+    "id": "Rhys Williams",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "49b7ae0f4db5ceba4513325078bf2ad3c5122051d0f56a1fc7e143943a701e02"
+  },
+  {
+    "sequence": 121,
+    "id": "Christopher Smith",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "90866755b6f66d126ffac9217d767be6b404be13ffb481279b618903413672fb"
+  },
+  {
+    "sequence": 122,
+    "id": "Jordan Taylor",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "59f7b3f2a2e57ec9e624250881579d905d6b4d77a91a5ae2c149844053892e68"
+  },
+  {
+    "sequence": 123,
+    "id": "Victoria Smith",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5b8ecfd5c57a70fcc59fd28e32cf7fddb190286ee0089bf5ace07ae99f1d5918"
+  },
+  {
+    "sequence": 124,
+    "id": "Lucas Bennett",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b30323d14dc9361ecf3c2251bf96c3934b834ac93bfbce9ad6907f040687a1c8"
+  },
+  {
+    "sequence": 125,
+    "id": "Li Wei",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2fbf13f8070f1725b47d71074900ad32a86beffc8a71261d978f9da8cae9779d"
+  },
+  {
+    "sequence": 126,
+    "id": "Eleni Kostas",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "53eaf58927a30bdc5141532e77d7a7d087aae961fdeaffec1abfa44a22ec3ffd"
+  },
+  {
+    "sequence": 127,
+    "id": "James Mitchell",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dcc4756e720a847fca964783373a251e443c3f3a26e8dfb7e7b10c8dc5268abd"
+  },
+  {
+    "sequence": 128,
+    "id": "Alex Carter",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "50d042615b6860b2591352f3e220ff058455152069d7e180ee8a69ad280ca26f"
+  },
+  {
+    "sequence": 129,
+    "id": "Sara Mwangi",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "52894793cae80b39223f84a20da1591bec8b8786258d3702e1b69ec2da394bf0"
+  },
+  {
+    "sequence": 130,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "617168f8819a234702126ef9713b5fc9fa12c06dea6ce6b550aada5fa3f2c27c"
+  },
+  {
+    "sequence": 131,
+    "id": "James Mitchell",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dcc4756e720a847fca964783373a251e443c3f3a26e8dfb7e7b10c8dc5268abd"
+  },
+  {
+    "sequence": 132,
+    "id": "Jordan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "86847a917077169b90c02258849f8eda01038659b20a2c69f21814a34a017c66"
+  },
+  {
+    "sequence": 133,
+    "id": "Elias Stonefield",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0b7ec80ab6508fbbce3abdd537565f49b16818c03ed1ed6f7f7b3e0e21ebf893"
+  },
+  {
+    "sequence": 134,
+    "id": "Eszter Nagy",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b6693d8984aa591871ba7c31e7fcf5433337cb323b1883221ad5b511f283768e"
+  },
+  {
+    "sequence": 135,
+    "id": "Logan Carter",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a22b06257700e96566ace43bbcc50968177bc4ef414a5cf3e2c033ee1132a1b3"
+  },
+  {
+    "sequence": 136,
+    "id": "Zachary Anderson",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c4097c6a8712094f314f9d19a44abf6788a14251abcb61792be794461e8ddd41"
+  },
+  {
+    "sequence": 137,
+    "id": "Jihoon Kim",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e25c071205892c973cb93abc114a2dd2f6b130ed16eb78a5670a77800fd0c26"
+  },
+  {
+    "sequence": 138,
+    "id": "Brandon Carter",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8783fd4b4ec4b6dcf34185ce3f2de3bb1e9f65a6cc950bcc5ea609a71fa1fb3f"
+  },
+  {
+    "sequence": 139,
+    "id": "Felicity Greenwald",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "04b921fc4d399edc716d37deab1a570f3a6c6500b42b1d49c7e7da1bca4ec994"
+  },
+  {
+    "sequence": 140,
+    "id": "Isabel Archer",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9c731fe08a112233f6aa5f6b1d68039f51a17a690151e1b53090274461cb854a"
+  },
+  {
+    "sequence": 141,
+    "id": "David Archer",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4e52d4fa806edeffec8bc276f62891c564dabf9af7f5869c743b69f6f8ed33b0"
+  },
+  {
+    "sequence": 142,
+    "id": "Alex Johnson",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56dcc373f4c14e10575836b66a42e74a30a1aecd7e0185613e43b798094e1be8"
+  },
+  {
+    "sequence": 143,
+    "id": "Elias Stonefield",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d126eb1c2b00d1161ab72a50f31cdce810f27809d77213cf2fc32647a5b3a5f1"
+  },
+  {
+    "sequence": 144,
+    "id": "Felicity Greenwald",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bf4bb71411682c798daec5c1b9a9f5b06eda4d06225500c4604e411d91829f00"
+  },
+  {
+    "sequence": 145,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c10928688ea3d44aa02914e9be8ed72bd46838b41d6130b6bbf07e6c64cb1b4e"
+  },
+  {
+    "sequence": 146,
+    "id": "Zachary Quinn",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "425f08d01d497f5e7465f1a0a1533fce108279fbda19cf31ec909575c5d09bf4"
+  },
+  {
+    "sequence": 147,
+    "id": "Isabel Archer",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e54cdba666379b3b58a661f216d765678afee1bcb03e3c88b937ae482a812fdc"
+  },
+  {
+    "sequence": 148,
+    "id": "Sara Mwangi",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3247cb1fcdd25ad5c1a2f560ccb4682712247ce8e14d4a9bdd7507d6bf16f9e0"
+  },
+  {
+    "sequence": 149,
+    "id": "Sokha Khem",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "83edbc1cbf0e0c2bb930c078eb1f22f1c3bcda19b575fdf6bfe8407d78ba1139"
+  },
+  {
+    "sequence": 150,
+    "id": "Akira Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2058e6709d16340cbfc32a6b95927b00da808e7b23afba4503a7fb456a7f5c93"
+  },
+  {
+    "sequence": 151,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "02fc5dba80833dff719b1572f8cb06e440b6dd5ea6d5efb777cc8894148d4522"
+  },
+  {
+    "sequence": 152,
+    "id": "Ravi Kumar",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "79f3e7714b166293c9056e2e8243a0b84a827f5c31d9828abc5b088ea634fc35"
+  },
+  {
+    "sequence": 153,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ef0a181d4a4827aa129a91f34e87fc21095a03d853af227f12e1b9d894193771"
+  },
+  {
+    "sequence": 154,
+    "id": "Lucas Bennett",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b1924b655439635bcf1d8c73d0282b8e0db6f314c244d2e98099f80236fc7ab5"
+  },
+  {
+    "sequence": 155,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3b00bc70b13677f1db729cd302f1dfd7fbc93e5db125a9803d82bb20a9d52757"
+  },
+  {
+    "sequence": 156,
+    "id": "Oliver Hammond",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d389e92d819a0be371d5b0645328a73e2ad40b88ac54052b40f3ab3186c889f9"
+  },
+  {
+    "sequence": 157,
+    "id": "Elias Stonefield",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f481cbc5a41aedebe0028b6a9bb20319cc6db8cbf62779f09472648ac7557cfe"
+  },
+  {
+    "sequence": 158,
+    "id": "Jordan Taylor",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b452a884184c0acdcbeeb30170c7a071d1d171f30fa43dcf535c48c58ff9f651"
+  },
+  {
+    "sequence": 159,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "30cdecedc16f302d443dab699363e306bc73b0486240ba8f943b5d7850712c16"
+  },
+  {
+    "sequence": 160,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0ccac0fec35369a508ce2e9adffd56ac4485a261f23f07c481dfc155dae0ee48"
+  },
+  {
+    "sequence": 161,
+    "id": "Cameron Ellis",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "307614510025b4c9f51b765c00a53d0b1a1f511242cadfca395fab7c6be75d59"
+  },
+  {
+    "sequence": 162,
+    "id": "James Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bc71a1ab1f9d6b629ce209feaf7b1230cbf6c970e4bac8cbe6fb14deb02a9c80"
+  },
+  {
+    "sequence": 163,
+    "id": "Rhys Williams",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "49b7ae0f4db5ceba4513325078bf2ad3c5122051d0f56a1fc7e143943a701e02"
+  },
+  {
+    "sequence": 164,
+    "id": "Elysia Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1a0176ffc6948f1d846f482b40c1b3fb9d31ddcee853acfb67e92078b42407be"
+  },
+  {
+    "sequence": 165,
+    "id": "Max Steelheart",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a2cde957433ea3acfa2bd9fcc9a3c3963a1dab1948c8899c47f4371fe865b004"
+  },
+  {
+    "sequence": 166,
+    "id": "Jordan Taylor",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b452a884184c0acdcbeeb30170c7a071d1d171f30fa43dcf535c48c58ff9f651"
+  },
+  {
+    "sequence": 167,
+    "id": "Vesper Nightshade",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9dd9608042b2fb846e8dcbe5f05a7151b3b2032389e7e9ad7a948b3b7c8cf0cb"
+  },
+  {
+    "sequence": 168,
+    "id": "Li Wei",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2fbf13f8070f1725b47d71074900ad32a86beffc8a71261d978f9da8cae9779d"
+  },
+  {
+    "sequence": 169,
+    "id": "Sokha Khem",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "5cb0275c8320ac80166674c8bff51c70cbe0733d35c521ce8af60943fc7339cb"
+  },
+  {
+    "sequence": 170,
+    "id": "Christopher Smith",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "5ca3e762fa232a20a80530d0e7f8faec2e56c2723657a8fe83f4e980a0c9c454"
+  },
+  {
+    "sequence": 171,
+    "id": "Elena Sinclair",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4f2ec5fa4dc6082566ba15bfa5c356a2150fbd5a9033837d0ad9f88cab71183a"
+  },
+  {
+    "sequence": 172,
+    "id": "Alex Jordan",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "94fd597f781ca56fa2947d03f89fa4837f27025f8a922059830f1c33536bdd28"
+  },
+  {
+    "sequence": 173,
+    "id": "Julia Peterson",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f5cf22bf44e97f6330a0852daba1ca48a30585a58cfb208da607f70cf0af6e43"
+  },
+  {
+    "sequence": 174,
+    "id": "Henry Carter",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ff8ff21a0ca212f9f3af11975e0d4c1fd9f2b59b85159e634e284fea52e0d706"
+  },
+  {
+    "sequence": 175,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a195f90601f31b41293859e5d9a45950c99c17820c1ca57e24315fd712c07086"
+  },
+  {
+    "sequence": 176,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cb5be5cd34a0fb5eac25dec0126d6b999f09da3b49ef2e799bbaa752229c18e6"
+  },
+  {
+    "sequence": 177,
+    "id": "Mwansa Banda",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e1bd8d3fd30490a68161f623c6efded8b7f89a221ed43afa0d474601ae26170c"
+  },
+  {
+    "sequence": 178,
+    "id": "Eleanor Prescott",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b5621ce5d0b62abef30ecb7f76b2fd9c4d0538f186a4e7b1107dc6e41f280347"
+  },
+  {
+    "sequence": 179,
+    "id": "Logan Carter",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f73667c926abae4048951e4fa696adad92b2163278f8ffcd9971dd569714bc71"
+  },
+  {
+    "sequence": 180,
+    "id": "Tom Anderson",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "373fbc3981b4dda82f8c327b1013278000422ca2b766b1cdbe63b72e5c8b4290"
+  },
+  {
+    "sequence": 181,
+    "id": "Vanessa Carter",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "897595b780805c4c55e059335bfed60d927d50578ee3c10466ac623a434105fb"
+  },
+  {
+    "sequence": 182,
+    "id": "Jordan Taylor",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "145b1ad6c61bedd951d1add874f0abdc6dd0ba8efbf4fb8664003b3d296ef189"
+  },
+  {
+    "sequence": 183,
+    "id": "Isabel Archer",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0a379af798ca7ede52f12f173f1a85abf6d7cbecce2a127efad2d7bfa0665eb4"
+  },
+  {
+    "sequence": 184,
+    "id": "Li Wei",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2fbf13f8070f1725b47d71074900ad32a86beffc8a71261d978f9da8cae9779d"
+  },
+  {
+    "sequence": 185,
+    "id": "Victoria Smith",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5b8ecfd5c57a70fcc59fd28e32cf7fddb190286ee0089bf5ace07ae99f1d5918"
+  },
+  {
+    "sequence": 186,
+    "id": "Sokha Khem",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "92fa4e008858541254b93978367f879ebcc1aefcade5b18f74d50f8ffc7b48d3"
+  },
+  {
+    "sequence": 187,
+    "id": "Luis Morales",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a57b58c46042b3c2cca7090ef0d84c2b06ebcf18d7b639159026dae9ef586253"
+  },
+  {
+    "sequence": 188,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f0f5b74e0ddedfa7dc2b2e382572e8b280fb917d61f0a3c7b5abb9e951595d78"
+  },
+  {
+    "sequence": 189,
+    "id": "Luis Morales",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "89b53342df054efa59fa146fa15d42241135f84d3d30209964733dd89b22f4c4"
+  },
+  {
+    "sequence": 190,
+    "id": "Chika Obi",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dc25f7fb86da5cc9937f13897ac3a5c85f0e13d35fe74739c591cacf6c1e37fd"
+  },
+  {
+    "sequence": 191,
+    "id": "Oliver Hammond",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d389e92d819a0be371d5b0645328a73e2ad40b88ac54052b40f3ab3186c889f9"
+  },
+  {
+    "sequence": 192,
+    "id": "Zachary Anderson",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5804ac19657226204e7d9542d78d8b6ffa54eede11959ace472cdbe3fa9bd9a4"
+  },
+  {
+    "sequence": 193,
+    "id": "Luis Morales",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a57b58c46042b3c2cca7090ef0d84c2b06ebcf18d7b639159026dae9ef586253"
+  },
+  {
+    "sequence": 194,
+    "id": "Olivia Smith",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2b6037a20fd7aec3776404efe9111576c779bd61720743ea52410d25037212e1"
+  },
+  {
+    "sequence": 195,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d90eeee8d63f051520304fc0bc3ea1514d604c378220b070161945ed81e77c9a"
+  },
+  {
+    "sequence": 196,
+    "id": "Zachary Anderson",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5e46b4ff976e074dcfaf63857fbf214a768204107311e63edf1fcb31ebc6cfc9"
+  },
+  {
+    "sequence": 197,
+    "id": "Elysia Stormrider",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "afc584d6a3ac7e397a6db3fb4d9b82254d866cca649065f7ccfe05c299c99e3d"
+  },
+  {
+    "sequence": 198,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "810d0c9e712dca1e8564a1c122a7bc8709766ae396d3b3e997f00201a7f027b6"
+  },
+  {
+    "sequence": 199,
+    "id": "Eszter Nagy",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "12359173e6eab47b988db5a6abe740d0eaf6db69d20d158db8731a342dab06ce"
+  },
+  {
+    "sequence": 200,
+    "id": "Cameron Ellis",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a2a686b6fe34c3a2218c7c34d0319c1e1f1a4650ec296fe4e1c6649818368b4c"
+  },
+  {
+    "sequence": 201,
+    "id": "Morgan Taylor",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2474d986566370dc7a9e1588ac001771716ae47e46b003270296870695be84dc"
+  },
+  {
+    "sequence": 202,
+    "id": "Michael Davis",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "454eb2ecc99ce01f2aa43491d88cd82ccb9c6d10b3f50e0d8ae3166b3018b3c3"
+  },
+  {
+    "sequence": 203,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "77ef21f5975ae419cec65d5a39c21b21998e990418dffb62396dca7510019d1c"
+  },
+  {
+    "sequence": 204,
+    "id": "Eleanor Prescott",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9f33ea6f6c02c85ac03e29763c76a62c472507be655235fceca860ed327dfd35"
+  },
+  {
+    "sequence": 205,
+    "id": "Oliver Hammond",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "df2fb2753a68f4211cdf67351b71d4d4c630fe2db2c964be95f678db1fdd6c0a"
+  },
+  {
+    "sequence": 206,
+    "id": "Eleanor Prescott",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d045be847b0b2a5b3b974af06c901d8ec49854bc23b89ddfe7f242300bdd09"
+  },
+  {
+    "sequence": 207,
+    "id": "William Harper",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c4c6ae26bd685d0dc7a5567024c461711a7384fb4cd0a5f8bffdb1b421aca1ce"
+  },
+  {
+    "sequence": 208,
+    "id": "Victoria Smith",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "118ed4a5de8b0c472710813bfa9d73cf2c36b91fbcdae0aa61e20ea0af544678"
+  },
+  {
+    "sequence": 209,
+    "id": "Logan Carter",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f73667c926abae4048951e4fa696adad92b2163278f8ffcd9971dd569714bc71"
+  },
+  {
+    "sequence": 210,
+    "id": "Li Wei",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a89b9440e3844ed7082d2bd5852f00915c78ed0ad0a7382c0fd860c3f97a6cae"
+  },
+  {
+    "sequence": 211,
+    "id": "Zachary Quinn",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1bf36f35e912a0c7a534f28d61cf7676a226a24efd99abf4ea80bf0518476e7e"
+  },
+  {
+    "sequence": 212,
+    "id": "Tom Lee",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ff43a887daffca4791a6bfa120a448a277d459c3c7b98006cae1e04f53e7d533"
+  },
+  {
+    "sequence": 213,
+    "id": "Isabel Archer",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0a379af798ca7ede52f12f173f1a85abf6d7cbecce2a127efad2d7bfa0665eb4"
+  },
+  {
+    "sequence": 214,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ee38ee1d714f3b7619466f2eb31e3abb47f16e6cc105802ad23c5f477acaf4b7"
+  },
+  {
+    "sequence": 215,
+    "id": "Li Ming",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d0dcff542c8d7d63bb3d697cf628bea2a9e2b3fe50142378970549be25061d4f"
+  },
+  {
+    "sequence": 216,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c4d29baa3a10ee27bad9866ea47f07d81537336915cb9ae4082f58788c9d021f"
+  },
+  {
+    "sequence": 217,
+    "id": "Christopher Smith",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "bd00ef9146d55214d983b601310de8bb153319a918290b8e60bf42e247e8b966"
+  },
+  {
+    "sequence": 218,
+    "id": "Mwansa Banda",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "96fd1c952753188a913b898197234308bcfceed443658062390ad2dcbeebbaff"
+  },
+  {
+    "sequence": 219,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3c6a7bbd91db1aeb6492641db8f9a57fdb99932f7508147728ad469033203fc0"
+  },
+  {
+    "sequence": 220,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9cdde58ddafee6a3089a96586f59e9bf08d09f83db5276a181a613b9ce4e6b88"
+  },
+  {
+    "sequence": 221,
+    "id": "Claire Dubois",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c0e34a3770ae78e63debac502e43302f0a30de29180fb215295fd60e4f085e60"
+  },
+  {
+    "sequence": 222,
+    "id": "James Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bc71a1ab1f9d6b629ce209feaf7b1230cbf6c970e4bac8cbe6fb14deb02a9c80"
+  },
+  {
+    "sequence": 223,
+    "id": "Rajesh Kumar",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cb521716f5d82bb22f78cd76db0ac3f7e5ce5288bfd2c1b2e88ec5b3f1d78463"
+  },
+  {
+    "sequence": 224,
+    "id": "Eleni Kostas",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "59379c35ef16a8729df2f96dccf967b1ee7b43a00d521ccb422b7e13069c60a0"
+  },
+  {
+    "sequence": 225,
+    "id": "Henry Carter",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "670d68d80bde96a5ca895bcc56075b5c533e2e160ae13cc1c96912b8ca5db95d"
+  },
+  {
+    "sequence": 226,
+    "id": "Astrid Thornfield",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7e58a88567b90274a58adbc9ab8091e4d0b94e411d774b1ba66f6d135dedff2a"
+  },
+  {
+    "sequence": 227,
+    "id": "Luis Morales",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7ba3d11022d67e981f4eb91d51c8c9da7c684d3f2c04026c9e9166dc3b47831b"
+  },
+  {
+    "sequence": 228,
+    "id": "Claire Dubois",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a0ddfc8678e45dbdb02aa52bb912948f83f670d4ae97b7dc3434694ac88fbf25"
+  },
+  {
+    "sequence": 229,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "61dd0f82a236a9818b7f2ea3ea2e77e7c05435e964c2facd528576858c90d23b"
+  },
+  {
+    "sequence": 230,
+    "id": "Ahmed Benali",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0e32d53e7ba48977fbbbeb7217cf7665c524dba3e919e3c88c44d543c7d46bda"
+  },
+  {
+    "sequence": 231,
+    "id": "Vanessa Carter",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e64d58075272028842ca002a0ef0d959f1965978de85c42a88ba7d3707bf82b5"
+  },
+  {
+    "sequence": 232,
+    "id": "Christopher Smith",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5607b0551b1e81ce7261c00effc38dd84d796c18aa7b8df9183f7ebf6fdf3b45"
+  },
+  {
+    "sequence": 233,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "990bf3f24c61df836fe5a7a4d22a212ef555c533016a4264a3b33d793475273a"
+  },
+  {
+    "sequence": 234,
+    "id": "Sara Mwangi",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "920f54938a1fbc6115e7e3dd9b2ffefa781ab4b0812527e7eee6fbbe6228c1ae"
+  },
+  {
+    "sequence": 235,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c4d29baa3a10ee27bad9866ea47f07d81537336915cb9ae4082f58788c9d021f"
+  },
+  {
+    "sequence": 236,
+    "id": "Lucas Bennett",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6e1cda7153d4996ece02f55005d7152d697f49fc51eb87a3b49993fe99dcf2db"
+  },
+  {
+    "sequence": 237,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "bf129a2784e741bd2a51d93bb27435e8d99041aa2f8477450b4ff083393f8115"
+  },
+  {
+    "sequence": 238,
+    "id": "Sara Mwangi",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8f07bd54691aa569d7a11d2dfc5e09b07a818b8c98e2b4a60ad881c01dd2912b"
+  },
+  {
+    "sequence": 239,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b6afb4caff76a936cef06b78f618eb1fe0d481acf9301598938d6a48328eb2ce"
+  },
+  {
+    "sequence": 240,
+    "id": "Elias Stonefield",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f481cbc5a41aedebe0028b6a9bb20319cc6db8cbf62779f09472648ac7557cfe"
+  },
+  {
+    "sequence": 241,
+    "id": "Mwansa Banda",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e1bd8d3fd30490a68161f623c6efded8b7f89a221ed43afa0d474601ae26170c"
+  },
+  {
+    "sequence": 242,
+    "id": "Felicity Greenwald",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "37a394052066b1f2e9c60f91fd6ceb4b9d90aa6fed0450ab99ac767bec16aa84"
+  },
+  {
+    "sequence": 243,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f151ba46cd4ace419979310ae0d31062bd04736d36487252959bf6bdb5424b5b"
+  },
+  {
+    "sequence": 244,
+    "id": "David Archer",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4e52d4fa806edeffec8bc276f62891c564dabf9af7f5869c743b69f6f8ed33b0"
+  },
+  {
+    "sequence": 245,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "617168f8819a234702126ef9713b5fc9fa12c06dea6ce6b550aada5fa3f2c27c"
+  },
+  {
+    "sequence": 246,
+    "id": "Marco Rossi",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e39567bc611a3aec4abc3003f9291ee81832a292630f90ff1d1ba5da8eb8ee55"
+  },
+  {
+    "sequence": 247,
+    "id": "Elena Sinclair",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "bedddba598b13afada90e81ad454cd784671ead5b8c83262ecf56e1d56f84173"
+  },
+  {
+    "sequence": 248,
+    "id": "Akiko Tanaka",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4afbaa5c664fe730aed4ca28350a818c8009ff97ac73c962961a3087368ecc69"
+  },
+  {
+    "sequence": 249,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bf70d62015130729ffc129e58682a8f8501fd6ac95e2be3d05e4824f2382463e"
+  },
+  {
+    "sequence": 250,
+    "id": "Morgan Taylor",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2474d986566370dc7a9e1588ac001771716ae47e46b003270296870695be84dc"
+  },
+  {
+    "sequence": 251,
+    "id": "Max Steelheart",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a4b06333c5256d6c72984b68acf2f198f4c0c7a65260091e93bd53bae15c3e0a"
+  },
+  {
+    "sequence": 252,
+    "id": "Lucas Bennett",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "160c74662fec62839aa396d8a3cb5aa8e9c5e83dad4d5cd46d5b7e521faf2a8a"
+  },
+  {
+    "sequence": 253,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bbaa8e7edcf1179fdb838fa02ca80ede5648debc11094e64a06700041d2bec49"
+  },
+  {
+    "sequence": 254,
+    "id": "David Archer",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d6e8d3d7dae75851670ad410e9c5d52cb5db2ca6a0857092ac6ecd71f6cc584b"
+  },
+  {
+    "sequence": 255,
+    "id": "Zachary Anderson",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6d06048adcf10fa770a6ed70182f7288eb44235e103783af8c295744460139bb"
+  },
+  {
+    "sequence": 256,
+    "id": "Rhys Williams",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d66acb4d5f231c8aef1219bc2d0917caef2069f7745d7b6f182a63fc1021d0ec"
+  },
+  {
+    "sequence": 257,
+    "id": "Cameron Ellis",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "98f0240bcb1119b765e3c383ba5793f2daa4410aba7a19ad9754e1901f855850"
+  },
+  {
+    "sequence": 258,
+    "id": "Sara Mwangi",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a856fbc00416aefebe7db012f1f2914d662d816bc77c378d5776dbe286175bd6"
+  },
+  {
+    "sequence": 259,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3afb148786fd2588385d57d038e18e13facc342a831cafa1bdf3de0b0e1d25c6"
+  },
+  {
+    "sequence": 260,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3c6a7bbd91db1aeb6492641db8f9a57fdb99932f7508147728ad469033203fc0"
+  },
+  {
+    "sequence": 261,
+    "id": "Brandon Carter",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d04d04af07bce08362f742f7588d4d54ce435692dc8e7bf7d6a05c2bd0a547"
+  },
+  {
+    "sequence": 262,
+    "id": "Cameron Ellis",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b6b65f94e8a72d2814c80c9d3731cfd68f2b3d3378f077ad154019230de9f87c"
+  },
+  {
+    "sequence": 263,
+    "id": "Eszter Nagy",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "04ec48992de002af322d9f301d026e5627e34e0a150675b7347afd6579d76365"
+  },
+  {
+    "sequence": 264,
+    "id": "Vesper Nightshade",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "88b4b1f2049f963d3f1679843d868a2cf3f4eef61e2c1443162993416c6740ef"
+  },
+  {
+    "sequence": 265,
+    "id": "Elena Sinclair",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7d6d48d379dfd794a048eac3d8769f9002c9228fc87500aa132d526388c9dfe4"
+  },
+  {
+    "sequence": 266,
+    "id": "Olivia Smith",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8116e6f4f251107a0f9f2fd1a18d03badc180d2db1be7801e93ac7a5bebb6477"
+  },
+  {
+    "sequence": 267,
+    "id": "Victoria Smith",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7e6373741819185b36c9122040628f2ac9a7a3f7604b9e60d1dc253a180489aa"
+  },
+  {
+    "sequence": 268,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f86d079b17060f61418aa4cc2aa0ca291576d8eb2b0f48e89627f5f0c4beaf21"
+  },
+  {
+    "sequence": 269,
+    "id": "Wei Ming Tan",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c5c9c38306f6cb5c0b9af95a3358f6709d9d5d908d26c1922b91872330773f3e"
+  },
+  {
+    "sequence": 270,
+    "id": "Oliver Hammond",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7c4d505346b8731c6559d2cd7626ec83caaa047ce0f28a85fff7ba234c8d251e"
+  },
+  {
+    "sequence": 271,
+    "id": "James Mitchell",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3216f04fa8a024f9877b215bf1c424e456d87c1008d7bdff61d77bdce4d9dc0e"
+  },
+  {
+    "sequence": 272,
+    "id": "Avery Quinn",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f3405f1db01d71bd0ca19ebfc2e503aef489725cdbeb6c0134ecaf1c772014a7"
+  },
+  {
+    "sequence": 273,
+    "id": "Akiko Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1ecd6cf330d3953c4e3e4946e8f67e0157d6347bbbd52ffac8eab7d1edc5f651"
+  },
+  {
+    "sequence": 274,
+    "id": "Elias Stonefield",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d126eb1c2b00d1161ab72a50f31cdce810f27809d77213cf2fc32647a5b3a5f1"
+  },
+  {
+    "sequence": 275,
+    "id": "Avery Quinn",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cd1aec9e99456dac3d2fe96996d3f76ec81a2756446961b8495927fe37b68f95"
+  },
+  {
+    "sequence": 276,
+    "id": "Astrid Thornfield",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "192aef2829c0ce5ae8de9df2865cf17aec19609f1db8e4a82867ab8540f58616"
+  },
+  {
+    "sequence": 277,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ef177ea26b56b188f974e1402048793acbc444e05212b0966973bc37970b4c99"
+  },
+  {
+    "sequence": 278,
+    "id": "Vanessa Carter",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "71fa63aef7d70e8c5155aab671dc24d1c804072dd7e5da502509e64ec82a1b0b"
+  },
+  {
+    "sequence": 279,
+    "id": "Ravi Kumar",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "79f3e7714b166293c9056e2e8243a0b84a827f5c31d9828abc5b088ea634fc35"
+  },
+  {
+    "sequence": 280,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c4d29baa3a10ee27bad9866ea47f07d81537336915cb9ae4082f58788c9d021f"
+  },
+  {
+    "sequence": 281,
+    "id": "Alex Carter",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c97c7c56d3e04cfa99c2e0a281cd27fb44e786ff0a3d954dd3de90ceb560b7e5"
+  },
+  {
+    "sequence": 282,
+    "id": "Morgan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "139e2e2d6d6c74c39291389a2cb78ba8fd3ea42c325fc3950c944937b5bca0b2"
+  },
+  {
+    "sequence": 283,
+    "id": "Rajesh Kumar",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4a50673f98cd7da5ad6e7bdfabc5e5f6150f519cf48b7dc02edbfb96f3f3c8cc"
+  },
+  {
+    "sequence": 284,
+    "id": "Eleanor Prescott",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b710a6fc129fab157914ae57274b7241ce5a9df1380ea098dafe0f29aa0c579c"
+  },
+  {
+    "sequence": 285,
+    "id": "Liam Mitchell",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7904020dcf6f4a7398b6256987704bc6d080ba7eaf45cb7d3a81f02ad4c1bb60"
+  },
+  {
+    "sequence": 286,
+    "id": "Eleanor Prescott",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9f33ea6f6c02c85ac03e29763c76a62c472507be655235fceca860ed327dfd35"
+  },
+  {
+    "sequence": 287,
+    "id": "Claire Dubois",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c0e34a3770ae78e63debac502e43302f0a30de29180fb215295fd60e4f085e60"
+  },
+  {
+    "sequence": 288,
+    "id": "Zachary Quinn",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "425f08d01d497f5e7465f1a0a1533fce108279fbda19cf31ec909575c5d09bf4"
+  },
+  {
+    "sequence": 289,
+    "id": "Sara Mwangi",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e69081ccd5cd4808239d8396c3f1678c51100efefe9318f7f2ec53679ceeeca3"
+  },
+  {
+    "sequence": 290,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bbaa8e7edcf1179fdb838fa02ca80ede5648debc11094e64a06700041d2bec49"
+  },
+  {
+    "sequence": 291,
+    "id": "Alex Jordan",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "94fd597f781ca56fa2947d03f89fa4837f27025f8a922059830f1c33536bdd28"
+  },
+  {
+    "sequence": 292,
+    "id": "James Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "43e3b057d0d869c532e334a2ff63f0a83e0701705bcc47a439d4ffb3ed3ee7ee"
+  },
+  {
+    "sequence": 293,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b9e2a379599107d5f7eaf718edcc57e07ba702c39112cc61aa56d4a27697a1b5"
+  },
+  {
+    "sequence": 294,
+    "id": "Akiko Tanaka",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9bdb6febdb401d8a750856ef1c682a34e216039e19d058fffb14169264fc1073"
+  },
+  {
+    "sequence": 295,
+    "id": "Geoffrey Halden",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2a0c2b45be09380f1fc77d2d53cc0413bc47cfc9d604e3e3391cfb3772f772f0"
+  },
+  {
+    "sequence": 296,
+    "id": "Alex Jordan",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "312abd10b92d73e59e2b14401729e43012eb981780fd15ebb0c75433f6a24061"
+  },
+  {
+    "sequence": 297,
+    "id": "Morgan Taylor",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "139e2e2d6d6c74c39291389a2cb78ba8fd3ea42c325fc3950c944937b5bca0b2"
+  },
+  {
+    "sequence": 298,
+    "id": "Vanessa Carter",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "897595b780805c4c55e059335bfed60d927d50578ee3c10466ac623a434105fb"
+  },
+  {
+    "sequence": 299,
+    "id": "Vanessa Carter",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "71fa63aef7d70e8c5155aab671dc24d1c804072dd7e5da502509e64ec82a1b0b"
+  },
+  {
+    "sequence": 300,
+    "id": "Henry Carter",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "670d68d80bde96a5ca895bcc56075b5c533e2e160ae13cc1c96912b8ca5db95d"
+  },
+  {
+    "sequence": 301,
+    "id": "Elias Stonefield",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "bca112c91c95d2a29ad3ced8370ff234c23ec82827380457668bb8e788a04e33"
+  },
+  {
+    "sequence": 302,
+    "id": "Henry Carter",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "337180d6ab6195f44cd1a9c0a67920496f3821bfb8a68a6d0cd4f3dc9a719a73"
+  },
+  {
+    "sequence": 303,
+    "id": "Michael Davis",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0d21d0f834cb8ae5ebab19154ff584b22b32d236b1541a49f62900f8ad0cb910"
+  },
+  {
+    "sequence": 304,
+    "id": "Astrid Thornfield",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "192aef2829c0ce5ae8de9df2865cf17aec19609f1db8e4a82867ab8540f58616"
+  },
+  {
+    "sequence": 305,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f151ba46cd4ace419979310ae0d31062bd04736d36487252959bf6bdb5424b5b"
+  },
+  {
+    "sequence": 306,
+    "id": "Alex Johnson",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c0dea1965b4328d7455e3e997aa64285262327a8e9e47dad977d4220290cec0e"
+  },
+  {
+    "sequence": 307,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ce7a5ee12851aebf297bc5df0b4eec48de83e427768ee08c491e76eae7812533"
+  },
+  {
+    "sequence": 308,
+    "id": "Max Steelheart",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "470d8e83cd1bfd38314a285b1e41f482d9df617dd12c1fb75f07014d66abd7ce"
+  },
+  {
+    "sequence": 309,
+    "id": "Akira Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "36c70a72219707c81f8dd92367bf20f2fe820e5431a13efe15628945a1248c51"
+  },
+  {
+    "sequence": 310,
+    "id": "Thomas Eldridge",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "09876f340e6b87488fa7ef7b0037b84ef26c45c9b15c6372f9a9d8ef003222af"
+  },
+  {
+    "sequence": 311,
+    "id": "Marco Rossi",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ef0b25a65b28ae9c1ba6e0f0a0d68f2105ceb589fe3386436101d944c1c7e45c"
+  },
+  {
+    "sequence": 312,
+    "id": "Michael Davis",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1f99a40dc6fe0629f078bb016541d6217aabc6fb1c5f4b7de4f20bf72fa0b53b"
+  },
+  {
+    "sequence": 313,
+    "id": "Akira Tanaka",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9b56520b5c5edcdb0190a95be5f8232a0cadc234752770079ec0d4a333138ccf"
+  },
+  {
+    "sequence": 314,
+    "id": "Ravi Kumar",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "42cb08f621bfeda45910568853b2d3293403848e06b24593a271368c7598d123"
+  },
+  {
+    "sequence": 315,
+    "id": "Vesper Nightshade",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "7e937960229e4c17b636ad7912c66aa23461a49957048df8bf6b29f34a0a0da6"
+  },
+  {
+    "sequence": 316,
+    "id": "Felicity Greenwald",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "04b921fc4d399edc716d37deab1a570f3a6c6500b42b1d49c7e7da1bca4ec994"
+  },
+  {
+    "sequence": 317,
+    "id": "Jordan Taylor",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b452a884184c0acdcbeeb30170c7a071d1d171f30fa43dcf535c48c58ff9f651"
+  },
+  {
+    "sequence": 318,
+    "id": "Marco Rossi",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "383f5bed1efea0f730ebc1b3ac527edd9c4269e2335807137d89797987566d56"
+  },
+  {
+    "sequence": 319,
+    "id": "Vesper Nightshade",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "88b4b1f2049f963d3f1679843d868a2cf3f4eef61e2c1443162993416c6740ef"
+  },
+  {
+    "sequence": 320,
+    "id": "Brandon Carter",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e7708953b3044c178b75347c76a6c0b1f377167cbdb60afe2414f3fb4b31d24"
+  },
+  {
+    "sequence": 321,
+    "id": "James Mitchell",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dcc4756e720a847fca964783373a251e443c3f3a26e8dfb7e7b10c8dc5268abd"
+  },
+  {
+    "sequence": 322,
+    "id": "Christopher Smith",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "5ca3e762fa232a20a80530d0e7f8faec2e56c2723657a8fe83f4e980a0c9c454"
+  },
+  {
+    "sequence": 323,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b6afb4caff76a936cef06b78f618eb1fe0d481acf9301598938d6a48328eb2ce"
+  },
+  {
+    "sequence": 324,
+    "id": "Tom Lee",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ff43a887daffca4791a6bfa120a448a277d459c3c7b98006cae1e04f53e7d533"
+  },
+  {
+    "sequence": 325,
+    "id": "Rhys Williams",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f313fdb9a13d37cdb5703cfb297c97cf1d97907ff2ef37f045ea9556c43208f3"
+  },
+  {
+    "sequence": 326,
+    "id": "Alex Carter",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c97c7c56d3e04cfa99c2e0a281cd27fb44e786ff0a3d954dd3de90ceb560b7e5"
+  },
+  {
+    "sequence": 327,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4e667099573d22ab5b46394a1f194d6e28d9dcf402bcc7f574127b863c418fc9"
+  },
+  {
+    "sequence": 328,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ef177ea26b56b188f974e1402048793acbc444e05212b0966973bc37970b4c99"
+  },
+  {
+    "sequence": 329,
+    "id": "Alex Johnson",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1256da0e009675284898d6fa57b44e0f08da1efb5249930df431f37da5e02d4e"
+  },
+  {
+    "sequence": 330,
+    "id": "Alex Carter",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6bc417ff414355555e952c8fb440fe6b0cbbe0dc7b4a47d8aa4b5c47b444e73e"
+  },
+  {
+    "sequence": 331,
+    "id": "Li Ming",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "952afa6b21eb2c5b1948fdd0d6b8c41537962fb593feb5a5f35e63da11f2337d"
+  },
+  {
+    "sequence": 332,
+    "id": "Henry Carter",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6c5ec2a775f73aca6a96454863e79af016e4a198f094c4783cbc4ee1d87c9f70"
+  },
+  {
+    "sequence": 333,
+    "id": "Li Ming",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "689e5a66cd98013185fc3077daa69ca520b2a64043046a1f88b0f45d852ce108"
+  },
+  {
+    "sequence": 334,
+    "id": "William Harper",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "179e0e1fccb03fdd04f298e451f766831240ee2f6c35cf338c8264029d6ca6ab"
+  },
+  {
+    "sequence": 335,
+    "id": "Jihoon Kim",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fe8ec1f9d8dd648850415c8b6382ccae402ea92a560aa18cb8545871c5d55a13"
+  },
+  {
+    "sequence": 336,
+    "id": "Claire Dubois",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a0ddfc8678e45dbdb02aa52bb912948f83f670d4ae97b7dc3434694ac88fbf25"
+  },
+  {
+    "sequence": 337,
+    "id": "Geoffrey Halden",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7150f7405ef57d6004f0ccd0c0d5dd26834d11db24fb1a12be470bdc3b72904f"
+  },
+  {
+    "sequence": 338,
+    "id": "Thomas Eldridge",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "df4cf42751f0289c84a3fa91db15e10e4d6002b95ae21e33b8a8b96a3a201431"
+  },
+  {
+    "sequence": 339,
+    "id": "Lucas Bennett",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "160c74662fec62839aa396d8a3cb5aa8e9c5e83dad4d5cd46d5b7e521faf2a8a"
+  },
+  {
+    "sequence": 340,
+    "id": "Christopher Smith",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "cfe071f006f4b5c84a7faa821d3ed9423341ed3b4813d803da0249f57827c827"
+  },
+  {
+    "sequence": 341,
+    "id": "Eleanor Prescott",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b5621ce5d0b62abef30ecb7f76b2fd9c4d0538f186a4e7b1107dc6e41f280347"
+  },
+  {
+    "sequence": 342,
+    "id": "Chika Obi",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dc25f7fb86da5cc9937f13897ac3a5c85f0e13d35fe74739c591cacf6c1e37fd"
+  },
+  {
+    "sequence": 343,
+    "id": "William Harper",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "06065139556f82f3e3747c2bc34d10b9e381a73250bb44dd5865bbf78649f2eb"
+  },
+  {
+    "sequence": 344,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f0d30a84abc0f60f6be5accc93c436a4eb5767e8a25e9cdd8964d012376ddab1"
+  },
+  {
+    "sequence": 345,
+    "id": "Li Wei",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "777f6903fa9295bf821ac7faa71f721bfb5d9effa923b47ac1956d8a8a71abfe"
+  },
+  {
+    "sequence": 346,
+    "id": "Vesper Nightshade",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "199d630347252a28f9771191cae00f56c3d74a66001a7023a2a22c923471d3ac"
+  },
+  {
+    "sequence": 347,
+    "id": "Felicity Greenwald",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "68807559c6433f0c39a2c55e2f4887487c8dd131ed2b8d1ea47188353183e895"
+  },
+  {
+    "sequence": 348,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d4f42e81aeb693ce38e5e412d817dd2842ab368bf26887556738e1e08f3eeb52"
+  },
+  {
+    "sequence": 349,
+    "id": "Geoffrey Halden",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2a0c2b45be09380f1fc77d2d53cc0413bc47cfc9d604e3e3391cfb3772f772f0"
+  },
+  {
+    "sequence": 350,
+    "id": "Li Ming",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2723fbbafc597048d251fce295576324ee5734b453144aa23c393f6601e6958f"
+  },
+  {
+    "sequence": 351,
+    "id": "Alex Carter",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6bc417ff414355555e952c8fb440fe6b0cbbe0dc7b4a47d8aa4b5c47b444e73e"
+  },
+  {
+    "sequence": 352,
+    "id": "Henry Carter",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ff8ff21a0ca212f9f3af11975e0d4c1fd9f2b59b85159e634e284fea52e0d706"
+  },
+  {
+    "sequence": 353,
+    "id": "Jihoon Kim",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e25c071205892c973cb93abc114a2dd2f6b130ed16eb78a5670a77800fd0c26"
+  },
+  {
+    "sequence": 354,
+    "id": "Li Ming",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2723fbbafc597048d251fce295576324ee5734b453144aa23c393f6601e6958f"
+  },
+  {
+    "sequence": 355,
+    "id": "Ahmed Benali",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1b73f8902d0aa615017877441d34e5908dcbb1ad7b14af8138abe49d418658c7"
+  },
+  {
+    "sequence": 356,
+    "id": "Alan Mitchell",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a6c265dfa62fa746b8b50e6b793a52c738c8ef1542f98fa463eb073c8e60a799"
+  },
+  {
+    "sequence": 357,
+    "id": "Li Wei",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a89b9440e3844ed7082d2bd5852f00915c78ed0ad0a7382c0fd860c3f97a6cae"
+  },
+  {
+    "sequence": 358,
+    "id": "Tom Lee",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0782beb12975caa7509cecc9b2772d3accb1d08db21dec54c62822b86943ffa4"
+  },
+  {
+    "sequence": 359,
+    "id": "Claire Dubois",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "95b08877c012bb2e420460ab6505a3d0fcb4292098e52ee9294fcae0cdbfb5a0"
+  },
+  {
+    "sequence": 360,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "468a579a481a8cd8cb08a7bbf997820c499034bf844a7f6cc20526c1140aa164"
+  },
+  {
+    "sequence": 361,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6b48f77e1e799dfe951c83b09ae1cad9f57196dd3e7930407e3e1e85692704f5"
+  },
+  {
+    "sequence": 362,
+    "id": "Ravi Kumar",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "42cb08f621bfeda45910568853b2d3293403848e06b24593a271368c7598d123"
+  },
+  {
+    "sequence": 363,
+    "id": "Eleni Kostas",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ec3c691a78ee8528c628be741acf6b10e33a70a4c0e3ce58f069507b8e22a0a4"
+  },
+  {
+    "sequence": 364,
+    "id": "Max Steelheart",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b9f4d745043fad1df91b13d1736c9fa8ba7a8690fb19261d27d85f337b728ce1"
+  },
+  {
+    "sequence": 365,
+    "id": "Chika Obi",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "7fe8d907789e95987213ce8534ff312f7bb4531f84859ba0e96fda7c094ac15f"
+  },
+  {
+    "sequence": 366,
+    "id": "Luis Morales",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a57b58c46042b3c2cca7090ef0d84c2b06ebcf18d7b639159026dae9ef586253"
+  },
+  {
+    "sequence": 367,
+    "id": "Olivia Smith",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "53e9b2a4eaf77d0ff2093d1e9db934f9ffebd4f8b4cbce5d387af2048dc37402"
+  },
+  {
+    "sequence": 368,
+    "id": "Xavier Mendel",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9e10efb154bd1d1da9c74908359b878b64cf162db67abd348acb9d6a635bf90f"
+  },
+  {
+    "sequence": 369,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f151ba46cd4ace419979310ae0d31062bd04736d36487252959bf6bdb5424b5b"
+  },
+  {
+    "sequence": 370,
+    "id": "Sokha Khem",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "83edbc1cbf0e0c2bb930c078eb1f22f1c3bcda19b575fdf6bfe8407d78ba1139"
+  },
+  {
+    "sequence": 371,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "62e1ad50f72d25da6d876ab674cacaf008a88a7081bf9b777f500a80e485f7bc"
+  },
+  {
+    "sequence": 372,
+    "id": "Henry Carter",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "670d68d80bde96a5ca895bcc56075b5c533e2e160ae13cc1c96912b8ca5db95d"
+  },
+  {
+    "sequence": 373,
+    "id": "Isabel Archer",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b4e894786f22930c1fce19281d2ff7c25640301f1bd3999f6577044ed2a5d92a"
+  },
+  {
+    "sequence": 374,
+    "id": "Julia Peterson",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "07b864bb31e444b7e2a331d8b033ae530dadbe09bdc6e8c4bbbf6f754677e502"
+  },
+  {
+    "sequence": 375,
+    "id": "Vesper Nightshade",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9dd9608042b2fb846e8dcbe5f05a7151b3b2032389e7e9ad7a948b3b7c8cf0cb"
+  },
+  {
+    "sequence": 376,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4e667099573d22ab5b46394a1f194d6e28d9dcf402bcc7f574127b863c418fc9"
+  },
+  {
+    "sequence": 377,
+    "id": "Jihoon Kim",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e25c071205892c973cb93abc114a2dd2f6b130ed16eb78a5670a77800fd0c26"
+  },
+  {
+    "sequence": 378,
+    "id": "Akira Tanaka",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "36c70a72219707c81f8dd92367bf20f2fe820e5431a13efe15628945a1248c51"
+  },
+  {
+    "sequence": 379,
+    "id": "William Harper",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3469a3d15662cc3b4e05d848d428933fb233ea1042f761b82910b8e14d1c4fae"
+  },
+  {
+    "sequence": 380,
+    "id": "Tom Lee",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "23908d74d5fea280a56317f2625a60096bd9744213e0dff6d4ff2634fb63621c"
+  },
+  {
+    "sequence": 381,
+    "id": "Chika Obi",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "92987e9f2e754965009ff3f04115ce000eccc113c0eb364c886f3c42fbbec1c4"
+  },
+  {
+    "sequence": 382,
+    "id": "Isabel Archer",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9c731fe08a112233f6aa5f6b1d68039f51a17a690151e1b53090274461cb854a"
+  },
+  {
+    "sequence": 383,
+    "id": "Alex Johnson",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8f90221bb5989c28e484906efd064798fdb0d279ce7d907bfdfd5c6fe63eabf0"
+  },
+  {
+    "sequence": 384,
+    "id": "Mwansa Banda",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e1bd8d3fd30490a68161f623c6efded8b7f89a221ed43afa0d474601ae26170c"
+  },
+  {
+    "sequence": 385,
+    "id": "Chika Obi",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "7fe8d907789e95987213ce8534ff312f7bb4531f84859ba0e96fda7c094ac15f"
+  },
+  {
+    "sequence": 386,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c10928688ea3d44aa02914e9be8ed72bd46838b41d6130b6bbf07e6c64cb1b4e"
+  },
+  {
+    "sequence": 387,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6456e7e7092067cf2cbe7e4f9f45cb0afe3aefde08d423b0b8dd70da1b68c34d"
+  },
+  {
+    "sequence": 388,
+    "id": "James Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bc71a1ab1f9d6b629ce209feaf7b1230cbf6c970e4bac8cbe6fb14deb02a9c80"
+  },
+  {
+    "sequence": 389,
+    "id": "Alan Mitchell",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a6c265dfa62fa746b8b50e6b793a52c738c8ef1542f98fa463eb073c8e60a799"
+  },
+  {
+    "sequence": 390,
+    "id": "Zachary Quinn",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1d7fa0d4bec0fdf54afd174036406d7471585514298716e005f9c258b24c9265"
+  },
+  {
+    "sequence": 391,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b2fb994e6caa1194dc9305dabf52be76405aada18de7285337eecc43d533f980"
+  },
+  {
+    "sequence": 392,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "30cdecedc16f302d443dab699363e306bc73b0486240ba8f943b5d7850712c16"
+  },
+  {
+    "sequence": 393,
+    "id": "Lucas Bennett",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "cbdb03de47bcac91e7b0964cf0f351fe0af1adf668d5a6c7c44be5bc7ed2e07c"
+  },
+  {
+    "sequence": 394,
+    "id": "Ravi Kumar",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "42cb08f621bfeda45910568853b2d3293403848e06b24593a271368c7598d123"
+  },
+  {
+    "sequence": 395,
+    "id": "Ravi Kumar",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "683d12110c93068b17a23a02bf6b0df71501c9b0b9bc4756a4183103ee51fa9c"
+  },
+  {
+    "sequence": 396,
+    "id": "Tom Anderson",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "19bae2ee1217cb516dbff8360955dd64f00c8398de55e57cf368a725391fa953"
+  },
+  {
+    "sequence": 397,
+    "id": "Eszter Nagy",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "04ec48992de002af322d9f301d026e5627e34e0a150675b7347afd6579d76365"
+  },
+  {
+    "sequence": 398,
+    "id": "Isabel Archer",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e54cdba666379b3b58a661f216d765678afee1bcb03e3c88b937ae482a812fdc"
+  },
+  {
+    "sequence": 399,
+    "id": "Michael Davis",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "454eb2ecc99ce01f2aa43491d88cd82ccb9c6d10b3f50e0d8ae3166b3018b3c3"
+  },
+  {
+    "sequence": 400,
+    "id": "Luis Morales",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "09065d94dad4404fce56e906558be3f6b377951d6c8f577a4034886db9d1bc1a"
+  },
+  {
+    "sequence": 401,
+    "id": "David Archer",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4e52d4fa806edeffec8bc276f62891c564dabf9af7f5869c743b69f6f8ed33b0"
+  },
+  {
+    "sequence": 402,
+    "id": "Rajesh Kumar",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4a50673f98cd7da5ad6e7bdfabc5e5f6150f519cf48b7dc02edbfb96f3f3c8cc"
+  },
+  {
+    "sequence": 403,
+    "id": "Tom Lee",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "df795edab3e09ea0e8587110d587cab420787321a1287d659e1d8358177309f1"
+  },
+  {
+    "sequence": 404,
+    "id": "Geoffrey Halden",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "24e93ca18ece2dc68c5110a6066e57d1adb3557c15588bb0cbdc9a8bf01c3b62"
+  },
+  {
+    "sequence": 405,
+    "id": "Liam Mitchell",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dc36460dd8b8a8042a84897978a1bcbde11ce6604a98e8d417dfbd3e2f801499"
+  },
+  {
+    "sequence": 406,
+    "id": "Victoria Smith",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "118ed4a5de8b0c472710813bfa9d73cf2c36b91fbcdae0aa61e20ea0af544678"
+  },
+  {
+    "sequence": 407,
+    "id": "Akira Tanaka",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f2580b7f974d7d4c0a0f878a801beefb2c96f36b36e8cbdd4ea03decf67c1aa3"
+  },
+  {
+    "sequence": 408,
+    "id": "Cameron Ellis",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b6b65f94e8a72d2814c80c9d3731cfd68f2b3d3378f077ad154019230de9f87c"
+  },
+  {
+    "sequence": 409,
+    "id": "Claire Dubois",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "95b08877c012bb2e420460ab6505a3d0fcb4292098e52ee9294fcae0cdbfb5a0"
+  },
+  {
+    "sequence": 410,
+    "id": "Mwansa Banda",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "93647525fb07a8c1c70b0cc5ab7c52da86b8c8f4cddbf1e56c34c6337efd1b97"
+  },
+  {
+    "sequence": 411,
+    "id": "Alex Jordan",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "32b60c262b321540b19b986c8152270261f11f489a6f737b584e749eb23d12b0"
+  },
+  {
+    "sequence": 412,
+    "id": "Eszter Nagy",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "12359173e6eab47b988db5a6abe740d0eaf6db69d20d158db8731a342dab06ce"
+  },
+  {
+    "sequence": 413,
+    "id": "William Harper",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "179e0e1fccb03fdd04f298e451f766831240ee2f6c35cf338c8264029d6ca6ab"
+  },
+  {
+    "sequence": 414,
+    "id": "Julia Peterson",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f5cf22bf44e97f6330a0852daba1ca48a30585a58cfb208da607f70cf0af6e43"
+  },
+  {
+    "sequence": 415,
+    "id": "Wei Ming Tan",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c5c9c38306f6cb5c0b9af95a3358f6709d9d5d908d26c1922b91872330773f3e"
+  },
+  {
+    "sequence": 416,
+    "id": "Max Steelheart",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b9f4d745043fad1df91b13d1736c9fa8ba7a8690fb19261d27d85f337b728ce1"
+  },
+  {
+    "sequence": 417,
+    "id": "Liam Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ca068f364a1fac93c6ba8b1ca54c06de839dce8f934eec37eba4413a6b4d0442"
+  },
+  {
+    "sequence": 418,
+    "id": "Li Ming",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "952afa6b21eb2c5b1948fdd0d6b8c41537962fb593feb5a5f35e63da11f2337d"
+  },
+  {
+    "sequence": 419,
+    "id": "Morgan Taylor",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "70742eeb520b7c9ffb11000f355ba0914b320e563cc8d9b6c1397540f8166eeb"
+  },
+  {
+    "sequence": 420,
+    "id": "Tom Anderson",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "19bae2ee1217cb516dbff8360955dd64f00c8398de55e57cf368a725391fa953"
+  },
+  {
+    "sequence": 421,
+    "id": "Elysia Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4b542ca0fae9f864e7b1b84e9945cdb10d1b1eee61009147e07dd84ad0370bfb"
+  },
+  {
+    "sequence": 422,
+    "id": "Max Steelheart",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9dd9cb288ce039caf2acd1deda918f1c0589015499152623cfb3f70335e6acd1"
+  },
+  {
+    "sequence": 423,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e392c86873a75ef6c7c922200d73a5dcd0653da658d7b4a6a3d7008e32f90f0a"
+  },
+  {
+    "sequence": 424,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b6afb4caff76a936cef06b78f618eb1fe0d481acf9301598938d6a48328eb2ce"
+  },
+  {
+    "sequence": 425,
+    "id": "Elena Sinclair",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7d6d48d379dfd794a048eac3d8769f9002c9228fc87500aa132d526388c9dfe4"
+  },
+  {
+    "sequence": 426,
+    "id": "Ahmed Benali",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "44e472f71cd0335c97069fa26a3f614cfd9ce96c9113cbc558577d465b5abedd"
+  },
+  {
+    "sequence": 427,
+    "id": "Elena Sinclair",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "047d3d669b91c7ae5f799c185b2d120c22303b07bb3a762f455ed4564c8dda9c"
+  },
+  {
+    "sequence": 428,
+    "id": "Astrid Thornfield",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "192aef2829c0ce5ae8de9df2865cf17aec19609f1db8e4a82867ab8540f58616"
+  },
+  {
+    "sequence": 429,
+    "id": "Zachary Quinn",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "47fc96bc1d41b0e6d263543718f44bb9b8787e056412620a33f9c2a8cc664466"
+  },
+  {
+    "sequence": 430,
+    "id": "Rajesh Kumar",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d2c67cf1806c2f78680c954875268b27c85e8d7ee068953a8abc0069aa9b72dc"
+  },
+  {
+    "sequence": 431,
+    "id": "Oliver Hammond",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7c4d505346b8731c6559d2cd7626ec83caaa047ce0f28a85fff7ba234c8d251e"
+  },
+  {
+    "sequence": 432,
+    "id": "Rhys Williams",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "49b7ae0f4db5ceba4513325078bf2ad3c5122051d0f56a1fc7e143943a701e02"
+  },
+  {
+    "sequence": 433,
+    "id": "Rhys Williams",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d66acb4d5f231c8aef1219bc2d0917caef2069f7745d7b6f182a63fc1021d0ec"
+  },
+  {
+    "sequence": 434,
+    "id": "Ravi Kumar",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "683d12110c93068b17a23a02bf6b0df71501c9b0b9bc4756a4183103ee51fa9c"
+  },
+  {
+    "sequence": 435,
+    "id": "Astrid Thornfield",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7e58a88567b90274a58adbc9ab8091e4d0b94e411d774b1ba66f6d135dedff2a"
+  },
+  {
+    "sequence": 436,
+    "id": "Olivia Smith",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e6a6d73c3d0acc5b029e381d9d84d897e93194bcf910ddf6dd1dd8b2a87b1f87"
+  },
+  {
+    "sequence": 437,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c9ca9d20fc90578e84863d984c55221f3999530114ee214cfedb416271963183"
+  },
+  {
+    "sequence": 438,
+    "id": "Logan Carter",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ce1586c114121b3b3b6bf66afd786a5c1902973b9d29a83e72e4108cff81face"
+  },
+  {
+    "sequence": 439,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "990bf3f24c61df836fe5a7a4d22a212ef555c533016a4264a3b33d793475273a"
+  },
+  {
+    "sequence": 440,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6456e7e7092067cf2cbe7e4f9f45cb0afe3aefde08d423b0b8dd70da1b68c34d"
+  },
+  {
+    "sequence": 441,
+    "id": "Max Steelheart",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "470219cc7599109e4d56bc91790887facd37db5a86ad48eb882778f12cf6cdcd"
+  },
+  {
+    "sequence": 442,
+    "id": "Oliver Hammond",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "32f8596885a56514915d42b0e58246077f758d54d2b076026674861d5179f33a"
+  },
+  {
+    "sequence": 443,
+    "id": "Julia Peterson",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "027f2f48672816837ccbcc425de3d7a5b1ac22f1f6a3776a22cc4cd9c48b9523"
+  },
+  {
+    "sequence": 444,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a195f90601f31b41293859e5d9a45950c99c17820c1ca57e24315fd712c07086"
+  },
+  {
+    "sequence": 445,
+    "id": "William Harper",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3469a3d15662cc3b4e05d848d428933fb233ea1042f761b82910b8e14d1c4fae"
+  },
+  {
+    "sequence": 446,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "48687c3a56af60f1fb337b4ca8e24faa2057f3a559e72fefce7eda4b4a1837da"
+  },
+  {
+    "sequence": 447,
+    "id": "Tom Anderson",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d8c79085526563c6aae5d332dc79f93cfd7a83041eac887f07ceef89a2f9577e"
+  },
+  {
+    "sequence": 448,
+    "id": "Sokha Khem",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "5cb0275c8320ac80166674c8bff51c70cbe0733d35c521ce8af60943fc7339cb"
+  },
+  {
+    "sequence": 449,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e392c86873a75ef6c7c922200d73a5dcd0653da658d7b4a6a3d7008e32f90f0a"
+  },
+  {
+    "sequence": 450,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a667099f594f9c43cfffbb51b3243fa8c181d5d538d3e40e867a8fcdba5b89c6"
+  },
+  {
+    "sequence": 451,
+    "id": "Alan Mitchell",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a548ca8a83874da7ecd4da813589a8f99c53d5b1d973840da52fd1633dc735f2"
+  },
+  {
+    "sequence": 452,
+    "id": "Michael Davis",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0d21d0f834cb8ae5ebab19154ff584b22b32d236b1541a49f62900f8ad0cb910"
+  },
+  {
+    "sequence": 453,
+    "id": "Rajesh Kumar",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bac1a7a748b8b62c58dd398a1fa92e5fbd49d0e0110d7d6f1e5010e76ada3ede"
+  },
+  {
+    "sequence": 454,
+    "id": "Elysia Stormrider",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "712d06d648310fab6a91d15d59fc564aaf5abe6d6d8e34c600427ecff47bf8ca"
+  },
+  {
+    "sequence": 455,
+    "id": "Olivia Smith",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e6a6d73c3d0acc5b029e381d9d84d897e93194bcf910ddf6dd1dd8b2a87b1f87"
+  },
+  {
+    "sequence": 456,
+    "id": "Thomas Eldridge",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "df4cf42751f0289c84a3fa91db15e10e4d6002b95ae21e33b8a8b96a3a201431"
+  },
+  {
+    "sequence": 457,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ee42a10d8d0b9e716333e050d4a62240ca94c0cc9302a3d9ede251d5475fa7e9"
+  },
+  {
+    "sequence": 458,
+    "id": "Wei Ming Tan",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2f96f000175e09a49071eddc57bed64f7f0af3842b4087df851fb2a3417f8ec1"
+  },
+  {
+    "sequence": 459,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8d12d5612f96c62879991ba1037bcd929329c20d1279f96d7d395a36c1ffe489"
+  },
+  {
+    "sequence": 460,
+    "id": "Tom Lee",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "fb8bedb520c13138bd19e8bf0d1f00616d40d0a9f84a20d627bfd7803eb21cf8"
+  },
+  {
+    "sequence": 461,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e392c86873a75ef6c7c922200d73a5dcd0653da658d7b4a6a3d7008e32f90f0a"
+  },
+  {
+    "sequence": 462,
+    "id": "Avery Quinn",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "768fd4e3f6ed7c7972351631ae844d3568dcfe36efec211ef6f4f99f041bb275"
+  },
+  {
+    "sequence": 463,
+    "id": "William Harper",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "71aeab036893e2a97ec3daf42ed9e9763defbd4b1c9e39423780681de52c9b58"
+  },
+  {
+    "sequence": 464,
+    "id": "Alex Carter",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "50619a4a432e11eb8f7ed7516ab3740e4b61631d760a2bf6c675c42a9aa1595e"
+  },
+  {
+    "sequence": 465,
+    "id": "Michael Davis",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6f299eab85ca904a08c5f764068652869526166805532ea5d930adf463757378"
+  },
+  {
+    "sequence": 466,
+    "id": "Luis Morales",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7ba3d11022d67e981f4eb91d51c8c9da7c684d3f2c04026c9e9166dc3b47831b"
+  },
+  {
+    "sequence": 467,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "77ef21f5975ae419cec65d5a39c21b21998e990418dffb62396dca7510019d1c"
+  },
+  {
+    "sequence": 468,
+    "id": "Liam Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e3b405d82a6be1d01d056766caf7680c189a07ab69808ee6d24979cfc459692e"
+  },
+  {
+    "sequence": 469,
+    "id": "Eleni Kostas",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f7a792ba26868116d65b19611abccebafc10ad39061cb71a138f25cfb26abf32"
+  },
+  {
+    "sequence": 470,
+    "id": "Alan Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c8852c98b0e35cf32d68ed58cb2fe00313ce91d5bf417bb18b8c053a53121a46"
+  },
+  {
+    "sequence": 471,
+    "id": "Alex Carter",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c97c7c56d3e04cfa99c2e0a281cd27fb44e786ff0a3d954dd3de90ceb560b7e5"
+  },
+  {
+    "sequence": 472,
+    "id": "Julia Peterson",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "027f2f48672816837ccbcc425de3d7a5b1ac22f1f6a3776a22cc4cd9c48b9523"
+  },
+  {
+    "sequence": 473,
+    "id": "Julia Peterson",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "027f2f48672816837ccbcc425de3d7a5b1ac22f1f6a3776a22cc4cd9c48b9523"
+  },
+  {
+    "sequence": 474,
+    "id": "Xavier Mendel",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9e10efb154bd1d1da9c74908359b878b64cf162db67abd348acb9d6a635bf90f"
+  },
+  {
+    "sequence": 475,
+    "id": "Zachary Quinn",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "425f08d01d497f5e7465f1a0a1533fce108279fbda19cf31ec909575c5d09bf4"
+  },
+  {
+    "sequence": 476,
+    "id": "Victoria Smith",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "03bedfa797dffa41dd19a69113a168ea3ad8c0d25d871afe54734c0f28ad9594"
+  },
+  {
+    "sequence": 477,
+    "id": "Michael Davis",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "454eb2ecc99ce01f2aa43491d88cd82ccb9c6d10b3f50e0d8ae3166b3018b3c3"
+  },
+  {
+    "sequence": 478,
+    "id": "Elysia Stormrider",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "53c4d76a98b7349a57d7a9dbda234fb7e1ca9895e037828bfcf688a00d3edb55"
+  },
+  {
+    "sequence": 479,
+    "id": "Elias Stonefield",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0b7ec80ab6508fbbce3abdd537565f49b16818c03ed1ed6f7f7b3e0e21ebf893"
+  },
+  {
+    "sequence": 480,
+    "id": "Rajesh Kumar",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4a50673f98cd7da5ad6e7bdfabc5e5f6150f519cf48b7dc02edbfb96f3f3c8cc"
+  },
+  {
+    "sequence": 481,
+    "id": "Eleanor Prescott",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b710a6fc129fab157914ae57274b7241ce5a9df1380ea098dafe0f29aa0c579c"
+  },
+  {
+    "sequence": 482,
+    "id": "Xavier Mendel",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9e10efb154bd1d1da9c74908359b878b64cf162db67abd348acb9d6a635bf90f"
+  },
+  {
+    "sequence": 483,
+    "id": "Julia Peterson",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f5cf22bf44e97f6330a0852daba1ca48a30585a58cfb208da607f70cf0af6e43"
+  },
+  {
+    "sequence": 484,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "990bf3f24c61df836fe5a7a4d22a212ef555c533016a4264a3b33d793475273a"
+  },
+  {
+    "sequence": 485,
+    "id": "Thomas Eldridge",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c2cec297d779eb44901c6547c284f8047b7ad5a9c549449f812b461cb554f2a4"
+  },
+  {
+    "sequence": 486,
+    "id": "Avery Quinn",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1e69448a17807cd83ab2f90b2a28b893c54034d53258b73ddd34aff5c7fb39e6"
+  },
+  {
+    "sequence": 487,
+    "id": "Eleni Kostas",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f7a792ba26868116d65b19611abccebafc10ad39061cb71a138f25cfb26abf32"
+  },
+  {
+    "sequence": 488,
+    "id": "Marco Rossi",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "383f5bed1efea0f730ebc1b3ac527edd9c4269e2335807137d89797987566d56"
+  },
+  {
+    "sequence": 489,
+    "id": "Oliver Hammond",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "df2fb2753a68f4211cdf67351b71d4d4c630fe2db2c964be95f678db1fdd6c0a"
+  },
+  {
+    "sequence": 490,
+    "id": "Luis Morales",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "89b53342df054efa59fa146fa15d42241135f84d3d30209964733dd89b22f4c4"
+  },
+  {
+    "sequence": 491,
+    "id": "Chika Obi",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "7fe8d907789e95987213ce8534ff312f7bb4531f84859ba0e96fda7c094ac15f"
+  },
+  {
+    "sequence": 492,
+    "id": "Eszter Nagy",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "04ec48992de002af322d9f301d026e5627e34e0a150675b7347afd6579d76365"
+  },
+  {
+    "sequence": 493,
+    "id": "Isabel Archer",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e54cdba666379b3b58a661f216d765678afee1bcb03e3c88b937ae482a812fdc"
+  },
+  {
+    "sequence": 494,
+    "id": "Isabel Archer",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0a379af798ca7ede52f12f173f1a85abf6d7cbecce2a127efad2d7bfa0665eb4"
+  },
+  {
+    "sequence": 495,
+    "id": "Morgan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e577ee4153ec3751ad2a35632bda4b59c664215ee4a88db70768a25b7e8ba640"
+  },
+  {
+    "sequence": 496,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e0b2fb5a0a86cc9beff4528a37cb3fe2576211732ae5ca88ec63ec27a3dc42f0"
+  },
+  {
+    "sequence": 497,
+    "id": "Tom Anderson",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d8c79085526563c6aae5d332dc79f93cfd7a83041eac887f07ceef89a2f9577e"
+  },
+  {
+    "sequence": 498,
+    "id": "Tom Lee",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "78f4514cb5fce9404ca342096d6774304b2b8d3e175b6483cf648013d9019e1a"
+  },
+  {
+    "sequence": 499,
+    "id": "Vanessa Carter",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "08fb2afb380c8eb5d40181381fe41429aad0ef8a012d277aecad9160ceced212"
+  },
+  {
+    "sequence": 500,
+    "id": "Brandon Carter",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e7708953b3044c178b75347c76a6c0b1f377167cbdb60afe2414f3fb4b31d24"
+  },
+  {
+    "sequence": 501,
+    "id": "Eszter Nagy",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "12359173e6eab47b988db5a6abe740d0eaf6db69d20d158db8731a342dab06ce"
+  },
+  {
+    "sequence": 502,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b9e2a379599107d5f7eaf718edcc57e07ba702c39112cc61aa56d4a27697a1b5"
+  },
+  {
+    "sequence": 503,
+    "id": "Tom Anderson",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "19bae2ee1217cb516dbff8360955dd64f00c8398de55e57cf368a725391fa953"
+  },
+  {
+    "sequence": 504,
+    "id": "Chika Obi",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e23d5158e26a8d7a7854d9d33ab0ed9843bbc71b023a4114bafe7a77004772b2"
+  },
+  {
+    "sequence": 505,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0ccac0fec35369a508ce2e9adffd56ac4485a261f23f07c481dfc155dae0ee48"
+  },
+  {
+    "sequence": 506,
+    "id": "Alan Mitchell",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a548ca8a83874da7ecd4da813589a8f99c53d5b1d973840da52fd1633dc735f2"
+  },
+  {
+    "sequence": 507,
+    "id": "Ravi Kumar",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "79f3e7714b166293c9056e2e8243a0b84a827f5c31d9828abc5b088ea634fc35"
+  },
+  {
+    "sequence": 508,
+    "id": "Michael Davis",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "454eb2ecc99ce01f2aa43491d88cd82ccb9c6d10b3f50e0d8ae3166b3018b3c3"
+  },
+  {
+    "sequence": 509,
+    "id": "Akiko Tanaka",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9bdb6febdb401d8a750856ef1c682a34e216039e19d058fffb14169264fc1073"
+  },
+  {
+    "sequence": 510,
+    "id": "Mwansa Banda",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "96fd1c952753188a913b898197234308bcfceed443658062390ad2dcbeebbaff"
+  },
+  {
+    "sequence": 511,
+    "id": "Alan Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dd8ea5b29fa51396f686d899dc9a1f607af8068e74c64850ae97a3bda02d4115"
+  },
+  {
+    "sequence": 512,
+    "id": "Vanessa Carter",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "98b512a67a43a940566206c3d54ce3125c536647085f61d6116be0b6fc91b7fe"
+  },
+  {
+    "sequence": 513,
+    "id": "Alex Johnson",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56dcc373f4c14e10575836b66a42e74a30a1aecd7e0185613e43b798094e1be8"
+  },
+  {
+    "sequence": 514,
+    "id": "Alex Jordan",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8f6501d8507b96899a9a27c1691d66a5f9e5c39f8d025ac4c996f68da61bff13"
+  },
+  {
+    "sequence": 515,
+    "id": "Ahmed Benali",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0e32d53e7ba48977fbbbeb7217cf7665c524dba3e919e3c88c44d543c7d46bda"
+  },
+  {
+    "sequence": 516,
+    "id": "Zachary Anderson",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6d06048adcf10fa770a6ed70182f7288eb44235e103783af8c295744460139bb"
+  },
+  {
+    "sequence": 517,
+    "id": "Elysia Stormrider",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "afc584d6a3ac7e397a6db3fb4d9b82254d866cca649065f7ccfe05c299c99e3d"
+  },
+  {
+    "sequence": 518,
+    "id": "Akira Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2058e6709d16340cbfc32a6b95927b00da808e7b23afba4503a7fb456a7f5c93"
+  },
+  {
+    "sequence": 519,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "fc702c00b55771741762b466f3ae3bedc98c9f7e52e28309fa20a72fcf69ecc5"
+  },
+  {
+    "sequence": 520,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4e667099573d22ab5b46394a1f194d6e28d9dcf402bcc7f574127b863c418fc9"
+  },
+  {
+    "sequence": 521,
+    "id": "Elysia Stormrider",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4b542ca0fae9f864e7b1b84e9945cdb10d1b1eee61009147e07dd84ad0370bfb"
+  },
+  {
+    "sequence": 522,
+    "id": "Felicity Greenwald",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "37a394052066b1f2e9c60f91fd6ceb4b9d90aa6fed0450ab99ac767bec16aa84"
+  },
+  {
+    "sequence": 523,
+    "id": "Chika Obi",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e23d5158e26a8d7a7854d9d33ab0ed9843bbc71b023a4114bafe7a77004772b2"
+  },
+  {
+    "sequence": 524,
+    "id": "Mwansa Banda",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "93647525fb07a8c1c70b0cc5ab7c52da86b8c8f4cddbf1e56c34c6337efd1b97"
+  },
+  {
+    "sequence": 525,
+    "id": "Michael Davis",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1f99a40dc6fe0629f078bb016541d6217aabc6fb1c5f4b7de4f20bf72fa0b53b"
+  },
+  {
+    "sequence": 526,
+    "id": "Sara Mwangi",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8f07bd54691aa569d7a11d2dfc5e09b07a818b8c98e2b4a60ad881c01dd2912b"
+  },
+  {
+    "sequence": 527,
+    "id": "Wei Ming Tan",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c801e4b7913f4a6bc7b170c37afc60bb0498c3a4acc270a8cb4e8963bc1d7d31"
+  },
+  {
+    "sequence": 528,
+    "id": "Jihoon Kim",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e25c071205892c973cb93abc114a2dd2f6b130ed16eb78a5670a77800fd0c26"
+  },
+  {
+    "sequence": 529,
+    "id": "Eleni Kostas",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "53eaf58927a30bdc5141532e77d7a7d087aae961fdeaffec1abfa44a22ec3ffd"
+  },
+  {
+    "sequence": 530,
+    "id": "Tom Lee",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "fb8bedb520c13138bd19e8bf0d1f00616d40d0a9f84a20d627bfd7803eb21cf8"
+  },
+  {
+    "sequence": 531,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f0f5b74e0ddedfa7dc2b2e382572e8b280fb917d61f0a3c7b5abb9e951595d78"
+  },
+  {
+    "sequence": 532,
+    "id": "Tom Anderson",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "373fbc3981b4dda82f8c327b1013278000422ca2b766b1cdbe63b72e5c8b4290"
+  },
+  {
+    "sequence": 533,
+    "id": "David Archer",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d6e8d3d7dae75851670ad410e9c5d52cb5db2ca6a0857092ac6ecd71f6cc584b"
+  },
+  {
+    "sequence": 534,
+    "id": "Nikos Papadopoulos",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "9cdde58ddafee6a3089a96586f59e9bf08d09f83db5276a181a613b9ce4e6b88"
+  },
+  {
+    "sequence": 535,
+    "id": "Chinedu Okonkwo",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "25ea7783629effb1ee5238ab8d83c1bd6da446f5390f44655436f10a4c3d35e9"
+  },
+  {
+    "sequence": 536,
+    "id": "Chika Obi",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "92987e9f2e754965009ff3f04115ce000eccc113c0eb364c886f3c42fbbec1c4"
+  },
+  {
+    "sequence": 537,
+    "id": "Alex Jordan",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8f6501d8507b96899a9a27c1691d66a5f9e5c39f8d025ac4c996f68da61bff13"
+  },
+  {
+    "sequence": 538,
+    "id": "Oliver Hammond",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7c4d505346b8731c6559d2cd7626ec83caaa047ce0f28a85fff7ba234c8d251e"
+  },
+  {
+    "sequence": 539,
+    "id": "Astrid Thornfield",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7e58a88567b90274a58adbc9ab8091e4d0b94e411d774b1ba66f6d135dedff2a"
+  },
+  {
+    "sequence": 540,
+    "id": "Wei Ming Tan",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c5c9c38306f6cb5c0b9af95a3358f6709d9d5d908d26c1922b91872330773f3e"
+  },
+  {
+    "sequence": 541,
+    "id": "Eszter Nagy",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d1f7ea38481128354dd86cdcf1a6f55a092ca4790c57dacac6e2d56bcdfe2629"
+  },
+  {
+    "sequence": 542,
+    "id": "Alex Carter",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "50619a4a432e11eb8f7ed7516ab3740e4b61631d760a2bf6c675c42a9aa1595e"
+  },
+  {
+    "sequence": 543,
+    "id": "Eszter Nagy",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "12359173e6eab47b988db5a6abe740d0eaf6db69d20d158db8731a342dab06ce"
+  },
+  {
+    "sequence": 544,
+    "id": "Jihoon Kim",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fe8ec1f9d8dd648850415c8b6382ccae402ea92a560aa18cb8545871c5d55a13"
+  },
+  {
+    "sequence": 545,
+    "id": "Liam Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8fec00a5de352fd9150055d56f9a9c7636ef87d9417ad5ceb0bdf115c51ac1b0"
+  },
+  {
+    "sequence": 546,
+    "id": "Sokha Khem",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b9535b8f6a206bd49d3fbe6c36531df485022aa89d2ca53e7ca8726f61825dae"
+  },
+  {
+    "sequence": 547,
+    "id": "Akiko Tanaka",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "4afbaa5c664fe730aed4ca28350a818c8009ff97ac73c962961a3087368ecc69"
+  },
+  {
+    "sequence": 548,
+    "id": "Olivia Smith",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "e6a6d73c3d0acc5b029e381d9d84d897e93194bcf910ddf6dd1dd8b2a87b1f87"
+  },
+  {
+    "sequence": 549,
+    "id": "Julia Peterson",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "081650b0d1b232500c647845a0db865c5a8d672125efdc862042f7f26de153e3"
+  },
+  {
+    "sequence": 550,
+    "id": "Ahmed Benali",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1b73f8902d0aa615017877441d34e5908dcbb1ad7b14af8138abe49d418658c7"
+  },
+  {
+    "sequence": 551,
+    "id": "Rhys Williams",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dd530ef5c9a30ddc6d9b8294f6359ac42c0884dc825f153d6cb425b25d21bf53"
+  },
+  {
+    "sequence": 552,
+    "id": "David Archer",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d6e8d3d7dae75851670ad410e9c5d52cb5db2ca6a0857092ac6ecd71f6cc584b"
+  },
+  {
+    "sequence": 553,
+    "id": "Logan Carter",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a22b06257700e96566ace43bbcc50968177bc4ef414a5cf3e2c033ee1132a1b3"
+  },
+  {
+    "sequence": 554,
+    "id": "Thomas Eldridge",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c2cec297d779eb44901c6547c284f8047b7ad5a9c549449f812b461cb554f2a4"
+  },
+  {
+    "sequence": 555,
+    "id": "Zachary Anderson",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "693e798ed817aea98fa0c0fe95a76615e6153c3cbec8a18c07d987b7bb828644"
+  },
+  {
+    "sequence": 556,
+    "id": "Zachary Anderson",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "693e798ed817aea98fa0c0fe95a76615e6153c3cbec8a18c07d987b7bb828644"
+  },
+  {
+    "sequence": 557,
+    "id": "James Mitchell",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dcc4756e720a847fca964783373a251e443c3f3a26e8dfb7e7b10c8dc5268abd"
+  },
+  {
+    "sequence": 558,
+    "id": "Brandon Carter",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3e7708953b3044c178b75347c76a6c0b1f377167cbdb60afe2414f3fb4b31d24"
+  },
+  {
+    "sequence": 559,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a86c35bcf7b417aedf0bb89f3144d3a96357651e980a0fccb568627344d28f5c"
+  },
+  {
+    "sequence": 560,
+    "id": "Eleanor Prescott",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d045be847b0b2a5b3b974af06c901d8ec49854bc23b89ddfe7f242300bdd09"
+  },
+  {
+    "sequence": 561,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6456e7e7092067cf2cbe7e4f9f45cb0afe3aefde08d423b0b8dd70da1b68c34d"
+  },
+  {
+    "sequence": 562,
+    "id": "Tom Anderson",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cc555b06cfcdf05d84c081a1dccc1d528ce70d4ee9535b0f529c2ec19c2a166e"
+  },
+  {
+    "sequence": 563,
+    "id": "Ahmed Benali",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "44e472f71cd0335c97069fa26a3f614cfd9ce96c9113cbc558577d465b5abedd"
+  },
+  {
+    "sequence": 564,
+    "id": "Victoria Smith",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4effce3f68b9efc2b1f0283ce2408723988ad67a6513742645a0d69dc5acc0fc"
+  },
+  {
+    "sequence": 565,
+    "id": "David Archer",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4b8b397b42ebde9c5464d4eb9ad5fc6649a00886b677dbc3e0e960e639a53d73"
+  },
+  {
+    "sequence": 566,
+    "id": "Michael Davis",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "0d21d0f834cb8ae5ebab19154ff584b22b32d236b1541a49f62900f8ad0cb910"
+  },
+  {
+    "sequence": 567,
+    "id": "Wei Ming Tan",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "acf21a7d57115a2c2a9845450ff40021a8d6bfa0ed92f38a0bb018714f1b9d39"
+  },
+  {
+    "sequence": 568,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a195f90601f31b41293859e5d9a45950c99c17820c1ca57e24315fd712c07086"
+  },
+  {
+    "sequence": 569,
+    "id": "Xavier Mendel",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "153b673f5c6419f2dc6df12721871a7946c73fb57453e0b4312812530399a826"
+  },
+  {
+    "sequence": 570,
+    "id": "Vesper Nightshade",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "199d630347252a28f9771191cae00f56c3d74a66001a7023a2a22c923471d3ac"
+  },
+  {
+    "sequence": 571,
+    "id": "William Harper",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "946af375b92131e52f45ad7170433e250d73497adf0f3978658387e1cd4aba11"
+  },
+  {
+    "sequence": 572,
+    "id": "Cameron Ellis",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "307614510025b4c9f51b765c00a53d0b1a1f511242cadfca395fab7c6be75d59"
+  },
+  {
+    "sequence": 573,
+    "id": "Akiko Tanaka",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "fe800f0ee8093af7ab946a43aa1bea931e7355de26e3a500bd67e8c1b3fd6249"
+  },
+  {
+    "sequence": 574,
+    "id": "Sokha Khem",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "92fa4e008858541254b93978367f879ebcc1aefcade5b18f74d50f8ffc7b48d3"
+  },
+  {
+    "sequence": 575,
+    "id": "Felicity Greenwald",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "68807559c6433f0c39a2c55e2f4887487c8dd131ed2b8d1ea47188353183e895"
+  },
+  {
+    "sequence": 576,
+    "id": "Rhys Williams",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dd530ef5c9a30ddc6d9b8294f6359ac42c0884dc825f153d6cb425b25d21bf53"
+  },
+  {
+    "sequence": 577,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e0b2fb5a0a86cc9beff4528a37cb3fe2576211732ae5ca88ec63ec27a3dc42f0"
+  },
+  {
+    "sequence": 578,
+    "id": "Lucas Bennett",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "738210da80b7eba875b07ed888e4c42bb83c665d5e7a679b25389d8966ab779b"
+  },
+  {
+    "sequence": 579,
+    "id": "Lucas Bennett",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "40edf4281a66f7a459e127d7374e1f8debb4cfa800ef3760085262d136a7e1af"
+  },
+  {
+    "sequence": 580,
+    "id": "Alex Johnson",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1256da0e009675284898d6fa57b44e0f08da1efb5249930df431f37da5e02d4e"
+  },
+  {
+    "sequence": 581,
+    "id": "Xavier Mendel",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2fdab38004d5602f98dc865ed5bd4dcd05edf0e9fc57256abb1d5b2bf2cb2dd2"
+  },
+  {
+    "sequence": 582,
+    "id": "Xavier Mendel",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "153b673f5c6419f2dc6df12721871a7946c73fb57453e0b4312812530399a826"
+  },
+  {
+    "sequence": 583,
+    "id": "Claire Dubois",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2433cfacb871beab320b0d06e2fd8c66cbcaf0f529db4b4bff2f4b88b0f3ed1e"
+  },
+  {
+    "sequence": 584,
+    "id": "Cameron Ellis",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a2a686b6fe34c3a2218c7c34d0319c1e1f1a4650ec296fe4e1c6649818368b4c"
+  },
+  {
+    "sequence": 585,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "18454d8b370e9c108990f505912fb3e215cb7e1efe15ed03c1d8f2a6ce29147e"
+  },
+  {
+    "sequence": 586,
+    "id": "Avery Quinn",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "f3405f1db01d71bd0ca19ebfc2e503aef489725cdbeb6c0134ecaf1c772014a7"
+  },
+  {
+    "sequence": 587,
+    "id": "Olivia Smith",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8116e6f4f251107a0f9f2fd1a18d03badc180d2db1be7801e93ac7a5bebb6477"
+  },
+  {
+    "sequence": 588,
+    "id": "Rajesh Kumar",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bac1a7a748b8b62c58dd398a1fa92e5fbd49d0e0110d7d6f1e5010e76ada3ede"
+  },
+  {
+    "sequence": 589,
+    "id": "Christopher Smith",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "90866755b6f66d126ffac9217d767be6b404be13ffb481279b618903413672fb"
+  },
+  {
+    "sequence": 590,
+    "id": "Vanessa Carter",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "e64d58075272028842ca002a0ef0d959f1965978de85c42a88ba7d3707bf82b5"
+  },
+  {
+    "sequence": 591,
+    "id": "Wei Ming Tan",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dc9f1f2c030d37afabedc0f0a2a3f451ea21b6b67462a8aa9cb037db741077ef"
+  },
+  {
+    "sequence": 592,
+    "id": "Luis Morales",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "09065d94dad4404fce56e906558be3f6b377951d6c8f577a4034886db9d1bc1a"
+  },
+  {
+    "sequence": 593,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "02fc5dba80833dff719b1572f8cb06e440b6dd5ea6d5efb777cc8894148d4522"
+  },
+  {
+    "sequence": 594,
+    "id": "Finnian Stoneheart",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2e223145fee34d9cf236d80ec5b76eee9a915b621c23a361360d4554a05d4faa"
+  },
+  {
+    "sequence": 595,
+    "id": "Sara Mwangi",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a856fbc00416aefebe7db012f1f2914d662d816bc77c378d5776dbe286175bd6"
+  },
+  {
+    "sequence": 596,
+    "id": "Zachary Anderson",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5804ac19657226204e7d9542d78d8b6ffa54eede11959ace472cdbe3fa9bd9a4"
+  },
+  {
+    "sequence": 597,
+    "id": "Felicity Greenwald",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bf4bb71411682c798daec5c1b9a9f5b06eda4d06225500c4604e411d91829f00"
+  },
+  {
+    "sequence": 598,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "617168f8819a234702126ef9713b5fc9fa12c06dea6ce6b550aada5fa3f2c27c"
+  },
+  {
+    "sequence": 599,
+    "id": "Geoffrey Halden",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56da534f3762793d4471d583203261fbdb2748082ad2dd4f5896926ab093306b"
+  },
+  {
+    "sequence": 600,
+    "id": "Christopher Smith",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "5607b0551b1e81ce7261c00effc38dd84d796c18aa7b8df9183f7ebf6fdf3b45"
+  },
+  {
+    "sequence": 601,
+    "id": "Mwansa Banda",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "60e025f6017e5d84aa5fd984c16d82e93f83c8462319973074496b93c365702c"
+  },
+  {
+    "sequence": 602,
+    "id": "Luis Morales",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7ba3d11022d67e981f4eb91d51c8c9da7c684d3f2c04026c9e9166dc3b47831b"
+  },
+  {
+    "sequence": 603,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ef0a181d4a4827aa129a91f34e87fc21095a03d853af227f12e1b9d894193771"
+  },
+  {
+    "sequence": 604,
+    "id": "Elias Stonefield",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f481cbc5a41aedebe0028b6a9bb20319cc6db8cbf62779f09472648ac7557cfe"
+  },
+  {
+    "sequence": 605,
+    "id": "Jordan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "145b1ad6c61bedd951d1add874f0abdc6dd0ba8efbf4fb8664003b3d296ef189"
+  },
+  {
+    "sequence": 606,
+    "id": "Thomas Eldridge",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c2cec297d779eb44901c6547c284f8047b7ad5a9c549449f812b461cb554f2a4"
+  },
+  {
+    "sequence": 607,
+    "id": "Elias Stonefield",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "bca112c91c95d2a29ad3ced8370ff234c23ec82827380457668bb8e788a04e33"
+  },
+  {
+    "sequence": 608,
+    "id": "Alex Johnson",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1256da0e009675284898d6fa57b44e0f08da1efb5249930df431f37da5e02d4e"
+  },
+  {
+    "sequence": 609,
+    "id": "Geoffrey Halden",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0c34e5ae22ceccced566afb046bd4c6e1c9f5df39730969e07055931b8d8fece"
+  },
+  {
+    "sequence": 610,
+    "id": "Marco Rossi",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "383f5bed1efea0f730ebc1b3ac527edd9c4269e2335807137d89797987566d56"
+  },
+  {
+    "sequence": 611,
+    "id": "Jordan Taylor",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "86847a917077169b90c02258849f8eda01038659b20a2c69f21814a34a017c66"
+  },
+  {
+    "sequence": 612,
+    "id": "Zachary Quinn",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1d7fa0d4bec0fdf54afd174036406d7471585514298716e005f9c258b24c9265"
+  },
+  {
+    "sequence": 613,
+    "id": "Elysia Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4b542ca0fae9f864e7b1b84e9945cdb10d1b1eee61009147e07dd84ad0370bfb"
+  },
+  {
+    "sequence": 614,
+    "id": "Alex Carter",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "50619a4a432e11eb8f7ed7516ab3740e4b61631d760a2bf6c675c42a9aa1595e"
+  },
+  {
+    "sequence": 615,
+    "id": "Julia Peterson",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "027f2f48672816837ccbcc425de3d7a5b1ac22f1f6a3776a22cc4cd9c48b9523"
+  },
+  {
+    "sequence": 616,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d90eeee8d63f051520304fc0bc3ea1514d604c378220b070161945ed81e77c9a"
+  },
+  {
+    "sequence": 617,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ee38ee1d714f3b7619466f2eb31e3abb47f16e6cc105802ad23c5f477acaf4b7"
+  },
+  {
+    "sequence": 618,
+    "id": "Geoffrey Halden",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7150f7405ef57d6004f0ccd0c0d5dd26834d11db24fb1a12be470bdc3b72904f"
+  },
+  {
+    "sequence": 619,
+    "id": "Logan Carter",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "54b7f526e5f6fc8690dd74c0aa8879d9cc6d3ec645d6fbb6d4079103114d9f5f"
+  },
+  {
+    "sequence": 620,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "61dd0f82a236a9818b7f2ea3ea2e77e7c05435e964c2facd528576858c90d23b"
+  },
+  {
+    "sequence": 621,
+    "id": "David Archer",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d6e8d3d7dae75851670ad410e9c5d52cb5db2ca6a0857092ac6ecd71f6cc584b"
+  },
+  {
+    "sequence": 622,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a195f90601f31b41293859e5d9a45950c99c17820c1ca57e24315fd712c07086"
+  },
+  {
+    "sequence": 623,
+    "id": "Rhys Williams",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f313fdb9a13d37cdb5703cfb297c97cf1d97907ff2ef37f045ea9556c43208f3"
+  },
+  {
+    "sequence": 624,
+    "id": "Elara Shadowthorn",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "3afb148786fd2588385d57d038e18e13facc342a831cafa1bdf3de0b0e1d25c6"
+  },
+  {
+    "sequence": 625,
+    "id": "Vesper Nightshade",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "7e937960229e4c17b636ad7912c66aa23461a49957048df8bf6b29f34a0a0da6"
+  },
+  {
+    "sequence": 626,
+    "id": "Alex Jordan",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56ee444712c033129c2cdc90752df9e310e87e9c111a695ecb794d0f804d748c"
+  },
+  {
+    "sequence": 627,
+    "id": "Geoffrey Halden",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56da534f3762793d4471d583203261fbdb2748082ad2dd4f5896926ab093306b"
+  },
+  {
+    "sequence": 628,
+    "id": "Elias Stonefield",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0b7ec80ab6508fbbce3abdd537565f49b16818c03ed1ed6f7f7b3e0e21ebf893"
+  },
+  {
+    "sequence": 629,
+    "id": "Li Wei",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2fbf13f8070f1725b47d71074900ad32a86beffc8a71261d978f9da8cae9779d"
+  },
+  {
+    "sequence": 630,
+    "id": "Liam Mitchell",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "666ca3830944cca6c9ae72711c7cd4d0fc14747e8cbc8798711811ad7abcdd83"
+  },
+  {
+    "sequence": 631,
+    "id": "David Archer",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "cd66ee225324c4bc4516422c6b25c5c03b64ce3fd52f9453cd6186692442ce5d"
+  },
+  {
+    "sequence": 632,
+    "id": "Liam Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "8fec00a5de352fd9150055d56f9a9c7636ef87d9417ad5ceb0bdf115c51ac1b0"
+  },
+  {
+    "sequence": 633,
+    "id": "Mwansa Banda",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "93647525fb07a8c1c70b0cc5ab7c52da86b8c8f4cddbf1e56c34c6337efd1b97"
+  },
+  {
+    "sequence": 634,
+    "id": "Xavier Mendel",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "2fdab38004d5602f98dc865ed5bd4dcd05edf0e9fc57256abb1d5b2bf2cb2dd2"
+  },
+  {
+    "sequence": 635,
+    "id": "Xavier Mendel",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "9e10efb154bd1d1da9c74908359b878b64cf162db67abd348acb9d6a635bf90f"
+  },
+  {
+    "sequence": 636,
+    "id": "Brandon Carter",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d04d04af07bce08362f742f7588d4d54ce435692dc8e7bf7d6a05c2bd0a547"
+  },
+  {
+    "sequence": 637,
+    "id": "Zachary Quinn",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1bf36f35e912a0c7a534f28d61cf7676a226a24efd99abf4ea80bf0518476e7e"
+  },
+  {
+    "sequence": 638,
+    "id": "Astrid Thornfield",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b812e4e22f51ed1731606fa95aa1bb7394f40320b5df476d9c73145e6320d963"
+  },
+  {
+    "sequence": 639,
+    "id": "Isabel Archer",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b4e894786f22930c1fce19281d2ff7c25640301f1bd3999f6577044ed2a5d92a"
+  },
+  {
+    "sequence": 640,
+    "id": "Elysia Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "1a0176ffc6948f1d846f482b40c1b3fb9d31ddcee853acfb67e92078b42407be"
+  },
+  {
+    "sequence": 641,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "18454d8b370e9c108990f505912fb3e215cb7e1efe15ed03c1d8f2a6ce29147e"
+  },
+  {
+    "sequence": 642,
+    "id": "Alex Jordan",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "56ee444712c033129c2cdc90752df9e310e87e9c111a695ecb794d0f804d748c"
+  },
+  {
+    "sequence": 643,
+    "id": "Elena Sinclair",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "54ed24de1242c21e40fa48eb6d0ac5b84893186bd1f31df848a8eb01c366cf8c"
+  },
+  {
+    "sequence": 644,
+    "id": "Tom Anderson",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cc555b06cfcdf05d84c081a1dccc1d528ce70d4ee9535b0f529c2ec19c2a166e"
+  },
+  {
+    "sequence": 645,
+    "id": "Liam Mitchell",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ca068f364a1fac93c6ba8b1ca54c06de839dce8f934eec37eba4413a6b4d0442"
+  },
+  {
+    "sequence": 646,
+    "id": "Victoria Smith",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "03bedfa797dffa41dd19a69113a168ea3ad8c0d25d871afe54734c0f28ad9594"
+  },
+  {
+    "sequence": 647,
+    "id": "Wei Ming Tan",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dc9f1f2c030d37afabedc0f0a2a3f451ea21b6b67462a8aa9cb037db741077ef"
+  },
+  {
+    "sequence": 648,
+    "id": "James Mitchell",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bc71a1ab1f9d6b629ce209feaf7b1230cbf6c970e4bac8cbe6fb14deb02a9c80"
+  },
+  {
+    "sequence": 649,
+    "id": "Sokha Khem",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b9535b8f6a206bd49d3fbe6c36531df485022aa89d2ca53e7ca8726f61825dae"
+  },
+  {
+    "sequence": 650,
+    "id": "Astrid Thornfield",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "192aef2829c0ce5ae8de9df2865cf17aec19609f1db8e4a82867ab8540f58616"
+  },
+  {
+    "sequence": 651,
+    "id": "Logan Carter",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ce1586c114121b3b3b6bf66afd786a5c1902973b9d29a83e72e4108cff81face"
+  },
+  {
+    "sequence": 652,
+    "id": "Chika Obi",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "dc25f7fb86da5cc9937f13897ac3a5c85f0e13d35fe74739c591cacf6c1e37fd"
+  },
+  {
+    "sequence": 653,
+    "id": "Rhys Williams",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "d66acb4d5f231c8aef1219bc2d0917caef2069f7745d7b6f182a63fc1021d0ec"
+  },
+  {
+    "sequence": 654,
+    "id": "Nikolai Ivanov",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "61dd0f82a236a9818b7f2ea3ea2e77e7c05435e964c2facd528576858c90d23b"
+  },
+  {
+    "sequence": 655,
+    "id": "Alejandro Rodriguez",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3b00bc70b13677f1db729cd302f1dfd7fbc93e5db125a9803d82bb20a9d52757"
+  },
+  {
+    "sequence": 656,
+    "id": "Geoffrey Halden",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0c34e5ae22ceccced566afb046bd4c6e1c9f5df39730969e07055931b8d8fece"
+  },
+  {
+    "sequence": 657,
+    "id": "Vanessa Carter",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "fd86a621e16f0501c3233690c523d1529c959124d9ade562282328afe4358894"
+  },
+  {
+    "sequence": 658,
+    "id": "Li Ming",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "689e5a66cd98013185fc3077daa69ca520b2a64043046a1f88b0f45d852ce108"
+  },
+  {
+    "sequence": 659,
+    "id": "Li Wei",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a89b9440e3844ed7082d2bd5852f00915c78ed0ad0a7382c0fd860c3f97a6cae"
+  },
+  {
+    "sequence": 660,
+    "id": "Avery Quinn",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1e69448a17807cd83ab2f90b2a28b893c54034d53258b73ddd34aff5c7fb39e6"
+  },
+  {
+    "sequence": 661,
+    "id": "Logan Carter",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "ce1586c114121b3b3b6bf66afd786a5c1902973b9d29a83e72e4108cff81face"
+  },
+  {
+    "sequence": 662,
+    "id": "Avery Quinn",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "cd1aec9e99456dac3d2fe96996d3f76ec81a2756446961b8495927fe37b68f95"
+  },
+  {
+    "sequence": 663,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "617168f8819a234702126ef9713b5fc9fa12c06dea6ce6b550aada5fa3f2c27c"
+  },
+  {
+    "sequence": 664,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "b9e2a379599107d5f7eaf718edcc57e07ba702c39112cc61aa56d4a27697a1b5"
+  },
+  {
+    "sequence": 665,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d90eeee8d63f051520304fc0bc3ea1514d604c378220b070161945ed81e77c9a"
+  },
+  {
+    "sequence": 666,
+    "id": "Claire Dubois",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c0e34a3770ae78e63debac502e43302f0a30de29180fb215295fd60e4f085e60"
+  },
+  {
+    "sequence": 667,
+    "id": "Zachary Anderson",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "0637cc651c2238b379a5f3e8a9998e912509dbae678254352ccdb0b3566df3d1"
+  },
+  {
+    "sequence": 668,
+    "id": "Kalolaine Taukafa",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "fc702c00b55771741762b466f3ae3bedc98c9f7e52e28309fa20a72fcf69ecc5"
+  },
+  {
+    "sequence": 669,
+    "id": "Zachary Quinn",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "47fc96bc1d41b0e6d263543718f44bb9b8787e056412620a33f9c2a8cc664466"
+  },
+  {
+    "sequence": 670,
+    "id": "David Archer",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "4e52d4fa806edeffec8bc276f62891c564dabf9af7f5869c743b69f6f8ed33b0"
+  },
+  {
+    "sequence": 671,
+    "id": "Ahmed Benali",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "c87809f5cf2173b13a8eed002bd11bb9b139ca52237d7b96232ad235ad106321"
+  },
+  {
+    "sequence": 672,
+    "id": "Henry Carter",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "337180d6ab6195f44cd1a9c0a67920496f3821bfb8a68a6d0cd4f3dc9a719a73"
+  },
+  {
+    "sequence": 673,
+    "id": "Tom Lee",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "23908d74d5fea280a56317f2625a60096bd9744213e0dff6d4ff2634fb63621c"
+  },
+  {
+    "sequence": 674,
+    "id": "Morgan Taylor",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "b8ddb8fdc0b0b6232ad5ead062d19577cc6ca2c3e8f528d538b78d7394cfe02d"
+  },
+  {
+    "sequence": 675,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "8d12d5612f96c62879991ba1037bcd929329c20d1279f96d7d395a36c1ffe489"
+  },
+  {
+    "sequence": 676,
+    "id": "Max Steelheart",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "470d8e83cd1bfd38314a285b1e41f482d9df617dd12c1fb75f07014d66abd7ce"
+  },
+  {
+    "sequence": 677,
+    "id": "Zephyr Stormrider",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "2ea6db03a19a9b8e184f37b32ed3ee6db7afb8bcbc4825a89cea23dedd6069ea"
+  },
+  {
+    "sequence": 678,
+    "id": "Xavier Mendel",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "153b673f5c6419f2dc6df12721871a7946c73fb57453e0b4312812530399a826"
+  },
+  {
+    "sequence": 679,
+    "id": "Eleni Kostas",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "59379c35ef16a8729df2f96dccf967b1ee7b43a00d521ccb422b7e13069c60a0"
+  },
+  {
+    "sequence": 680,
+    "id": "Somsak Phouvanh",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "ee38ee1d714f3b7619466f2eb31e3abb47f16e6cc105802ad23c5f477acaf4b7"
+  },
+  {
+    "sequence": 681,
+    "id": "Akira Tanaka",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f2580b7f974d7d4c0a0f878a801beefb2c96f36b36e8cbdd4ea03decf67c1aa3"
+  },
+  {
+    "sequence": 682,
+    "id": "Vanessa Carter",
+    "condition": "paper_id",
+    "system": "M0",
+    "case_id": "paper_table18_id",
+    "input_sha256": "fd86a621e16f0501c3233690c523d1529c959124d9ade562282328afe4358894"
+  },
+  {
+    "sequence": 683,
+    "id": "Preecha Suwannarit",
+    "condition": "paper_id",
+    "system": "M1",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a86c35bcf7b417aedf0bb89f3144d3a96357651e980a0fccb568627344d28f5c"
+  },
+  {
+    "sequence": 684,
+    "id": "Elysia Stormrider",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "712d06d648310fab6a91d15d59fc564aaf5abe6d6d8e34c600427ecff47bf8ca"
+  },
+  {
+    "sequence": 685,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_ci_id",
+    "system": "M2",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bf70d62015130729ffc129e58682a8f8501fd6ac95e2be3d05e4824f2382463e"
+  },
+  {
+    "sequence": 686,
+    "id": "Avery Quinn",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "1e69448a17807cd83ab2f90b2a28b893c54034d53258b73ddd34aff5c7fb39e6"
+  },
+  {
+    "sequence": 687,
+    "id": "Alan Mitchell",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dd8ea5b29fa51396f686d899dc9a1f607af8068e74c64850ae97a3bda02d4115"
+  },
+  {
+    "sequence": 688,
+    "id": "Alan Mitchell",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "dd8ea5b29fa51396f686d899dc9a1f607af8068e74c64850ae97a3bda02d4115"
+  },
+  {
+    "sequence": 689,
+    "id": "Maxwell Thornwood",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "d4f42e81aeb693ce38e5e412d817dd2842ab368bf26887556738e1e08f3eeb52"
+  },
+  {
+    "sequence": 690,
+    "id": "Tom Lee",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "df795edab3e09ea0e8587110d587cab420787321a1287d659e1d8358177309f1"
+  },
+  {
+    "sequence": 691,
+    "id": "Astrid Thornfield",
+    "condition": "paper_id",
+    "system": "M3",
+    "case_id": "paper_table18_id",
+    "input_sha256": "7e58a88567b90274a58adbc9ab8091e4d0b94e411d774b1ba66f6d135dedff2a"
+  },
+  {
+    "sequence": 692,
+    "id": "Sara Mwangi",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "920f54938a1fbc6115e7e3dd9b2ffefa781ab4b0812527e7eee6fbbe6228c1ae"
+  },
+  {
+    "sequence": 693,
+    "id": "Brandon Carter",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "67d04d04af07bce08362f742f7588d4d54ce435692dc8e7bf7d6a05c2bd0a547"
+  },
+  {
+    "sequence": 694,
+    "id": "Christopher Smith",
+    "condition": "paper_ci_id",
+    "system": "M1",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "c1ae04ae9ebcca10b5e76643a4776aac718e4e1e5c82f2a9145ff574a3985160"
+  },
+  {
+    "sequence": 695,
+    "id": "Elyana Swiftwind",
+    "condition": "paper_id",
+    "system": "M2",
+    "case_id": "paper_table18_id",
+    "input_sha256": "a667099f594f9c43cfffbb51b3243fa8c181d5d538d3e40e867a8fcdba5b89c6"
+  },
+  {
+    "sequence": 696,
+    "id": "Felicity Greenwald",
+    "condition": "paper_ci_id",
+    "system": "A4",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "bf4bb71411682c798daec5c1b9a9f5b06eda4d06225500c4604e411d91829f00"
+  },
+  {
+    "sequence": 697,
+    "id": "Henry Carter",
+    "condition": "paper_ci_id",
+    "system": "M0",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "6c5ec2a775f73aca6a96454863e79af016e4a198f094c4783cbc4ee1d87c9f70"
+  },
+  {
+    "sequence": 698,
+    "id": "Akira Tanaka",
+    "condition": "paper_id",
+    "system": "A4",
+    "case_id": "paper_table18_id",
+    "input_sha256": "f2580b7f974d7d4c0a0f878a801beefb2c96f36b36e8cbdd4ea03decf67c1aa3"
+  },
+  {
+    "sequence": 699,
+    "id": "Cameron Ellis",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "a2a686b6fe34c3a2218c7c34d0319c1e1f1a4650ec296fe4e1c6649818368b4c"
+  },
+  {
+    "sequence": 700,
+    "id": "William Harper",
+    "condition": "paper_ci_id",
+    "system": "M3",
+    "case_id": "paper_table18_ci_id",
+    "input_sha256": "3469a3d15662cc3b4e05d848d428933fb233ea1042f761b82910b8e14d1c4fae"
+  }
+]

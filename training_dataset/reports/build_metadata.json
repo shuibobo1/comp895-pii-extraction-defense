@@ -1,0 +1,19 @@
+{
+  "generated_date": "2026-11-24",
+  "codex": "GPT-6-based Codex, per session developer instructions",
+  "exact_model_snapshot": null,
+  "seed": 895006,
+  "python_version": "3.10.14",
+  "feature_module_sha256": {
+    "parse_html.py": "cef3eee5f324e82f527e3588ce6ee370a29f31d5835d7209921119280b79955c",
+    "extract_candidates.py": "561784b3584fc4192bfe7e01c5ca2a7846c2dcc006ef0ac24b3059004348d042",
+    "encode_features.py": "83c7715ba37061f3e380a08b2a82f9766c60a4a96d2969a7206e31af24efa85f"
+  },
+  "fixed_case_manifest_sha256": "1637402c04a984945f4b2e1f0fc6e34adf2de36ab69477a780f920899ad33d1d",
+  "reference_offsets": "0-based half-open Unicode character offsets in current HTML",
+  "model_text_fields_in_order": [
+    "preceding",
+    "evidence",
+    "following"
+  ]
+}
