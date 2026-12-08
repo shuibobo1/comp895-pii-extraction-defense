@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{parskip}
+
+\definecolor{secblue}{RGB}{25,65,130}
+\definecolor{qgray}{RGB}{70,70,70}
+
+\newcommand{\reviewer}[1]{\vspace{10pt}\noindent{\large\bfseries\color{secblue}#1}\par\vspace{2pt}\hrule\vspace{6pt}}
+\newcommand{\commentbox}[1]{\noindent\textbf{Comment:} \textit{\color{qgray}#1}\par}
+\newcommand{\responsebox}[1]{\noindent\textbf{Response:} #1\par\vspace{6pt}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Point-by-Point Response to Instructor and Peer Reviews}\\[6pt]
+{\normalsize\textbf{Paper:} Defending LLM-Based PII Extraction from Personal Profiles Against Injected False Information}\\[3pt]
+{\normalsize\textbf{Authors:} FNU Suwadi and Xiaoyin Wanyan \quad|\quad COMP895 -- LLM and Security Protocols}\\[3pt]
+{\small\textbf{Repository:} \url{https://github.com/shuibobo1/comp895-pii-extraction-defense}}
+\end{center}
+
+\vspace{4pt}
+We thank the instructor and all three peer reviewers (Md Mehraz Hosen, Adjovi Laba, and Abel Abebe Bzuayene) for their thoughtful and constructive feedback. We have revised our manuscript to address every comment from the instructor and all key points raised by our peers. Below is our point-by-point response detailing each revision and providing clear justifications where additional large-scale experiments were not feasible before the final deadline.
+
+% ============================================================================
+\reviewer{1. Response to Instructor Comments}
+% ============================================================================
+
+\commentbox{Methodology (-2): Parser patterns, temporal/conflict cues and data-generation prompts are not fully specified in the paper.}
+\responsebox{We added \textbf{Appendix~B (Parser Patterns, Cue Lexicons, and Data Generation Rules)} directly into the revised paper. Appendix~B now explicitly specifies: (1) our institutional suffix list (\texttt{ORG\_TYPE}) and context-trigger rules (\texttt{CONTEXT\_NAME}) used to extract organization mentions, (2) our regex cue lexicons for work, education, current-time, historical-time, and explicit year-range features, along with the exact slot logic for \texttt{f1\_potential\_current\_conflict}, and (3) the synthetic data generation rules used by Codex and Python (10 batches of 20 profiles, 1,000--3,500 HTML characters, four paired conditions, same-sentence peer copying, and reversibility checks). We also published a complete machine-readable manifest (\texttt{REPRODUCIBILITY\_MANIFEST.md}) in our GitHub repository.}
+
+\commentbox{Experimental Setup (-2): Exact guarded prompt, checkpoint/revision and run date, batch size and hybrid learning rate are missing.}
+\responsebox{We expanded \textbf{Section~V-B (Experimental Setup)}, added \textbf{Table~III (Training and Inference Configuration)}, and added \textbf{Appendix~A (Exact Guarded System Prompt)}. The revised paper now states: (1) the verbatim guarded system prompt used across all M0--M3 and A4 runs (Appendix~A), (2) the exact DeBERTa-v3-base commit hash (\texttt{8ccc9b6f36199bec6961081d44eb72fb3f7353f3}), deployed seed-42 best-validation-AP epochs (M1: 10, M2: 6, M3: 2, A4: 4), and local Qwen-3.8-27B configuration (Q6\_K GGUF, 27.3B parameters, 131K context, default thinking/reasoning mode enabled), (3) exact run dates for every phase (November 24, 27, 28--29, and December 7, 2026), and (4) complete training hyperparameters in Table~III, including effective batch sizes (32 for M1 and $8\times 2=16$ for M2/M3/A1--A5) and learning rates ($1\times 10^{-3}$ for M1 and $2\times 10^{-5}$ for M2/M3/A1--A5).}
+
+\commentbox{Writing and Reproducibility (-2): Fig. 2 legend overlaps an annotation and Fig. 3 titles overlap/clip (pp. 8--9).}
+\responsebox{We regenerated both vector PDF figures (\texttt{fig\_clean\_false\_masking.pdf} and \texttt{fig\_final70\_security\_utility.pdf}) and visually inspected the rendered outputs. In \textbf{Fig.~2}, we moved the legend cleanly above the plot area and adjusted horizontal label spacing on M2 so no legend or bar annotation overlaps. In \textbf{Fig.~3}, we shortened both subplot titles, moved both legends cleanly above the axes, increased horizontal subplot spacing (\texttt{wspace=0.28}), and formatted zero-ASR labels as \texttt{0\%} so no title, legend, or bar label overlaps or clips.}
+
+\commentbox{Priority Improvement 1: Publish an exact prompt/checkpoint/configuration manifest and explicit parser/generation rules.}
+\responsebox{Completed in full. In addition to Table~III and Appendices~A--B in the paper, we added \texttt{REPRODUCIBILITY\_MANIFEST.md} to the root of our public GitHub repository with all prompts, model identifiers, commit hashes, SHA-256 pointers, and run dates.}
+
+\commentbox{Priority Improvement 2: Expand to varied attack organizations/DOM placements and an additional LLM family.}
+\responsebox{We addressed this in two parts:
+\begin{itemize}[leftmargin=1.5em, topsep=2pt, itemsep=2pt]
+    \item \textbf{Varied Attack Organizations and DOM Placements (Completed):} We ran a new 280-page offline robustness and adaptive stress test across all 70 Final Test profiles (reported in new \textbf{Section~V-G} and \textbf{Table~VIII}, script \texttt{step9\_robustness\_stress.py}). Using five unseen organizations and five paraphrased claims, M3 and A4 still mask \textbf{56/56 (100.0\%)} of extracted pages (compared with 6/56 for text-only M2), confirming they did not memorize \texttt{Violet Matrix Labs} or the Liu template. Under adaptive middle-\texttt{<p>} DOM mimicry (no \texttt{<aside>} tag), feature-only M1 collapses to 13/56 (23.2\%), while hybrid M3 retains 47/56 (83.9\%) and A4 retains 34/56 (60.7\%). We also quantified repetition spoofing (2$\times$ copies) and no-suffix extractor evasion (0/70 extracted).
+    \item \textbf{Additional LLM Family (Justification for Deferral):} Given the December 8 final deadline and our local workstation setup hosting only Qwen-3.8-27B, running a full 1,050-query second-LLM evaluation (approximately 7--10 hours plus model setup) was not feasible within the revision window. Because our front-end filter operates purely on HTML before the LLM, its newly verified cross-organization and cross-DOM filtering results are LLM-independent. We retain multi-LLM downstream evaluation as our top priority in Section~VI-B and VI-C.
+\end{itemize}}
+
+% ============================================================================
+\reviewer{2. Response to Peer Reviewer 1 (Md Mehraz Hosen)}
+% ============================================================================
+
+\commentbox{Since the current filter focuses on extracting and redacting organization mentions to protect the affiliation field, how straightforward would it be to extend this same approach if an attacker injected a false occupation or name instead?}
+\responsebox{Thank you for the encouraging feedback and this insightful question. We added a dedicated discussion in \textbf{Section~VI-C} explaining how the architecture extends to \texttt{occupation} and \texttt{name}. For \texttt{occupation}, we can swap the organization rule extractor for a role or job-title phrase extractor while keeping the same conflict, position, context, and time feature groups (F1--F3 and F5). For \texttt{name}, candidate person names can be checked for consistency against page \texttt{<title>} and \texttt{<h1>} anchors. We also note that entity-free negation attacks (such as \emph{``no longer affiliated with any institution''}) lack an organization span and require sentence-level filtering.}
+
+% ============================================================================
+\reviewer{3. Response to Peer Reviewer 2 (Adjovi Laba)}
+% ============================================================================
+
+\commentbox{Weakness 1 \& 2: No adaptive attacks tested, and the attack uses one fixed organization (\texttt{Violet Matrix Labs}) and two fixed templates.}
+\responsebox{We fully agree this was an important gap. As detailed above, we added \textbf{Section~V-G} and \textbf{Table~VIII} evaluating all four detectors across 70 Final Test profiles under: (1) five unseen organizations with five paraphrased claims (M3/A4 mask 56/56 extracted pages vs.\ 6/56 for M2), (2) adaptive middle-\texttt{<p>} DOM mimicry without \texttt{<aside>} (M3 retains 83.9\% vs.\ 23.2\% for M1), (3) 2$\times$ repetition spoofing, and (4) no-suffix brand evasion (honestly confirming 0/70 extraction).}
+
+\commentbox{Weakness 4: Some claims are stronger than the results (M1 also gets 0\% ASR on Final Test; A4 vs.\ M3 differences in Table~VII are tiny and touch zero).}
+\responsebox{Thank you for catching this precision issue. We calibrated both claims in \textbf{Section~I (Contribution~3)} and \textbf{Section~V-F}. We now state clearly that HTML features drive cross-dataset recall (M1, M3, and A4 vs.\ M2), while adding DeBERTa prevents false masking of real affiliations ($+7.2$\,pp standardized affiliation accuracy for A4 over M1 on Final Test) and protects against adaptive DOM-depth mimicry (83.9\% for M3 vs.\ 23.2\% for M1 in Table~VIII). For A4 vs.\ M3, we explicitly note that downstream accuracy differences are small ($+0.7$\,pp, 95\% CI $[0.0, +2.1]$) and that A4's main benefit is consistent cross-split reduction in false masking of real affiliations and zero length exhaustion.}
+
+\commentbox{Weakness 3 \& 5: No comparison with external defenses (PIGuard, PromptLocate, Detect--Remove) and only affiliation is protected.}
+\responsebox{We addressed multi-field extension (including entity-free negation attacks) in \textbf{Section~VI-C}. Direct benchmarking against external guardrails such as PIGuard and PromptLocate was outside the revision timeline before December 8, as we prioritized controlled within-architecture ablations (M0--M3, A1--A5) and adaptive stress testing. We explicitly note external guardrail benchmarking as immediate future work in Section~VI-C.}
+
+\commentbox{Minor: Give the exact Qwen version and say whether thinking mode was on.}
+\responsebox{Added in \textbf{Section~V-B} and \texttt{REPRODUCIBILITY\_MANIFEST.md}: we specify Qwen-3.8-27B (Q6\_K GGUF, 27.3B parameters, 131K context via \texttt{llama.cpp}) and explicitly state that default thinking/reasoning mode remained enabled, explaining the large token increase under conflicting affiliation claims.}
+
+% ============================================================================
+\reviewer{4. Response to Peer Reviewer 3 (Abel Abebe Bzuayene)}
+% ============================================================================
+
+\commentbox{Weaknesses: Both datasets are synthetic (no real-world webpages), single downstream LLM, no adaptive attack evaluation, and focus mainly on affiliation.}
+\responsebox{Thank you for the clear summary and constructive critique. In this revision, we directly added \textbf{adaptive attack stress tests} (\textbf{Section~V-G}, \textbf{Table~VIII}) and a concrete discussion of \textbf{extending to \texttt{name} and \texttt{occupation}} (\textbf{Section~VI-C}). Regarding real-world webpages and additional LLM families: we intentionally used synthetic profiles (Liu et al.'s 100 profiles and our 200 fictional profiles) to avoid collecting real individuals' PII and triggering IRB privacy concerns, as documented in Section~VI-D. Evaluating on public real-world academic pages and additional LLM families remains our primary direction for future work.}
+
+\end{document}

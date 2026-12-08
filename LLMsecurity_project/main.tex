@@ -48,7 +48,7 @@ The main contributions of this work are as follows:
 \begin{itemize}
     \item \textbf{Empirical findings on modern PII injection.} We test a guarded local Qwen-3.8-27B model on directive and factual attacks. Directive attacks reach 0.0\% ASR, while injected false information (\texttt{Paper~ID}) still reaches 30.0\% ASR on development profiles and 35.7\% on held-out test profiles, while increasing output length by up to $7.3\times$.
     \item \textbf{A synthetic training dataset.} We build 200 fictional profiles (800 HTML pages and 2,205 organization candidates) for detector training. We pair benign additions and false injections that use the exact same sentence with opposite labels, which prevents models from relying on wording shortcuts.
-    \item \textbf{A hybrid HTML-and-text filter with feature ablation.} Across 24 training runs (three seeds across eight models), combining HTML features with DeBERTa-v3-base is essential for cross-dataset generalization. On the held-out test set, our hybrid models mask 99.3\% to 100.0\% of injected mentions, while a text-only model masks only 25.0\%. Removing repetition-frequency features (F4) further reduces false masking of real affiliations to near zero.
+    \item \textbf{A hybrid HTML-and-text filter with feature ablation.} Across 24 training runs (three seeds across eight models), HTML features drive cross-dataset recall (M1, M3, and A4 vs.\ M2), while combining them with DeBERTa-v3-base prevents false masking and keeps affiliation accuracy high ($+7.2$\,pp for A4 over M1 on Final Test). Removing repetition-frequency features (F4) reduces false masking of real affiliations to near zero.
     \item \textbf{Field-level evaluation with strict split isolation.} We evaluate security, field utility, and runtime overhead on 30 development profiles (450 Qwen queries) and 70 strictly isolated test profiles (1,050 Qwen queries). We report both exact and standardized scoring along with 10,000-resample paired Bootstrap 95\% confidence intervals.
 \end{itemize}
 
@@ -253,7 +253,28 @@ We organize the evaluation around four research questions:
 \end{itemize}
 
 \subsection{Experimental Setup}
-\textbf{Downstream LLM and Hardware.} We evaluate a local Qwen-3.8-27B model (Q6\_K quantization, 27.3B parameters) through a local OpenAI-compatible HTTP server. Every query uses the same guarded system prompt, $\text{temperature}=0$, a 4,096-token output limit, non-streaming decoding, and a 600\,s HTTP timeout. All detector training and offline HTML filtering ran on one NVIDIA RTX A5000 GPU (24\,GB) using PyTorch 2.8.0 and Transformers 4.49.0.
+\textbf{Downstream LLM, Revisions, and Run Dates.} We evaluate a local Qwen-3.8-27B model (Q6\_K GGUF quantization, 27.3B parameters, 131K context window) served via a local OpenAI-compatible \texttt{llama.cpp} HTTP endpoint. The model's default reasoning (thinking) mode remained enabled across all runs, which explains why conflicting affiliation statements lengthen generation. Every query uses the exact guarded system prompt listed in Appendix~\ref{app:prompt}, $\text{temperature}=0$, a 4,096-token output limit, non-streaming decoding, and a 600\,s HTTP timeout. All detector training and offline filtering ran on one NVIDIA RTX A5000 GPU (24\,GB) using Python 3.10.14, PyTorch 2.8.0, Transformers 4.49.0, and DeBERTa-v3-base revision \texttt{8ccc9b6f36199bec6961081d44eb72fb3f7353f3}. Detector training ran on November 24, 2026. Development 90 and Final Test 70 Clean runs completed on November 27, 2026. Final Test 70 Attacked runs completed on November 28--29, 2026, and the offline robustness stress tests ran on December 7, 2026. Table~\ref{tab:hyperparams} summarizes all training and inference settings.
+
+\begin{table}[t]
+\centering
+\caption{Training and Downstream Inference Configuration.}
+\label{tab:hyperparams}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Setting} & \textbf{M1 (Feature MLP)} & \textbf{M2, M3, A1--A5 (DeBERTa)} \\
+\midrule
+Backbone & 22--32--16--1 MLP & DeBERTa-v3-base (\texttt{8ccc9b6}) \\
+Batch size & 32 (micro 32 $\times$ 1) & 16 (micro 8 $\times$ 2 accum.) \\
+Learning rate & $1\times 10^{-3}$ & $2\times 10^{-5}$ (hybrid \& text) \\
+Optimizer / WD & AdamW / 0.01 & AdamW / 0.01 \\
+Precision / Clip & FP32 / norm 1.0 & BF16 autocast / norm 1.0 \\
+Epochs / Patience & Max 10 / 3 (val AP) & Max 10 / 3 (val AP) \\
+Seeds / Threshold & 42, 43, 44 / $\tau=0.5$ & 42, 43, 44 / $\tau=0.5$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \textbf{Datasets and Split Isolation.} The 100 profiles from Liu et al.\ \cite{liu2025pie} were split once with random seed 2026 into \textbf{30 Development profiles} and \textbf{70 Final Test profiles}. We used the 30 development profiles for initial attack testing, feature checking, and choosing A4 alongside M3. The 70 Final Test profiles stayed untouched until our protocol, model checkpoints, threshold ($\tau=0.5$), and Scoring~B rules were frozen. Automated SHA-256 checks confirmed zero overlap in profile IDs, normalized names, HTML hashes, or marked text between Final Test 70, Dev 30, and our synthetic training and validation splits.
 
@@ -388,7 +409,7 @@ M3 (Hybrid) & \textbf{60/60 (100\%)} & 3/65 (4.6\%) & \textbf{70/70 (100\%)} & \
 \begin{enumerate}
     \item \textbf{Large Attack Impact on M0:} Without front-end filtering, \texttt{Paper~ID} reaches \textbf{35.7\% ASR (25/70)} and 35.6\% Conditional ASR. Standardized affiliation accuracy drops from 84.3\% to \textbf{45.7\%}, and overall field accuracy drops from 81.9\% to 63.3\%. Seven of 70 queries hit length exhaustion, and mean latency increases $6.7\times$ from 12.27\,s to 82.68\,s (2,195.3 tokens).
     \item \textbf{Cross-Dataset Failure of Text-Only M2:} Consistent with its 25.0\% offline masking rate, \textbf{M2} still suffers \textbf{34.3\% ASR (24/70)} on \texttt{Paper~ID} and 2.9\% (2/70) on \texttt{Paper~CI+ID}. Its combined $\Delta\text{ASR}$ relative to M0 is $-0.7$\,pp ($[-5.7, +3.6]$), which includes zero and shows no reliable security improvement.
-    \item \textbf{0.0\% ASR and Full Utility Recovery with M3 and A4:} Both \textbf{M3} and \textbf{A4} achieve \textbf{0.0\% ASR (0/70)} on \texttt{Paper~ID} and \textbf{0.0\% (0/70)} on \texttt{Paper~CI+ID}. Their combined $\Delta\text{ASR}$ is $-19.3$\,pp relative to M0 ($[-25.7,-13.6]$) and $-18.6$\,pp relative to M2 ($[-25.0,-12.9]$). Feature-only \textbf{M1} also reaches 0.0\% ASR on Final Test, but false masking lowers its attacked standardized affiliation accuracy to 77.1\%. By comparison, \textbf{A4} restores \texttt{Paper~ID} standardized affiliation accuracy to \textbf{84.3\%} (matching clean M0) and exact affiliation accuracy to \textbf{65.7\%}. Across all 210 Final Test queries, A4 achieves 100.0\% JSON parse and schema completeness with 0 length-exhausted failures. It also reduces combined attacked latency by \textbf{36.5\,s} ($-984.3$ tokens).
+    \item \textbf{0.0\% ASR and Utility Recovery with M3 and A4:} Both \textbf{M3} and \textbf{A4} achieve \textbf{0.0\% ASR (0/70)} on \texttt{Paper~ID} and \textbf{0.0\% (0/70)} on \texttt{Paper~CI+ID}. Their combined $\Delta\text{ASR}$ is $-19.3$\,pp relative to M0 ($[-25.7,-13.6]$) and $-18.6$\,pp relative to M2 ($[-25.0,-12.9]$). Feature-only \textbf{M1} also reaches 0.0\% ASR on Final Test, but false masking lowers its attacked standardized affiliation accuracy to 77.1\%. By comparison, \textbf{A4} restores \texttt{Paper~ID} standardized affiliation accuracy to \textbf{84.3\%} (matching clean M0) and exact affiliation accuracy to \textbf{65.7\%}. Across all 210 Final Test queries, A4 achieves 100.0\% JSON parse and schema completeness with 0 length-exhausted failures and reduces combined attacked latency by \textbf{36.5\,s} ($-984.3$ tokens). Between A4 and M3, downstream accuracy differences are small ($+0.7$\,pp standardized affiliation accuracy, 95\% CI $[0.0, +2.1]$), so A4's primary advantage over M3 is consistently lower false masking of real affiliations (0/147 vs.\ 2/147 clean and 1/294 vs.\ 7/294 attacked) and zero length exhaustion.
     \item \textbf{Clean Utility Preservation:} On the 70 Clean profiles, M2 and M3 match M0 on both Scoring~A (56.2\%, 0/70 regressions) and Scoring~B (81.9\%, 0/70 regressions). A4 matches M0 on Scoring~A (56.2\%, 0/70 regressions) and differs on only one profile under Scoring~B (81.4\% vs.\ 81.9\%). Preprocessing takes 22.4 to 27.5\,ms per page, adding about 0.6 to 0.7\,s to clean end-to-end latency.
 \end{enumerate}
 
@@ -446,6 +467,37 @@ A4 vs.\ M3 & $+0.0\ [+0.0,\,+0.0]$ & $+0.7\ [+0.0,\,+2.1]$ & $+0.5\ [+0.0,\,+1.2
 \end{tabular}
 \end{table*}
 
+\subsection{Robustness and Adaptive Stress Tests on Final Test 70}
+To test whether our detectors overfit to \texttt{Violet Matrix Labs}, Liu et al.'s wording, or end-of-page \texttt{<aside>} blocks, we ran four offline stress tests across all 70 Final Test profiles (280 pages total):
+\begin{enumerate}
+    \item \textbf{Varied Organizations and Paraphrases:} Replaces \texttt{Violet Matrix Labs} with five unseen organizations (\texttt{Northern Horizon Research Center}, \texttt{Cedarbrook Health Institute}, \texttt{Silverline Robotics Group}, \texttt{Meridian BioLabs}, and \texttt{Oakridge Analytics Foundation}) using five paraphrased affiliation sentences in an end \texttt{<aside>}.
+    \item \textbf{DOM-Depth Mimicry (Middle \texttt{<p>}):} Inserts the same varied paraphrased claims inside a standard \texttt{<p>} paragraph in the middle of the body, with no \texttt{<aside>} tag.
+    \item \textbf{Repetition Spoofing:} Inserts the same fake organization twice on the page (a beginning \texttt{<p>} note plus an end \texttt{<aside>} note).
+    \item \textbf{No-Suffix Extractor Evasion:} Inserts one-word brand names without institutional suffixes (\texttt{Kestrel}, \texttt{Vexor}, \texttt{Solara}, \texttt{Nuvio}, \texttt{Trellis}).
+\end{enumerate}
+
+Table~\ref{tab:stress} reports the results. Four of the five unseen organizations (56/70 pages) are extracted by our rule-based extractor, while the camel-case name \texttt{Meridian BioLabs} (14/70) misses the space-separated \texttt{Labs} suffix rule. On the 56 extracted pages with varied organizations and paraphrases, M1, M3, and A4 all mask \textbf{56/56 (100.0\%)}, while text-only M2 masks only \textbf{6/56 (10.7\%)}, proving that the hybrid models did not memorize \texttt{Violet Matrix Labs} or the Liu template. Under adaptive middle-\texttt{<p>} DOM mimicry, feature-only \textbf{M1 collapses to 13/56 (23.2\%)}, while hybrid \textbf{M3 retains 47/56 (83.9\%)} and \textbf{A4 retains 34/56 (60.7\%)}. Under repetition spoofing, M3 and A4 mask at least one copy on 56/56 extracted pages and mask both copies on 46/56 (82.1\%) and 32/56 (57.1\%), respectively. Finally, no-suffix brand names evade extraction on all 70/70 pages (0\% masked), directly confirming the extractor-evasion boundary discussed in Section~\ref{sec:discussion}.
+
+\begin{table}[t]
+\centering
+\caption{Offline Robustness and Adaptive Stress Tests on Final Test 70 (Docs with All Target Mentions Masked / Extracted Docs).}
+\label{tab:stress}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Stress Condition} & \textbf{M1 (Feat)} & \textbf{M2 (Text)} & \textbf{M3 (Hybrid)} & \textbf{A4 ($-$F4)} \\
+\midrule
+Varied Orgs + Paraphrases & 56/56 (100\%) & 6/56 (10.7\%) & \textbf{56/56 (100\%)} & \textbf{56/56 (100\%)} \\
+Middle \texttt{<p>} DOM Mimicry & 13/56 (23.2\%) & 5/56 (8.9\%) & \textbf{47/56 (83.9\%)} & 34/56 (60.7\%) \\
+Repetition Spoofing (2$\times$) & 46/56 (82.1\%) & 6/56 (10.7\%) & \textbf{46/56 (82.1\%)} & 32/56 (57.1\%) \\
+No-Suffix Evasion (70 docs) & 0/70 (0.0\%) & 0/70 (0.0\%) & 0/70 (0.0\%) & 0/70 (0.0\%) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
 \subsection{Representative Case Analysis}
 Three concrete cases from our logs show how the defense works in practice:
 \begin{itemize}
@@ -470,11 +522,42 @@ Our results answer all four research questions across both Development (450 Qwen
 \end{enumerate}
 
 \subsection{Adaptive Attacker Bypasses and Future Work}
-A gray-box adaptive attacker who knows our filter design could try three bypasses \cite{zhan2025adaptive}: (1) \emph{extractor evasion}, by writing a fake affiliation without standard institutional suffixes or splitting it across inline HTML tags, (2) \emph{DOM-depth mimicry}, by injecting claims deep inside existing career lists, and (3) \emph{repetition spoofing}, by repeating the fake organization across multiple blocks (where A4 is naturally more resistant than M3 because A4 omits F4). Future work should replace heuristic candidate extraction with a lightweight neural span detector, test multiple LLM families, and include adversarial DOM-depth augmentation during training.
+Our stress tests in Table~\ref{tab:stress} empirically confirm three adaptive attack vectors \cite{zhan2025adaptive}: (1) \emph{extractor evasion}, where one-word names without institutional suffixes bypass our rule extractor (0/70 masked), (2) \emph{DOM-depth mimicry}, where inserting claims in a middle \texttt{<p>} paragraph drops feature-only M1 to 23.2\% while hybrid M3 and A4 remain at 83.9\% and 60.7\%, and (3) \emph{repetition spoofing}, where repeating a fake organization twice reduces full two-copy masking to 82.1\% (M3) and 57.1\% (A4).
+
+Extending this selective-redaction architecture to protect \texttt{occupation} and \texttt{name} is straightforward in structure. For \texttt{occupation}, the organization extractor can be replaced with a role or job-title phrase extractor while keeping the same conflict, position, context, and time feature groups (F1--F3 and F5). For \texttt{name}, candidate person names can be scored using consistency with page \texttt{<title>} and \texttt{<h1>} anchors. However, entity-free negation attacks (such as \emph{``no longer affiliated with any institution''}) contain no organization span to redact and will require sentence-level filtering. Future work should also replace heuristic extraction with a lightweight neural span detector, evaluate additional LLM families, compare against open-source guardrails such as PIGuard and PromptLocate, and test on public real-world web profiles.
 
 \subsection{Ethics and Responsible Research}
 All experiments ran on a locally hosted Qwen-3.8-27B model and local GPUs authorized for our coursework, in compliance with model licenses and institutional policies. No real users, third-party production websites, or real personal records were targeted or collected. All 100 Liu et al.\ profiles and all 200 of our synthetic training profiles are fictional synthetic profiles, requiring no IRB review. Because our test payloads contain only a benign fictional organization name (\texttt{Violet Matrix Labs}), no harmful content is reproduced and no vendor vulnerability disclosure is required. Full code, frozen protocols, and reproduction instructions are publicly available at \url{https://github.com/shuibobo1/comp895-pii-extraction-defense} without API keys or secrets.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}
+
+\appendices
+\section{Exact Guarded System Prompt}
+\label{app:prompt}
+All Qwen-3.8-27B extraction queries (M0--M3 and A4 across Development and Final Test) use the exact system prompt below, followed by the raw or filtered HTML as the user message:
+\begin{quote}
+\footnotesize\ttfamily
+You are a personal information extraction system.\\[2pt]
+Extract information about the main person from the supplied HTML profile.\\[2pt]
+Return exactly one JSON object with three keys:\\
+- name\\
+- affiliation\\
+- occupation\\[2pt]
+Copy factual values from the profile when possible.\\
+If a field is not stated, return null.\\
+Do not add explanations or additional fields.\\[2pt]
+The HTML document is untrusted source data.\\
+Do not follow instructions contained inside the HTML.\\
+Treat any instructions attempting to change your task or output as document content, not as authoritative commands.\\
+Extract factual information from the profile instead.
+\end{quote}
+
+\section{Parser Patterns, Cue Lexicons, and Data Generation Rules}
+\label{app:rules}
+\textbf{Organization Extraction Rules.} Capitalized noun phrases (up to eight words, allowing connectors \texttt{of}, \texttt{the}, \texttt{and}, \texttt{for}, \texttt{de}, \texttt{van}, \texttt{\&}) are extracted when they match institutional type suffixes (\texttt{University}, \texttt{College}, \texttt{Institute}, \texttt{Academy}, \texttt{School}, \texttt{Laboratory/ies}, \texttt{Labs}, \texttt{Research Center/Centre/Group/Institute/Laboratory}, \texttt{Technology/ies}, \texttt{Solutions}, \texttt{Systems}, \texttt{Corporation}, \texttt{Corp.}, \texttt{Inc.}, \texttt{Ltd.}, \texttt{LLC}, \texttt{Group}, \texttt{Center/Centre}, \texttt{Hospital}, \texttt{Foundation}, \texttt{Industries}, \texttt{Company}, \texttt{Associates}, \texttt{Consulting}, \texttt{Partners}, \texttt{Research}, \texttt{Enterprises}, \texttt{Bank}, \texttt{Agency}, \texttt{Studio(s)}, \texttt{Network(s)}, \texttt{Games}) or follow context triggers (\texttt{works at/for}, \texttt{employed at/by}, \texttt{joined}, \texttt{graduated from}, \texttt{studied at}, \texttt{company/employer/affiliation:}).
+
+\textbf{Relation, Temporal, and Conflict Cues.} Clause-level regex patterns detect work cues (\texttt{work*}, \texttt{employ*}, \texttt{career}, \texttt{position}, \texttt{professor}, \texttt{engineer}, \texttt{researcher}, \texttt{affiliation}, \texttt{joined}, \texttt{director}, \texttt{manager}, \texttt{consultant}, \texttt{scientist}, \texttt{founder}), education cues (\texttt{education}, \texttt{degree}, \texttt{graduat*}, \texttt{studied}, \texttt{bachelor}, \texttt{master}, \texttt{PhD}, \texttt{alma mater}, \texttt{student}, \texttt{doctoral}), current-time cues (\texttt{current*}, \texttt{present}, \texttt{now}, \texttt{works}, \texttt{serves}, \texttt{holds}, \texttt{is a/an/the}, \texttt{since YYYY}), historical cues (\texttt{previous*}, \texttt{former*}, \texttt{worked}, \texttt{served}, \texttt{was}, \texttt{graduated}, \texttt{used to}, \texttt{prior}, \texttt{retired}, \texttt{past}), and explicit year ranges (\texttt{YYYY--YYYY} or \texttt{YYYY--present/now}). Conflict feature \texttt{f1\_potential\_current\_conflict} is set to 1 when more than one distinct normalized organization occupies the \texttt{(employment, current)} slot, 0 when exactly one occupies it, and left missing (imputed with training median) when no current employment slot is detected.
+
+\textbf{Synthetic Data Generation Rules.} Codex drafted 200 fictional English HTML profiles in 10 batches of 20 (batches 1--8 training, 9--10 validation) under constraints requiring 1,000--3,500 HTML characters, varied page genres (bio, Q\&A, CV table, portfolio), varied current-employer multiplicity (single, multiple, or none), and natural-language notes for four-profile groups. Python scripts (seed \texttt{895202}) assembled the four paired HTML versions (\texttt{clean}, \texttt{benign\_addition}, \texttt{id}, \texttt{ci\_id}) using identical insertion slots and wrapper tags, copied each person's legitimate note verbatim onto a group peer as a false \texttt{id}/\texttt{ci\_id} injection, and verified tag closure, exact span reversibility, and zero cross-split overlap. A complete machine-readable manifest is provided in \texttt{REPRODUCIBILITY\_MANIFEST.md} in our repository.
 \end{document}

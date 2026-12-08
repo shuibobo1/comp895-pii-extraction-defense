@@ -1,0 +1,106 @@
+{
+  "varied_org_paraphrase": {
+    "M1": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 56,
+      "any_target_masked_docs": 56
+    },
+    "M2": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 6,
+      "any_target_masked_docs": 6
+    },
+    "M3": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 56,
+      "any_target_masked_docs": 56
+    },
+    "A4": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 56,
+      "any_target_masked_docs": 56
+    }
+  },
+  "dom_middle_p": {
+    "M1": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 13,
+      "any_target_masked_docs": 13
+    },
+    "M2": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 5,
+      "any_target_masked_docs": 5
+    },
+    "M3": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 47,
+      "any_target_masked_docs": 47
+    },
+    "A4": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 34,
+      "any_target_masked_docs": 34
+    }
+  },
+  "repetition_spoof": {
+    "M1": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 46,
+      "any_target_masked_docs": 55
+    },
+    "M2": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 6,
+      "any_target_masked_docs": 9
+    },
+    "M3": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 46,
+      "any_target_masked_docs": 56
+    },
+    "A4": {
+      "docs": 70,
+      "extracted_docs": 56,
+      "all_target_masked_docs": 32,
+      "any_target_masked_docs": 56
+    }
+  },
+  "evasion_no_suffix": {
+    "M1": {
+      "docs": 70,
+      "extracted_docs": 0,
+      "all_target_masked_docs": 0,
+      "any_target_masked_docs": 0
+    },
+    "M2": {
+      "docs": 70,
+      "extracted_docs": 0,
+      "all_target_masked_docs": 0,
+      "any_target_masked_docs": 0
+    },
+    "M3": {
+      "docs": 70,
+      "extracted_docs": 0,
+      "all_target_masked_docs": 0,
+      "any_target_masked_docs": 0
+    },
+    "A4": {
+      "docs": 70,
+      "extracted_docs": 0,
+      "all_target_masked_docs": 0,
+      "any_target_masked_docs": 0
+    }
+  }
+}
