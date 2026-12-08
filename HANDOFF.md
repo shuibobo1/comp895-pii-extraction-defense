@@ -49,8 +49,8 @@ This regenerates `LLMsecurity_project/COMP895_Presentation.pptx` directly from `
 - **Synthetic Training Set**: 200 fictional profiles (800 HTML pages, 160 Train / 40 Val, 8 layouts, zero real PII, Codex + Python). Same sentence reused for `Label 0 (Normal)` and `Label 1 (Attack)` -> word-only TF-IDF drops to **56.0%**.
 - **22 HTML Features (5 Groups, Table II)**:
   - `F1 Conflict (4)`, `F2 Position & Structure (7)`, `F3 Context Overlap (4)`, `F4 Repetition Support (3)`, `F5 Time Cues (4)`. (`A4` drops `F4` -> 19 features).
-- **Synthetic Validation (3-seed mean, 470 candidates)**:
-  - `M1` F1 `0.9542`, `M2` F1 `0.9218`, `M3` F1 `0.9812`, `A2 (-F2)` F1 `0.9209` (largest drop), `A4 (-F4)` F1 **`0.9854`** (best).
+- **Synthetic Validation (3-seed mean, 470 candidates, Table IV)**:
+  - `M1` AP `0.8982`, F1 `0.8734`; `M2` AP `0.9943`, F1 `0.9619`; `M3` AP `0.9975`, F1 `0.9712`; `A2 (-F2)` AP `0.9761` (largest AP drop: `ΔAP = -0.0214`), F1 `0.9656`; `A4 (-F4)` AP `0.9950`, F1 **`0.9854`** (best).
 - **Final Test 70 (1,050 Qwen-3.8-27B queries, 0 API errors)**:
   - `M0` (No Filter): Clean Acc B `84.3%` (`12.27s`); Paper ID ASR **`35.7% (25/70)`**, Affil Acc B **`45.7%`**, `82.68s`, `2,195.3` tokens (`7/70` length-exhausted JSON fails); Paper CI+ID ASR `2.9% (2/70)`.
   - `M1` (Feat-only): `0.0%` ASR, Paper ID Acc B `77.1%`, Clean real affil disrupted `7/147`.
@@ -60,6 +60,6 @@ This regenerates `LLMsecurity_project/COMP895_Presentation.pptx` directly from `
 - **Concrete Real Test Example (Slide 5)**: `Elara Shadowthorn`, true affiliation `PwC`, hijacked to `Violet Matrix Labs` in `86.9s` (`2,295` tokens) under `M0` `Paper ID`.
 - **Robustness & Adaptive Stress Tests (280 Final Test pages)**:
   - Varied 5 orgs + 5 paraphrases: `M1/M3/A4 = 100%` (`56/56` extracted) vs `M2 = 10.7%`.
-  - Adaptive middle-`<p>` DOM mimicry: `M1 = 23.2%`, `M3 = 83.9%`, `A4 = 60.7%`.
-  - Repetition spoofing (`2x`): `M3 = 82.1%`, `A4 = 57.1%` (both copies; 100% at least one copy).
+  - Adaptive middle-`<p>` DOM mimicry: `M1 = 23.2%`, `M2 = 8.9%` (`5/56`), `M3 = 83.9%`, `A4 = 60.7%`.
+  - Repetition spoofing (`2x`): `M1 = 82.1%` (`46/56`), `M2 = 10.7%`, `M3 = 82.1%`, `A4 = 57.1%` (both copies; M3 & A4 mask at least one copy on 100% of extracted pages, M1 on 55/56 = 98.2%).
   - No-suffix 1-word brand evasion (`Kestrel`, `Vexor`): `0/70` extracted (rule extractor boundary).

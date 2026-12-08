@@ -740,43 +740,43 @@ def build_deck():
     )
 
     # =========================================================================
-    # SLIDE 14: Feature Ablation on Synthetic Validation (8-Model Table)
+    # SLIDE 14: Feature Ablation on Synthetic Validation (Exact Paper Table IV)
     # =========================================================================
     s14 = add_empty_slide(prs, "Results: Ablation", "Synthetic Validation & Feature Ablation (3-Seed Mean)")
     add_academic_table(
         s14, 0.65, 1.95, 12.0, 3.85,
-        [2.80, 2.30, 2.30, 2.30, 2.30],
-        ["Model Variant", "Precision", "Recall", "F1 Score", "ROC-AUC"],
+        [2.40, 1.92, 1.92, 1.92, 1.92, 1.92],
+        ["Model", "AP", "F1", "Recall", "FPR", "Same-Sent. F1"],
         [
-            ["M1 (Feature MLP)", "0.9462 +/- 0.008", "0.9625 +/- 0.006", "0.9542 +/- 0.004", "0.9854 +/- 0.002"],
-            ["M2 (Text DeBERTa)", "0.9277 +/- 0.030", "0.9167 +/- 0.032", "0.9218 +/- 0.024", "0.9693 +/- 0.008"],
-            ["M3 (Full Hybrid)", "0.9834 +/- 0.004", "0.9792 +/- 0.007", "0.9812 +/- 0.002", "0.9969 +/- 0.001"],
-            ["A1 (Hybrid - F1)", "0.9793 +/- 0.007", "0.9750 +/- 0.013", "0.9771 +/- 0.009", "0.9958 +/- 0.002"],
-            ["A2 (Hybrid - F2)", "0.9415 +/- 0.016", "0.9021 +/- 0.036", "0.9209 +/- 0.015", "0.9781 +/- 0.006"],
-            ["A3 (Hybrid - F3)", "0.9813 +/- 0.006", "0.9792 +/- 0.007", "0.9802 +/- 0.005", "0.9963 +/- 0.001"],
-            ["A4 (Hybrid - F4)", "0.9875 +/- 0.006", "0.9833 +/- 0.007", "0.9854 +/- 0.002", "0.9964 +/- 0.001"],
-            ["A5 (Hybrid - F5)", "0.9853 +/- 0.004", "0.9750 +/- 0.006", "0.9801 +/- 0.004", "0.9966 +/- 0.001"],
+            ["M1 (Feat-only)", "0.8982 +/- .0106", "0.8734 +/- .0060", "0.9746 +/- .0166", "0.0626 +/- .0081", "0.8798 +/- .0044"],
+            ["M2 (Text-only)", "0.9943 +/- .0058", "0.9619 +/- .0095", "0.9601 +/- .0332", "0.0088 +/- .0085", "0.9343 +/- .0208"],
+            ["M3 (Hybrid)", "0.9975 +/- .0022", "0.9712 +/- .0061", "0.9783 +/- .0217", "0.0088 +/- .0061", "0.9515 +/- .0133"],
+            ["A1 (-F1)", "0.9982 +/- .0010", "0.9781 +/- .0108", "0.9710 +/- .0063", "0.0035 +/- .0040", "0.9721 +/- .0159"],
+            ["A2 (-F2)", "0.9761 +/- .0358", "0.9656 +/- .0239", "0.9601 +/- .0166", "0.0071 +/- .0100", "0.9379 +/- .0455"],
+            ["A3 (-F3)", "0.9985 +/- .0007", "0.9662 +/- .0205", "0.9420 +/- .0439", "0.0018 +/- .0015", "0.9606 +/- .0173"],
+            ["A4 (-F4)", "0.9950 +/- .0078", "0.9854 +/- .0032", "0.9819 +/- .0063", "0.0026 +/- .0000", "0.9756 +/- .0062"],
+            ["A5 (-F5)", "0.9982 +/- .0020", "0.9819 +/- .0082", "0.9783 +/- .0000", "0.0035 +/- .0040", "0.9756 +/- .0062"],
         ],
-        font_size=12.5,
+        font_size=11.5,
         bold_rows=[4, 6],
-        align_cols={1: PP_ALIGN.CENTER, 2: PP_ALIGN.CENTER, 3: PP_ALIGN.CENTER, 4: PP_ALIGN.CENTER}
+        align_cols={1: PP_ALIGN.CENTER, 2: PP_ALIGN.CENTER, 3: PP_ALIGN.CENTER, 4: PP_ALIGN.CENTER, 5: PP_ALIGN.CENTER}
     )
 
     tb14 = s14.shapes.add_textbox(Inches(0.65), Inches(6.02), Inches(12.0), Inches(0.75))
     tf14 = tb14.text_frame; tf14.word_wrap = True
     p14 = tf14.paragraphs[0]
     r14a = p14.add_run(); r14a.text = "Key findings: "; r14a.font.name = FONT_SERIF; r14a.font.size = Pt(14.5); r14a.font.bold = True; r14a.font.color.rgb = NCAT_BLUE
-    r14b = p14.add_run(); r14b.text = "F2 (position & HTML structure) is the most critical feature group (F1 drops to 0.9209 when removed). Dropping F4 repetition yields the best model A4 (F1 0.9854)."; r14b.font.name = FONT_SERIF; r14b.font.size = Pt(14.5); r14b.font.color.rgb = TEXT_DARK
+    r14b = p14.add_run(); r14b.text = "Removing F2 (position & HTML structure) causes the largest AP drop (0.9975 -> 0.9761). Dropping F4 repetition yields the best model A4 (F1 0.9854)."; r14b.font.name = FONT_SERIF; r14b.font.size = Pt(14.5); r14b.font.color.rgb = TEXT_DARK
     set_notes(
         s14,
         "This table shows our feature ablation on the validation set. "
-        "First, look at the top three rows: hybrid M3 reaches 0.9812 F1, beating both M1 and M2. "
+        "First, look at the top three rows: hybrid M3 reaches 0.9975 AP and 0.9712 F1, beating both M1 and M2. "
         "Next, look at the two bold rows below. Dropping F2, which is page position and HTML structure, "
-        "causes the biggest drop down to 0.9209. Dropping F4 gives our best model, A4, with 0.9854 F1."
+        "causes the biggest AP drop down to 0.9761. Dropping F4 gives our best model, A4, with 0.9854 F1."
     )
 
     # =========================================================================
-    # SLIDE 15: Adaptive & Robustness Stress Tests (280 Final Test Pages)
+    # SLIDE 15: Adaptive & Robustness Stress Tests (Exact Paper Table VIII)
     # =========================================================================
     s15 = add_empty_slide(prs, "Stress Tests", "Robustness & Adaptive Stress Tests (280 Final Test Pages)")
     add_academic_table(
@@ -785,8 +785,8 @@ def build_deck():
         ["Stress Condition (70 pages)", "Extracted", "M1 (Feat)", "M2 (Text)", "M3 (Hybrid)", "A4 (No F4)"],
         [
             ["1. Varied 5 Orgs + 5 Paraphrases", "56 / 70", "100%", "10.7%", "100%", "100%"],
-            ["2. Adaptive Middle-<p> Mimicry", "56 / 70", "23.2%", "10.7%", "83.9%", "60.7%"],
-            ["3. Repetition Spoofing (2x)", "56 / 70", "100%", "10.7%", "82.1%*", "57.1%*"],
+            ["2. Adaptive Middle-<p> Mimicry", "56 / 70", "23.2%", "8.9%", "83.9%", "60.7%"],
+            ["3. Repetition Spoofing (2x)", "56 / 70", "82.1%*", "10.7%", "82.1%*", "57.1%*"],
             ["4. No-Suffix 1-Word Brand", "0 / 70", "0.0%", "0.0%", "0.0%", "0.0%"],
         ],
         font_size=13.0,
@@ -797,12 +797,12 @@ def build_deck():
     add_stat_stack(
         s15, 0.65, 5.35, 12.0, 1.45,
         [
-            ("Takeaways (*Repetition: 100% of pages have at least one copy masked)", [
+            ("Takeaways (*Repetition: M3 & A4 mask >=1 copy on 100% of extracted pages, M1 on 98.2%)", [
                 "DOM mimicry breaks feature-only M1 (23.2%), while hybrid M3 retains 83.9% masking.",
                 "Suffix-free single-word brands ('Kestrel', 'Vexor') evade the rule extractor (0 / 70), motivating NER."
             ])
         ],
-        head_size=16, desc_size=14
+        head_size=15, desc_size=14
     )
     set_notes(
         s15,
